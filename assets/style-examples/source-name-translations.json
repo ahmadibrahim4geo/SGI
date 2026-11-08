@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Pairs for the Arabic-named originals in Environments and the unchanged English-named copies inside this skill; originals retain their exact Arabic filenames.",
+  "images": [
+    {
+      "original_name": "البيئة البركانية.png",
+      "english_name": "volcanic-environment.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 3093246,
+      "sha256": "f9ea40355b53acdb158c9a4fdf1ea263b1c4ee9924108a06aa52a262acf0e8c9"
+    },
+    {
+      "original_name": "البيئة التكتونية.png",
+      "english_name": "tectonic-environment.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 3313106,
+      "sha256": "cea472dc6779bbda08026362d201cd68feaf94f886b494f9560e3c9e9598de33"
+    },
+    {
+      "original_name": "البيئة الجبيلية.png",
+      "english_name": "mountain-environment.png",
+      "width": 1445,
+      "height": 1088,
+      "bytes": 3945203,
+      "sha256": "7797d92a05e62e71aa391fd1cb5d965d31e321ffa9641458f3c7d7b292c3f53d"
+    },
+    {
+      "original_name": "البيئة الساحلية.png",
+      "english_name": "coastal-environment.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 3216962,
+      "sha256": "39168cedf1b739f8858b21f338a4353897ca96ed51d746fe2e424238bf17731d"
+    },
+    {
+      "original_name": "البيئة الكارستية.png",
+      "english_name": "karst-environment.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 3554153,
+      "sha256": "b63e6992b8a28110bc2d5a149a69b234f5e176a8e1217c6ed6e724c54e349dcf"
+    },
+    {
+      "original_name": "بيئة السافانا والسهول العشبية والبيحرات والمستنقعات.png",
+      "english_name": "savanna-grasslands-lakes-and-wetlands.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 3317179,
+      "sha256": "c375917fa2eca72f91c77e1d3ca99b2968682f6a96386892bac4754e0027a4c4"
+    },
+    {
+      "original_name": "بيئة الصحراء.png",
+      "english_name": "desert-environment.png",
+      "width": 1446,
+      "height": 1087,
+      "bytes": 3252323,
+      "sha256": "130d1ce29fac9925bae8086024413c2f0fd01501f501306e81e91d95f653723b"
+    },
+    {
+      "original_name": "بيئة الغابات.png",
+      "english_name": "forest-environment.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 3702125,
+      "sha256": "6633d3801b37d9e6d74466d947c863cd6924d9aa45a5439144b83ef18167dcf2"
+    },
+    {
+      "original_name": "بيئة الغلاف الجوي.png",
+      "english_name": "atmospheric-environment.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 2812657,
+      "sha256": "e4a31f652275596bcf9833676cfa49faf9798ddfafcefada1f2a97e2c8aec86a"
+    },
+    {
+      "original_name": "بيئة المياه.png",
+      "english_name": "water-environment.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 2396151,
+      "sha256": "75b24c9100e4f3b1de119e4b70817d0617d46ff47d25f6b80f46b229c45460a2"
+    },
+    {
+      "original_name": "بيئة قاع المحيط.png",
+      "english_name": "ocean-floor-environment.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 3118651,
+      "sha256": "b0899f8dd52e7b9a545bc9a975994cf1e5bef2d38685d9a02cee13ced6f2dd6f"
+    },
+    {
+      "original_name": "تجميع بعض ظاهرات البيئات.png",
+      "english_name": "environmental-features-collection.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 3177817,
+      "sha256": "2857e437276127197ae867e0702beb7fb9865225937ca7cdb427ac080173ecf9"
+    },
+    {
+      "original_name": "تفاعل البشر مع البحار والمحيطات.png",
+      "english_name": "human-interaction-with-seas-and-oceans.png",
+      "width": 1446,
+      "height": 1087,
+      "bytes": 3106303,
+      "sha256": "b7ceca8afbab486c7519a0bf0b5f7edee76a97e2961a175c063bcf3eef422539"
+    },
+    {
+      "original_name": "تفاعل البشر مع البيئة الجليدية.png",
+      "english_name": "human-interaction-with-glacial-environments.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 3413072,
+      "sha256": "62de237b71b6723b780ddc4d56081b0a2704ce40836fa3065d64ccc75a51c40a"
+    },
+    {
+      "original_name": "تفاعل البشر مع الساحل.png",
+      "english_name": "human-interaction-with-coasts.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 4074090,
+      "sha256": "0df688789d5cb99b862e7e7bc190664ff215e1bcb3d7100856dfec2d8871ca38"
+    },
+    {
+      "original_name": "تفاعل البشر مع الصحراء.png",
+      "english_name": "human-interaction-with-deserts.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 3850547,
+      "sha256": "ccaf2278342c44038be1f04e42863443cc5d103da991fa10cdf21b9095a7376d"
+    },
+    {
+      "original_name": "تفاعل البشر مع الغابات.png",
+      "english_name": "human-interaction-with-forests.png",
+      "width": 1445,
+      "height": 1088,
+      "bytes": 4248302,
+      "sha256": "13ae6b69463150e9a90974aa7e62ee153b41f8f65fd95570f9d454e9172e2214"
+    },
+    {
+      "original_name": "خريطة العالم للبيئات الطبيعية.png",
+      "english_name": "natural-environments-world-map.png",
+      "width": 16542,
+      "height": 11694,
+      "bytes": 160641191,
+      "sha256": "a6254483a32771732029b3cba216510868e721a4e4f1315b14375478a71062c6"
+    },
+    {
+      "original_name": "نظرة عامة للبيئات.png",
+      "english_name": "environments-overview.png",
+      "width": 2172,
+      "height": 724,
+      "bytes": 3209204,
+      "sha256": "9de09ea3f15373422070a4e8976e84663ff10ec17eb83cbd527cff84abff5a45"
+    },
+    {
+      "original_name": "الحضارات القديمة.png",
+      "english_name": "ancient-civilizations.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 3689081,
+      "sha256": "e2482f1ef39d48076f64b83bdf0bc98a103473e64456f7439ace3957210abf46"
+    }
+  ],
+  "arabic_originals_directory": "Environments",
+  "english_copies_directory": "Scientific-Geomorphology-Illustration/assets/style-examples"
+}

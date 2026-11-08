@@ -1,0 +1,49 @@
+# Five-gate acceptance checklist — FAIL any gate and revise
+
+## A. House style (highest visual priority)
+- [ ] Looks like a **clean stylized scientific-cartoon geographical illustration**, not a photograph, collage, hyperreal or unrelated 3D look.
+- [ ] New image: the requested 2D drawing or 3D-looking scene is followed; missing mode was resolved before rendering. Camera/view, relevant angle and framing were resolved with the user or explicitly delegated; no silent ~45°/distant default. Uploaded map: source projection/view and panel arrangement retained.
+- [ ] Crisply drawn, clean contour lines and a controlled palette without gritty/noisy textures; flat/diagrammatic forms for 2D or smooth modeled volume for the selected 3D-looking scene.
+- [ ] Terrain and underwater shapes are unmistakable; seafloor doesn't look like rhythmic surface waves; no randomly huge foreground features.
+- [ ] The result follows the user's chosen subject and composition. Product examples are optional; if one was used, it was actually viewed and its unrelated content was not copied. No failure merely because no matching example exists.
+
+## B. User scope / preservation
+- [ ] Missing subject/place/phenomenon questions were discussed before rendering. Relevant local data availability was asked only when not already known; no unnecessary download replaced a supplied file.
+- [ ] New canvas: paper/custom dimensions, units, orientation and applicable DPI/pixels resolved. Existing sheet: actual source dimensions/furniture retained without an unsolicited size change.
+- [ ] Presentation is independent of input type: words alone can support 2D or 3D-looking drawing; GIS/DEM does not automatically select either. Still-picture versus editable-3D deliverable is clear.
+- [ ] GIS guides are interpreted as feature paths/footprints/locations/relief for the cartoon drawing; a raw layer view/hillshade does not stand in for the requested image.
+- [ ] OPEN SCENE versus BOUNDED AREA is recorded. New geography/features stay inside a specified country/region/AOI despite camera changes; larger DEM/layer coverage and zoom-out do not widen authorization. A geographic footprint and image edit mask are handled distinctly.
+- [ ] Rivers/valleys reaching an area boundary are not falsely terminated by invented sources, mouths or lakes. Existing outside content remains protected.
+- [ ] Exact final pixel dimensions measured, when requested; no crop/stretch and no false literal 4K claim.
+- [ ] Changes stay within authorized drawing boundaries; permission to zoom out alone does not enlarge them. No previous phenomena deleted.
+- [ ] Locked background, palette, atlas labels, frame, grid or inset preserved where requested.
+- [ ] User-drawn red/black markings omitted from clean output; old labels not added when unlabeled.
+- [ ] Only requested arrows, captions, entities and activities; no nonsensical new volcanoes, ships, infrastructure.
+- [ ] For a map, each main/inset panel has an explicit edit/lock scope; internal labels, fine linework and small islands were considered separately from broad fill regions.
+- [ ] When pixel-exact map preservation is required, the actual delivered lossless file was checked against the source using a visually reviewed full-size authorization mask (`../scripts/verify_map_preservation.py`). No unchanged-copy or all-white-mask shortcut.
+- [ ] Requested DPI and profile handling checked independently from pixel count; JPEG convenience exports do not inherit a PNG's exact-pixel claim.
+
+## C. Causal-spatial and human-functional logic (mandatory)
+- [ ] Every **major** landform, ecosystem or activity has a plausible formative process, setting, and effect; no random catalog-object scattering.
+- [ ] Visible water, sediment and resource networks show correct origin, path, crossing, and recipient / endpoint where these are part of the scene.
+- [ ] Neighboring landforms interact conditionally and sensibly: merge, divide, erode, deposit, channel, shade, alter habitat or remain separate **as dictated by context**, never a rote rule.
+- [ ] Road, culvert, bridge, port, pipeline, electrical cable and communication cable align and function in relation to natural processes and each other.
+- [ ] Human structures show plausible resource access, transport/maintenance access and non-absurd site selection considering natural hazards; intentional flood/disaster portrayal is an exception.
+- [ ] Scene distinguishes normal, seasonal/episodic, long-term and intentionally destructive events where relevant.
+- [ ] The causal graph was sanity-checked using `references/causal-spatial-reasoning.md`, and changes remain inside authorized edit scope.
+
+## D. Process and science
+- [ ] Wadi water/vegetation state follows setting/time, not an automatic blue/green channel rule.
+- [ ] Unfamiliar or location-specific features were checked through actually consulted sources; any numeric crust/section dimensions retain their context, units and distinction from DEM relief.
+- [ ] Depicted concept identified correctly; basic morphology matches credible references where needed.
+- [ ] Landforms, hydrology, human routes and conduits obey plausible topology and slope.
+- [ ] Coastal shelf/slope/deep floor and water-surface processes clearly distinct.
+- [ ] Appropriate ecological/geological environment; correct small-scale relationships and relative sizes.
+- [ ] Currents (if shown) have continuous flow and consistent arrow direction; density/temperature colors not oversaturated in violation of user preference.
+- [ ] Data-source resolution/coverage acknowledged if a DEM or georeferenced result is used; illustration not misrepresented as surveyed elevation.
+
+## E. Delivery and agent learning
+- [ ] Clearly identify what changed in text outside the image if explanation is helpful.
+- [ ] Source/reference names actually inspected, not invented; provisional uncertainty noted honestly.
+- [ ] If an artifact was saved, exact file path exists and correct package delivered.
+- [ ] Add reusable improvement to learning log only when approved/corroborated; never overwrite latest user constraints with a stale image example.

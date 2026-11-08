@@ -1,0 +1,436 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Web display derivatives of all 20 user-supplied product examples",
+  "source_catalog": "../style-examples/catalog.json",
+  "preparation": {
+    "format": "WebP",
+    "resize": "Contain without cropping or upscaling",
+    "resampling": "Lanczos",
+    "display_max_edge": 1600,
+    "thumbnail_max_edge": 640,
+    "display_quality": 90,
+    "thumbnail_quality": 88
+  },
+  "images": [
+    {
+      "id": "volcanic-environment",
+      "source": "../style-examples/volcanic-environment.png",
+      "source_sha256": "f9ea40355b53acdb158c9a4fdf1ea263b1c4ee9924108a06aa52a262acf0e8c9",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "volcanic-environment.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 598474,
+        "sha256": "659f93c5b7c9e52f5c109c9269e0ca90cd71314a083db9696520f153fbc07fe7"
+      },
+      "thumbnail": {
+        "file": "thumbs/volcanic-environment.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 140626,
+        "sha256": "f05e783aaa47a5d8abf89cacc2ab0d313cd833f598d2e6fa8a06cdd9e73c1d38"
+      }
+    },
+    {
+      "id": "tectonic-environment",
+      "source": "../style-examples/tectonic-environment.png",
+      "source_sha256": "cea472dc6779bbda08026362d201cd68feaf94f886b494f9560e3c9e9598de33",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "tectonic-environment.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 676368,
+        "sha256": "ab0c999cc0498dbbb7f14e4857086013fbb74fe1b591289800c91c94b79f5bc1"
+      },
+      "thumbnail": {
+        "file": "thumbs/tectonic-environment.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 154854,
+        "sha256": "547a936933019161448f8524859ca43c8e58ff5fa073e37d691a45c71d075e2f"
+      }
+    },
+    {
+      "id": "mountain-environment",
+      "source": "../style-examples/mountain-environment.png",
+      "source_sha256": "7797d92a05e62e71aa391fd1cb5d965d31e321ffa9641458f3c7d7b292c3f53d",
+      "source_width": 1445,
+      "source_height": 1088,
+      "display": {
+        "file": "mountain-environment.webp",
+        "width": 1445,
+        "height": 1088,
+        "bytes": 817608,
+        "sha256": "7bfb2025ae9b5d328350a567e156ccd550a84678d2ce74c7dea142f60e6d2d20"
+      },
+      "thumbnail": {
+        "file": "thumbs/mountain-environment.webp",
+        "width": 640,
+        "height": 482,
+        "bytes": 200434,
+        "sha256": "c394697fa8fea249c6b20649bf1c578d93a3b155d67f72409bf39c866571290d"
+      }
+    },
+    {
+      "id": "coastal-environment",
+      "source": "../style-examples/coastal-environment.png",
+      "source_sha256": "39168cedf1b739f8858b21f338a4353897ca96ed51d746fe2e424238bf17731d",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "coastal-environment.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 658330,
+        "sha256": "77f6ba4d26cad73926cb658b34a27259210bb0e228571201a299d9298fedbe1e"
+      },
+      "thumbnail": {
+        "file": "thumbs/coastal-environment.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 156760,
+        "sha256": "02c802b9f8388d0855d774fdd3970b93fe8a75b64796aedd88c8a3a7ce33dc5b"
+      }
+    },
+    {
+      "id": "karst-environment",
+      "source": "../style-examples/karst-environment.png",
+      "source_sha256": "b63e6992b8a28110bc2d5a149a69b234f5e176a8e1217c6ed6e724c54e349dcf",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "karst-environment.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 695270,
+        "sha256": "6d9de866c3aef36589eb0686b4c74ef93414b238557385576bf61da7afae0303"
+      },
+      "thumbnail": {
+        "file": "thumbs/karst-environment.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 160760,
+        "sha256": "9f4bba87cfebfe5f909a5e5e6be1ddbdfda2670b3201f8bb1173322d6a91e301"
+      }
+    },
+    {
+      "id": "savanna-grasslands-lakes-and-wetlands",
+      "source": "../style-examples/savanna-grasslands-lakes-and-wetlands.png",
+      "source_sha256": "c375917fa2eca72f91c77e1d3ca99b2968682f6a96386892bac4754e0027a4c4",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "savanna-grasslands-lakes-and-wetlands.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 720816,
+        "sha256": "ab94bdbb0346755d959bcfcd0f2135cd8ff575c511946c723c940ab1a9000dca"
+      },
+      "thumbnail": {
+        "file": "thumbs/savanna-grasslands-lakes-and-wetlands.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 173146,
+        "sha256": "f67dd3bd26eeaedf10949b5ad8dec6bb71d0362d0682fbb456e39182dc864e76"
+      }
+    },
+    {
+      "id": "desert-environment",
+      "source": "../style-examples/desert-environment.png",
+      "source_sha256": "130d1ce29fac9925bae8086024413c2f0fd01501f501306e81e91d95f653723b",
+      "source_width": 1446,
+      "source_height": 1087,
+      "display": {
+        "file": "desert-environment.webp",
+        "width": 1446,
+        "height": 1087,
+        "bytes": 647226,
+        "sha256": "5169092b48bbd5139ff67c7c0417f47a0e73ff55c137a033feab43286e2fe11c"
+      },
+      "thumbnail": {
+        "file": "thumbs/desert-environment.webp",
+        "width": 640,
+        "height": 481,
+        "bytes": 162102,
+        "sha256": "da58383244a1e6277043b807e40f4ce5796352eea4a7f368749a1dfc265a18c4"
+      }
+    },
+    {
+      "id": "forest-environment",
+      "source": "../style-examples/forest-environment.png",
+      "source_sha256": "6633d3801b37d9e6d74466d947c863cd6924d9aa45a5439144b83ef18167dcf2",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "forest-environment.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 832072,
+        "sha256": "217b55ea3dcf938f72b8493a642b154e8dda1cf57f7f7a26030a522c8448b63a"
+      },
+      "thumbnail": {
+        "file": "thumbs/forest-environment.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 184758,
+        "sha256": "65b116810d49865ff065a3e48be2503ec71eb9f3939e062191b29bca72298327"
+      }
+    },
+    {
+      "id": "atmospheric-environment",
+      "source": "../style-examples/atmospheric-environment.png",
+      "source_sha256": "e4a31f652275596bcf9833676cfa49faf9798ddfafcefada1f2a97e2c8aec86a",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "atmospheric-environment.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 488118,
+        "sha256": "af4f90ac398f2a478609f3a945ce6e422e1eed801cf73e546643c5f004dc8a74"
+      },
+      "thumbnail": {
+        "file": "thumbs/atmospheric-environment.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 126120,
+        "sha256": "8d29082a806e217d7df8e4327bcacc1a0edc26417ab7a24d847ee9d5f2fd35e0"
+      }
+    },
+    {
+      "id": "water-environment",
+      "source": "../style-examples/water-environment.png",
+      "source_sha256": "75b24c9100e4f3b1de119e4b70817d0617d46ff47d25f6b80f46b229c45460a2",
+      "source_width": 1448,
+      "source_height": 1086,
+      "display": {
+        "file": "water-environment.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 353100,
+        "sha256": "374f13fd455a739577cb94301ca427279f9087bfae819c4f48baf022d9cfb9bf"
+      },
+      "thumbnail": {
+        "file": "thumbs/water-environment.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 99274,
+        "sha256": "9141f4be8d8a2124a925cbedb0d9abe36f5dd088b9805845d9816c308a309093"
+      }
+    },
+    {
+      "id": "ocean-floor-environment",
+      "source": "../style-examples/ocean-floor-environment.png",
+      "source_sha256": "b0899f8dd52e7b9a545bc9a975994cf1e5bef2d38685d9a02cee13ced6f2dd6f",
+      "source_width": 1448,
+      "source_height": 1086,
+      "display": {
+        "file": "ocean-floor-environment.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 589974,
+        "sha256": "4bcb16133884b8224fddf1852e1ca984bdaef79ab66ea23b761cbbcbed886691"
+      },
+      "thumbnail": {
+        "file": "thumbs/ocean-floor-environment.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 141808,
+        "sha256": "282cba1b79a7dee3142b0cd22dcbffbe91c374eb441a8f044ed54c34265fcc3b"
+      }
+    },
+    {
+      "id": "environmental-features-collection",
+      "source": "../style-examples/environmental-features-collection.png",
+      "source_sha256": "2857e437276127197ae867e0702beb7fb9865225937ca7cdb427ac080173ecf9",
+      "source_width": 1448,
+      "source_height": 1086,
+      "display": {
+        "file": "environmental-features-collection.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 597848,
+        "sha256": "202dd848e5a6442859ccd165ad3a2a4f1513a8b9d24d5e704e6be114d86a6c69"
+      },
+      "thumbnail": {
+        "file": "thumbs/environmental-features-collection.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 150382,
+        "sha256": "8d4a6db167422a7711b89764a7bb37f1afe5952e24e85d209ef6b4204d908c99"
+      }
+    },
+    {
+      "id": "human-interaction-with-seas-and-oceans",
+      "source": "../style-examples/human-interaction-with-seas-and-oceans.png",
+      "source_sha256": "b7ceca8afbab486c7519a0bf0b5f7edee76a97e2961a175c063bcf3eef422539",
+      "source_width": 1446,
+      "source_height": 1087,
+      "display": {
+        "file": "human-interaction-with-seas-and-oceans.webp",
+        "width": 1446,
+        "height": 1087,
+        "bytes": 595052,
+        "sha256": "8faa694c9f917a779c0627dcb7c85fe8eccc49e5858ed868216037b891288d1a"
+      },
+      "thumbnail": {
+        "file": "thumbs/human-interaction-with-seas-and-oceans.webp",
+        "width": 640,
+        "height": 481,
+        "bytes": 140324,
+        "sha256": "0e21948339ee922464e84824f818a4a2e5be65ccaac9f42beecabae13810742d"
+      }
+    },
+    {
+      "id": "human-interaction-with-glacial-environments",
+      "source": "../style-examples/human-interaction-with-glacial-environments.png",
+      "source_sha256": "62de237b71b6723b780ddc4d56081b0a2704ce40836fa3065d64ccc75a51c40a",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "human-interaction-with-glacial-environments.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 718024,
+        "sha256": "78e72f1fe341eede5bfeed56311501cb31dc3ae948ee83adb504ac31f8047ba8"
+      },
+      "thumbnail": {
+        "file": "thumbs/human-interaction-with-glacial-environments.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 165632,
+        "sha256": "4014b5d4058dfe03a29e724e54407c3a38ffe563f4dd56c7d8122b3447741a88"
+      }
+    },
+    {
+      "id": "human-interaction-with-coasts",
+      "source": "../style-examples/human-interaction-with-coasts.png",
+      "source_sha256": "0df688789d5cb99b862e7e7bc190664ff215e1bcb3d7100856dfec2d8871ca38",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "human-interaction-with-coasts.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 817148,
+        "sha256": "5e2548064f3b4b688bfbd43563b5edf3e841b7fd1c1194092fefe46c1220aa57"
+      },
+      "thumbnail": {
+        "file": "thumbs/human-interaction-with-coasts.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 180796,
+        "sha256": "2c615716ce0084190bdf06771400fcfd5e6a8d41a46136cd60b9a7a2f276c0be"
+      }
+    },
+    {
+      "id": "human-interaction-with-deserts",
+      "source": "../style-examples/human-interaction-with-deserts.png",
+      "source_sha256": "ccaf2278342c44038be1f04e42863443cc5d103da991fa10cdf21b9095a7376d",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "human-interaction-with-deserts.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 777164,
+        "sha256": "0a2cf1f5ec3db9e4bd5ae150945c1fe9d78402b869213bae4afd655ff42c56b2"
+      },
+      "thumbnail": {
+        "file": "thumbs/human-interaction-with-deserts.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 173150,
+        "sha256": "ee70a806281ee64aef82c15d9bac0e52055fb55cba065bd73782f6e6aab22e98"
+      }
+    },
+    {
+      "id": "human-interaction-with-forests",
+      "source": "../style-examples/human-interaction-with-forests.png",
+      "source_sha256": "13ae6b69463150e9a90974aa7e62ee153b41f8f65fd95570f9d454e9172e2214",
+      "source_width": 1445,
+      "source_height": 1088,
+      "display": {
+        "file": "human-interaction-with-forests.webp",
+        "width": 1445,
+        "height": 1088,
+        "bytes": 866580,
+        "sha256": "f816c8d17548ebad5aac7db6a52b0ae47d9173299f217f715bf7897572e53ca8"
+      },
+      "thumbnail": {
+        "file": "thumbs/human-interaction-with-forests.webp",
+        "width": 640,
+        "height": 482,
+        "bytes": 193898,
+        "sha256": "9de59c7e61f6073944fe134dae06e9ae50152536d354beaff8494582dc5782df"
+      }
+    },
+    {
+      "id": "natural-environments-world-map",
+      "source": "../style-examples/natural-environments-world-map.png",
+      "source_sha256": "a6254483a32771732029b3cba216510868e721a4e4f1315b14375478a71062c6",
+      "source_width": 16542,
+      "source_height": 11694,
+      "display": {
+        "file": "natural-environments-world-map.webp",
+        "width": 1600,
+        "height": 1131,
+        "bytes": 512524,
+        "sha256": "f6832ee4683633c3749ba09c1026676b1439e8e2d1726460aebaad6dc7570400"
+      },
+      "thumbnail": {
+        "file": "thumbs/natural-environments-world-map.webp",
+        "width": 640,
+        "height": 452,
+        "bytes": 101928,
+        "sha256": "4b3843dba77a921f2b8574e7a1282cf6f5dee8cf9131f57cb16aec5c4af11cdf"
+      }
+    },
+    {
+      "id": "environments-overview",
+      "source": "../style-examples/environments-overview.png",
+      "source_sha256": "9de09ea3f15373422070a4e8976e84663ff10ec17eb83cbd527cff84abff5a45",
+      "source_width": 2172,
+      "source_height": 724,
+      "display": {
+        "file": "environments-overview.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 389888,
+        "sha256": "d636670ca0a18b2abf1ec3851f19ec90869a597c8b1c43e2bac2a923cbb43773"
+      },
+      "thumbnail": {
+        "file": "thumbs/environments-overview.webp",
+        "width": 640,
+        "height": 213,
+        "bytes": 73312,
+        "sha256": "f73625f5e72f2cd378329802b106d68909abfc0ae4c57767356f3cb068d4ba06"
+      }
+    },
+    {
+      "id": "ancient-civilizations",
+      "source": "../style-examples/ancient-civilizations.png",
+      "source_sha256": "e2482f1ef39d48076f64b83bdf0bc98a103473e64456f7439ace3957210abf46",
+      "source_width": 1477,
+      "source_height": 1065,
+      "display": {
+        "file": "ancient-civilizations.webp",
+        "width": 1477,
+        "height": 1065,
+        "bytes": 791472,
+        "sha256": "875b481652e4ca9bae118187e361515aba15bb9183487a6b3b49db0aa4d19e4b"
+      },
+      "thumbnail": {
+        "file": "thumbs/ancient-civilizations.webp",
+        "width": 640,
+        "height": 461,
+        "bytes": 187680,
+        "sha256": "c154951692278bf686070918c531152a4310cdbb8fa97682199ffd0da3644f69"
+      }
+    }
+  ]
+}
