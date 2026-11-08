@@ -4,7 +4,7 @@
 
 **إعداد وتطوير: [أحمد إبراهيم](https://github.com/ahmadibrahim4geo).**
 
-![شعار المهارة](assets/branding/logo-selected.png)
+<img src="assets/branding/logo-selected.png" width="140" alt="شعار المهارة">
 
 ## الصفحة التعريفية
 
