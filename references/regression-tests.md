@@ -1,5 +1,7 @@
 # Visual and scientific regression tests
 
+For explicit camera changes of an existing illustration, use `viewpoint-regression-tests.md` with `viewpoint-reframing.md`. The cases there distinguish planning, source/prompt checks and observed image fidelity; unexecuted scenarios remain NOT RUN.
+
 The next agent should rerun representative cases before adopting major style/prompt changes. Comparison is by visual inspection plus metadata checks; simple scripts cannot certify geological accuracy.
 
 1. **Desert road crossing**: old picture contains a culvert with no wadi aligned. Expected: continuous upslope drainage → bridge/culvert → downslope channel, while preserving the oasis, desert landforms, underground aquifer and all other features. No pipes crossing a flood conduit arbitrarily.

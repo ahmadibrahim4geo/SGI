@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="مهارة الرسم الجغرافي والجيومورفولوجي العلمي: من الخريطة أو البيانات أو الوصف إلى رسوم توضيحية واضحة. استكشف 20 نموذجًا من منتجات المهارة، ومسارات العمل وأدلة الاستخدام.">
+  <meta name="description" content="مهارة للرسم الجغرافي العلمي: إنشاء مشهد جديد، تعديل المحتوى، أو تغيير كاميرا المشهد نفسه. تعريف وأدلة استخدام بالعربية والإنجليزية.">
   <meta name="theme-color" content="#183d35">
   <title>الرسم الجغرافي العلمي | Scientific Geomorphology Illustration</title>
   <link rel="icon" type="image/png" href="assets/branding/logo-selected.png">
   <link rel="stylesheet" href="web/site.css">
-  <script src="web/site.js" defer></script>
+  <script src="web/i18n.js" defer></script><script src="web/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
@@ -20,9 +20,9 @@
       </a>
       <nav class="main-nav" aria-label="التنقل الرئيسي">
         <a href="#gallery">معرض الأعمال</a>
-        <a href="#paths">كيف تعمل؟</a>
+        <a href="#operations">نوع المهمة</a>
         <a href="#start" class="nav-action">استخدم المهارة <span aria-hidden="true">↗</span></a>
-      </nav>
+      <button class="language-toggle" id="language-toggle" type="button" lang="en" dir="ltr" aria-label="Switch to English" hidden>English <span aria-hidden="true">⇄</span></button></nav>
     </div>
   </header>
 
@@ -31,20 +31,21 @@
       <div class="shell hero-grid">
         <div class="hero-copy">
           <p class="eyebrow"><span></span> حيث يلتقي العلم بالرسم</p>
-          <h1 id="hero-title">الجغرافيا،<br>كما لم <em>ترسمها</em><br> من قبل.</h1>
-          <p class="hero-intro">حوّل تضاريس الأرض وظواهرها وعلاقة الإنسان بها إلى رسوم علمية تحكي الفكرة بوضوح؛ من خريطتك، أو بياناتك، أو وصفك وحده.</p>
+          <h1 id="hero-title">فكرتك،<br>في صورة <em>علمية.</em>
+</h1>
+          <p class="hero-intro">أنشئ مشهدًا جديدًا، أو عدّل محتواه، أو غيّر الكاميرا لترى المشهد نفسه من زاوية أخرى. كل عملية تبدأ بفهم طلبك، وتحافظ على منطق المكان.</p>
           <div class="hero-actions">
-            <a class="button button-dark" href="#gallery">استكشف المعرض <span aria-hidden="true">↙</span></a>
-            <a class="text-link" href="#paths">اكتشف مسار رسمك <span aria-hidden="true">←</span></a>
+            <a class="button button-dark" href="#operations">اختر نوع مهمتك <span aria-hidden="true">↙</span></a>
+            <a class="text-link" href="#gallery">استكشف الأعمال <span aria-hidden="true">←</span></a>
           </div>
           <div class="hero-facts" aria-label="لمحة عن المهارة">
-            <span><strong>٢٠</strong> نموذجًا مرئيًا</span>
-            <span><strong>٤</strong> مسارات للبدء</span>
-            <span><strong dir="ltr">2D / 3D</strong> اختيارك في العرض</span>
-          </div>
+<span><strong>٣</strong> عمليات مستقلة</span><span><strong>٤</strong> طرق للإدخال</span><span><strong dir="ltr">2D / 3D</strong> اختيارك في العرض</span>
+</div>
         </div>
         <figure class="hero-art">
-          <div class="art-label"><span class="status-dot"></span> من منتجات المهارة <span dir="ltr">NO. 18 / 20</span></div>
+          <div class="art-label">
+<span class="status-dot"></span> من منتجات المهارة <span dir="ltr">NO. 18 / 20</span>
+</div>
           <a href="assets/gallery/natural-environments-world-map.webp" class="hero-image-link" data-gallery="natural-environments-world-map" aria-label="معاينة خريطة العالم للبيئات الطبيعية">
             <img src="assets/gallery/natural-environments-world-map.webp" width="1600" height="1131" alt="خريطة مصورة للعالم تجمع البيئات الطبيعية وتضاريس القارات" fetchpriority="high" decoding="async">
             <span class="image-open" aria-hidden="true">↗</span>
@@ -53,20 +54,118 @@
           <span class="art-coordinate" aria-hidden="true" dir="ltr">SCIENCE × ILLUSTRATION</span>
         </figure>
       </div>
-      <div class="shell hero-bottom"><span>رسمٌ يشرح العلاقات، ويترك مساحةً لاختيارك.</span><a href="#about" aria-label="اقرأ عن فكرة المهارة">تابع الرحلة <span aria-hidden="true">↓</span></a></div>
+      <div class="shell hero-bottom">
+<span>رسمٌ يشرح العلاقات، ويترك مساحةً لاختيارك.</span><a href="#about" aria-label="اقرأ عن فكرة المهارة">تابع الرحلة <span aria-hidden="true">↓</span></a>
+</div>
+    </section>
+
+    <section class="operations-section section-space shell" id="operations" aria-labelledby="operations-title">
+<div class="section-heading">
+<div>
+<p class="eyebrow">المطلوب أولًا <span class="section-number">01 /</span></p>
+<h2 id="operations-title">ثلاث مهام.<br><em>ولكلٍّ منطقها.</em>
+</h2>
+</div>
+<p class="section-summary">نوع المهمة يحدد ما يتغير وما يبقى. بعده نختار طريقة الإدخال المناسبة، دون خلط الإنشاء بتغيير الكاميرا.</p>
+</div>
+<div class="operation-grid">
+<article class="operation-card"><span class="operation-tag" lang="en" dir="ltr">01 / CREATE</span><h3>أنشئ مشهدًا جديدًا</h3>
+<p>نؤلف توزيع العناصر وفق فكرتك وقيودك، من الوصف أو بمساعدة بيانات ومراجع. أنت تحدد ما تريد أن تحكيه الصورة.</p>
+<div class="operation-rule">
+<strong>نقطة البداية</strong><span>فكرتك ومتطلبات المشهد</span>
+</div></article>
+<article class="operation-card"><span class="operation-tag" lang="en" dir="ltr">02 / EDIT</span><h3>عدّل محتوى مشهدك</h3>
+<p>الصورة المختارة أصل التحرير. يتغير الجزء المطلوب، وتبقى بقية العناصر والمنظور والمقاس ضمن حدود التعديل.</p>
+<div class="operation-rule">
+<strong>ما يتغير</strong><span>المحتوى الذي طلبت تعديله</span>
+</div></article>
+<article class="operation-card operation-card-camera"><span class="operation-tag" lang="en" dir="ltr">03 / CAMERA</span><h3>غيّر الكاميرا فقط</h3>
+<p>نستخدم الصورة المرفوعة أو المولدة سابقًا لرؤية المشهد نفسه من الموضع والارتفاع والزاوية المطلوبة، مع ثبات مواقع العناصر وعلاقاتها.</p>
+<div class="operation-rule">
+<strong>ما يبقى ثابتًا</strong><span>هوية المشهد ومحتواه وعلاقاته</span>
+</div></article>
+</div>
+<p class="operation-footnote">استلام صورة لا يحدد المهمة وحده؛ قد تكون أصل التحرير أو مجرد مرجع. تغيير الكاميرا لا يجيز تأليف مشهد بديل.</p>
+</section><section class="camera-section section-space" id="camera" aria-labelledby="camera-title"><div class="shell camera-layout">
+<div class="camera-intro">
+<p class="eyebrow">نفس المشهد، رؤية أخرى <span class="section-number">02 /</span></p>
+<h2 id="camera-title">تتغيّر الكاميرا.<br><em>ويبقى المكان.</em>
+</h2>
+<p>تُفهم اللقطة من توزيع المشهد وموضع الكاميرا، وتُراجع العلاقات والمنظور في الناتج الفعلي.</p>
+<a class="text-link" href="references/viewpoint-reframing.md">دليل تغيير المنظور <span aria-hidden="true">←</span></a>
+</div>
+<div class="camera-steps">
+<article><span class="camera-step">01</span><div>
+<h3>مرجع مكاني واضح</h3>
+<p>أين البحر واليابس والظواهر بالنسبة لبعضها؟ نرث توزيع المشهد الموجود، ونحسم الاتجاهات الناقصة إذا أثرت في الطلب.</p>
+</div></article><article><span class="camera-step">02</span><div>
+<h3>موضع وارتفاع واتجاه نظر</h3>
+<p>تُوضع الكاميرا داخل المرجع نفسه. يتغير منظور المشهد كله بصورة متسقة، بدل تحريك الظواهر منفردة أو تثبيت مواقعها القديمة على الشاشة.</p>
+</div></article><article><span class="camera-step">03</span><div>
+<h3>حجب طبيعي وظهور مقصود</h3>
+<p>قد يحجب جبل ما وراءه. وإذا اشترطت ظهور جزء معين، نراجع اتجاهه وما يحجبه وإمكان قراءته، دون نقل التضاريس لإظهاره.</p>
+</div></article>
+</div>
+<div class="camera-example">
+<span class="camera-example-label">مثال للتوضيح</span><p>إذا كان البحر جنوب اليابس وفق مرجعك، فالكاميرا في البحر جنوب الساحل تنظر شمالًا نحو اليابس. وجود البحر أسفل الصورة وحده لا يثبت تنفيذ هذا الاتجاه.</p>
+</div>
+</div></section><section class="paths-section section-space shell" id="paths" aria-labelledby="paths-title">
+      <div class="section-heading">
+<div>
+<p class="eyebrow">ابدأ بما لديك <span class="section-number">03 /</span></p>
+<h2 id="paths-title">أربعة أبواب.<br>والنتيجة <em>لغتك البصرية.</em>
+</h2>
+</div>
+<p class="section-summary">نوع العملية شيء، والمدخلات شيء آخر. ابدأ بما لديك: خريطة، بيانات، حدود منطقة، أو وصف بالكلمات.</p>
+</div>
+      <div class="route-grid">
+        <article class="route-card"><div class="route-top">
+<span class="route-number">01</span><svg viewbox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="7" y="9" width="34" height="30" rx="2"></rect><path d="m7 30 11-12 11 13 5-6 7 8M31 16h4"></path></svg>
+</div>
+<p class="route-kicker">لديّ صورة أو خريطة</p>
+<h3>ارسم على أساسٍ موجود.</h3>
+<p>خريطة عادية أو مسندة جغرافيًا؛ تُضاف الظواهر المطلوبة مع احترام الأبعاد والمنظور والعناصر المحمية.</p>
+<span class="route-input">المدخل: PNG / JPEG / خريطة ممسوحة</span></article>
+        <article class="route-card"><div class="route-top">
+<span class="route-number">02</span><svg viewbox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m24 8 17 9-17 9L7 17l17-9ZM7 24l17 9 17-9M7 31l17 9 17-9"></path></svg>
+</div>
+<p class="route-kicker">لديّ خريطة وبيانات مساعدة</p>
+<h3>دع البيانات تُرشد الرسم.</h3>
+<p>مسار وادٍ أو نهر، حدود ظاهرة أو نموذج ارتفاع؛ ترشد المواضع والتضاريس وتتحول إلى صورة بأسلوب توضيحي.</p>
+<span class="route-input">المدخل: خريطة + طبقات / DEM اختياري</span></article>
+        <article class="route-card"><div class="route-top">
+<span class="route-number">03</span><svg viewbox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m10 12 14-5 15 9-3 17-16 8L8 27l2-15Z" stroke-dasharray="3 3"></path><path d="m13 29 9-12 8 9 5-5M22 17v6"></path></svg>
+</div>
+<p class="route-kicker">لديّ حدود منطقة</p>
+<h3>من المنطقة إلى مشهد.</h3>
+<p>حدود دراسة أو ملفات GIS دون صورة؛ تُبنى منها لوحة جديدة، مع الاستفادة من التضاريس المتاحة والبحث المناسب.</p>
+<span class="route-input">المدخل: حدود / Shapefile / بيانات منطقة</span></article>
+        <article class="route-card route-card-featured"><div class="route-top">
+<span class="route-number">04</span><svg viewbox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 30V10h28v20H25l-9 8v-8h-6ZM17 17h14M17 23h9"></path><path d="m35 34 2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4Z"></path></svg>
+</div>
+<p class="route-kicker">لديّ فكرة فقط</p>
+<h3>الكلمات تكفي للبداية.</h3>
+<p>صف بيئة أو ظاهرة أو قصة؛ يمكن إنشاء رسم ثنائي الأبعاد أو مشهد يبدو ثلاثي الأبعاد دون ملفات بيانات.</p>
+<span class="route-input">المدخل: وصفك، ومراجع اختيارية</span></article>
+      </div>
+      <a href="references/intake-and-four-modes.md" class="text-link route-guide">اقرأ دليل اختيار المسار <span aria-hidden="true">←</span></a>
     </section>
 
     <section class="about-section shell section-space" id="about" aria-labelledby="about-title">
       <div class="section-intro">
-        <p class="eyebrow">الفكرة وراء التفاصيل <span class="section-number">01 /</span></p>
-        <h2 id="about-title">صورة جميلة.<br><span class="muted">ومنطقٌ يربط كل جزء.</span></h2>
+        <p class="eyebrow">الفكرة وراء التفاصيل <span class="section-number">04 /</span></p>
+        <h2 id="about-title">صورة جميلة.<br><span class="muted">ومنطقٌ يربط كل جزء.</span>
+</h2>
       </div>
       <div class="about-content">
         <p class="large-copy">للنهر مسار، وللرواسب حركة، وللنبات بيئة، وللمنشأة البشرية موقع وخدمات. تبدأ المهارة بفهم هذه الروابط، ثم تترجمها إلى لغة بصرية مقروءة.</p>
         <div class="principle-grid">
-          <article><span class="mini-symbol" aria-hidden="true">⌁</span><h3>الفكرة تقود الصورة</h3><p>موضوعك هو نقطة البداية. الأمثلة تُلهم الألوان والتكوين، ولا تحصر ما يمكنك طلبه.</p></article>
-          <article><span class="mini-symbol" aria-hidden="true">◎</span><h3>خريطتك لها الأولوية</h3><p>أبعاد اللوحة ومنظورها ونصوصها وعناصرها المحمية تبقى مرجعًا للتعديل المطلوب.</p></article>
-          <article><span class="mini-symbol" aria-hidden="true">↝</span><h3>العلم حاضر في الرسم</h3><p>بحثٌ عند الحاجة، وعلاقات مكانية وسببية تراعي الماء والتضاريس والمناخ والإنسان.</p></article>
+          <article><span class="mini-symbol" aria-hidden="true">⌁</span><h3>الفكرة تقود الصورة</h3>
+<p>موضوعك هو نقطة البداية. الأمثلة تُلهم الألوان والتكوين، ولا تحصر ما يمكنك طلبه.</p></article>
+          <article><span class="mini-symbol" aria-hidden="true">◎</span><h3>خريطتك لها الأولوية</h3>
+<p>أبعاد اللوحة ومنظورها ونصوصها وعناصرها المحمية تبقى مرجعًا للتعديل المطلوب.</p></article>
+          <article><span class="mini-symbol" aria-hidden="true">↝</span><h3>العلم حاضر في الرسم</h3>
+<p>بحثٌ عند الحاجة، وعلاقات مكانية وسببية تراعي الماء والتضاريس والمناخ والإنسان.</p></article>
         </div>
       </div>
     </section>
@@ -74,7 +173,11 @@
     <section class="gallery-section section-space" id="gallery" aria-labelledby="gallery-title">
       <div class="shell">
         <div class="section-heading">
-          <div><p class="eyebrow">أرضٌ واحدة، حكاياتٌ كثيرة <span class="section-number">02 /</span></p><h2 id="gallery-title">أطلس من <em>الإمكانات.</em></h2></div>
+          <div>
+<p class="eyebrow">أرضٌ واحدة، حكاياتٌ كثيرة <span class="section-number">05 /</span></p>
+<h2 id="gallery-title">أطلس من <em>الإمكانات.</em>
+</h2>
+</div>
           <p class="section-summary">٢٠ صورة من منتجات المهارة؛ من باطن الأرض إلى الغلاف الجوي، ومن البيئات الطبيعية إلى أثر الإنسان.</p>
         </div>
         <div class="gallery-toolbar" id="gallery-tools" hidden>
@@ -84,7 +187,7 @@
             <button type="button" class="filter-button" data-filter="human" aria-pressed="false">الإنسان والبيئة</button>
             <button type="button" class="filter-button" data-filter="overview" aria-pressed="false">خرائط وبانوراما</button>
           </div>
-          <label class="search-field"><span class="visually-hidden">ابحث في المعرض</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input type="search" id="gallery-search" placeholder="ابحث عن بيئة أو ظاهرة…" autocomplete="off"></label>
+          <label class="search-field"><span class="visually-hidden">ابحث في المعرض</span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input type="search" id="gallery-search" placeholder="ابحث عن بيئة أو ظاهرة…" autocomplete="off"></label>
         </div>
         <p class="gallery-count" id="gallery-count" aria-live="polite" aria-atomic="true" hidden>عرض ٢٠ من ٢٠ عملًا</p>
         <noscript><p class="gallery-note">اختر أي صورة لفتح معاينتها. يتاح البحث والتكبير داخل الصفحة عند تفعيل JavaScript.</p></noscript>
@@ -92,147 +195,277 @@
           <!-- Product cards are static so every work remains available without JavaScript. -->
           <article class="gallery-card" data-id="volcanic-environment" data-category="natural" data-keywords="volcano lava geological cutaway بركان حمم صهارة جيولوجيا قطاع">
             <a href="assets/gallery/volcanic-environment.webp" class="gallery-image" data-gallery="volcanic-environment" aria-labelledby="title-volcanic-environment"><img src="assets/gallery/thumbs/volcanic-environment.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم توضيحي لبيئة بركانية وامتدادها تحت السطح"><span class="card-index" aria-hidden="true">01</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-volcanic-environment">البيئة البركانية</h3><p>تضاريس بركانية وعلاقات فوق السطح وتحته.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-volcanic-environment">البيئة البركانية</h3>
+<p>تضاريس بركانية وعلاقات فوق السطح وتحته.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="tectonic-environment" data-category="natural" data-keywords="tectonics folds faults section تكتونية طيات صدوع جيولوجيا قطاع">
             <a href="assets/gallery/tectonic-environment.webp" class="gallery-image" data-gallery="tectonic-environment" aria-labelledby="title-tectonic-environment"><img src="assets/gallery/thumbs/tectonic-environment.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم توضيحي للتضاريس والبنيات التكتونية"><span class="card-index" aria-hidden="true">02</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-tectonic-environment">البيئة التكتونية</h3><p>طيات وصدوع وبنية الأرض في تكوين مقروء.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-tectonic-environment">البيئة التكتونية</h3>
+<p>طيات وصدوع وبنية الأرض في تكوين مقروء.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="mountain-environment" data-category="natural" data-keywords="mountain glacier valley altitudinal transition جبل جبال جليد وادي ارتفاع">
             <a href="assets/gallery/mountain-environment.webp" class="gallery-image" data-gallery="mountain-environment" aria-labelledby="title-mountain-environment"><img src="assets/gallery/thumbs/mountain-environment.webp" width="640" height="482" loading="lazy" decoding="async" alt="رسم لجبال وأودية وتدرج مظاهر البيئة مع الارتفاع"><span class="card-index" aria-hidden="true">03</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-mountain-environment">البيئة الجبلية</h3><p>قمم وأودية وانتقالات بيئية عبر الارتفاع.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-mountain-environment">البيئة الجبلية</h3>
+<p>قمم وأودية وانتقالات بيئية عبر الارتفاع.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="coastal-environment" data-category="natural" data-keywords="coast delta shoreline mangrove ساحل شاطئ دلتا مانجروف بحر">
             <a href="assets/gallery/coastal-environment.webp" class="gallery-image" data-gallery="coastal-environment" aria-labelledby="title-coastal-environment"><img src="assets/gallery/thumbs/coastal-environment.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم لمظاهر ساحلية عند التقاء اليابس بالبحر"><span class="card-index" aria-hidden="true">04</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-coastal-environment">البيئة الساحلية</h3><p>خط الساحل ومظاهره عند التقاء اليابس والماء.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-coastal-environment">البيئة الساحلية</h3>
+<p>خط الساحل ومظاهره عند التقاء اليابس والماء.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="karst-environment" data-category="natural" data-keywords="karst cave groundwater cutaway كارست كهوف كهف مياه جوفية قطاع">
             <a href="assets/gallery/karst-environment.webp" class="gallery-image" data-gallery="karst-environment" aria-labelledby="title-karst-environment"><img src="assets/gallery/thumbs/karst-environment.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم لبيئة كارستية وكهوف ومياه تحت السطح"><span class="card-index" aria-hidden="true">05</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-karst-environment">البيئة الكارستية</h3><p>قصة الماء والصخر بين السطح والكهوف.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-karst-environment">البيئة الكارستية</h3>
+<p>قصة الماء والصخر بين السطح والكهوف.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="savanna-grasslands-lakes-and-wetlands" data-category="natural" data-keywords="savanna grassland lake wetland transition سافانا سهول عشبية بحيرات مستنقعات مياه">
             <a href="assets/gallery/savanna-grasslands-lakes-and-wetlands.webp" class="gallery-image" data-gallery="savanna-grasslands-lakes-and-wetlands" aria-labelledby="title-savanna-grasslands-lakes-and-wetlands"><img src="assets/gallery/thumbs/savanna-grasslands-lakes-and-wetlands.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم للسافانا والسهول العشبية والبحيرات والمستنقعات"><span class="card-index" aria-hidden="true">06</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-savanna-grasslands-lakes-and-wetlands">بيئة السافانا والسهول العشبية والبحيرات والمستنقعات</h3><p>تدرجات الغطاء النباتي وبيئات المياه الضحلة.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-savanna-grasslands-lakes-and-wetlands">بيئة السافانا والسهول العشبية والبحيرات والمستنقعات</h3>
+<p>تدرجات الغطاء النباتي وبيئات المياه الضحلة.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="desert-environment" data-category="natural" data-keywords="desert wadi dune oasis aquifer صحراء صحراوية وادي كثبان واحة مياه جوفية">
             <a href="assets/gallery/desert-environment.webp" class="gallery-image" data-gallery="desert-environment" aria-labelledby="title-desert-environment"><img src="assets/gallery/thumbs/desert-environment.webp" width="640" height="481" loading="lazy" decoding="async" alt="رسم لبيئة صحراوية متنوعة المظاهر والتضاريس"><span class="card-index" aria-hidden="true">07</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-desert-environment">بيئة الصحراء</h3><p>رمال وصخور وأودية في مشهد صحراوي مترابط.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-desert-environment">بيئة الصحراء</h3>
+<p>رمال وصخور وأودية في مشهد صحراوي مترابط.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="forest-environment" data-category="natural" data-keywords="forest canopy river wetland delta غابة غابات نهر نباتات مستنقعات دلتا">
             <a href="assets/gallery/forest-environment.webp" class="gallery-image" data-gallery="forest-environment" aria-labelledby="title-forest-environment"><img src="assets/gallery/thumbs/forest-environment.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم لغطاء غابي ومجاري مياه مترابطة"><span class="card-index" aria-hidden="true">08</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-forest-environment">بيئة الغابات</h3><p>غطاء نباتي كثيف تتخلله مسارات الماء.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-forest-environment">بيئة الغابات</h3>
+<p>غطاء نباتي كثيف تتخلله مسارات الماء.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="atmospheric-environment" data-category="natural" data-keywords="atmosphere cloud rain storm aurora غلاف جوي سحب مطر عاصفة شفق مناخ">
             <a href="assets/gallery/atmospheric-environment.webp" class="gallery-image" data-gallery="atmospheric-environment" aria-labelledby="title-atmospheric-environment"><img src="assets/gallery/thumbs/atmospheric-environment.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم لظواهر الغلاف الجوي والسحب والأمطار"><span class="card-index" aria-hidden="true">09</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-atmospheric-environment">بيئة الغلاف الجوي</h3><p>ظواهر الطقس والسماء في مشهد تعليمي.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-atmospheric-environment">بيئة الغلاف الجوي</h3>
+<p>ظواهر الطقس والسماء في مشهد تعليمي.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="water-environment" data-category="natural" data-keywords="water ocean circulation surface wave column مياه محيط تيارات أمواج بحر">
             <a href="assets/gallery/water-environment.webp" class="gallery-image" data-gallery="water-environment" aria-labelledby="title-water-environment"><img src="assets/gallery/thumbs/water-environment.webp" width="640" height="480" loading="lazy" decoding="async" alt="رسم لبيئة مائية وظواهر عند السطح وتحته"><span class="card-index" aria-hidden="true">10</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-water-environment">بيئة المياه</h3><p>السطح والعمق وحركة الماء في لوحة واحدة.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-water-environment">بيئة المياه</h3>
+<p>السطح والعمق وحركة الماء في لوحة واحدة.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="ocean-floor-environment" data-category="natural" data-keywords="ocean floor bathymetry ridge trench cutaway قاع محيط أعماق حيد خندق قطاع بحر">
             <a href="assets/gallery/ocean-floor-environment.webp" class="gallery-image" data-gallery="ocean-floor-environment" aria-labelledby="title-ocean-floor-environment"><img src="assets/gallery/thumbs/ocean-floor-environment.webp" width="640" height="480" loading="lazy" decoding="async" alt="رسم يكشف تضاريس قاع المحيط"><span class="card-index" aria-hidden="true">11</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">البيئات الطبيعية</span><h3 id="title-ocean-floor-environment">بيئة قاع المحيط</h3><p>عالم التضاريس الممتد تحت سطح البحر.</p></div>
+            <div class="card-body">
+<span class="card-category">البيئات الطبيعية</span><h3 id="title-ocean-floor-environment">بيئة قاع المحيط</h3>
+<p>عالم التضاريس الممتد تحت سطح البحر.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="environmental-features-collection" data-category="overview" data-keywords="multi environment composition cross section تجميع ظاهرات بيئات قطاع بانوراما">
             <a href="assets/gallery/environmental-features-collection.webp" class="gallery-image" data-gallery="environmental-features-collection" aria-labelledby="title-environmental-features-collection"><img src="assets/gallery/thumbs/environmental-features-collection.webp" width="640" height="480" loading="lazy" decoding="async" alt="لوحة تجمع ظواهر من بيئات طبيعية متعددة"><span class="card-index" aria-hidden="true">12</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">خرائط وبانوراما</span><h3 id="title-environmental-features-collection">تجميع بعض ظاهرات البيئات</h3><p>مظاهر متعددة تجمعها لغة بصرية واحدة.</p></div>
+            <div class="card-body">
+<span class="card-category">خرائط وبانوراما</span><h3 id="title-environmental-features-collection">تجميع بعض ظاهرات البيئات</h3>
+<p>مظاهر متعددة تجمعها لغة بصرية واحدة.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="human-interaction-with-seas-and-oceans" data-category="human" data-keywords="human environment ocean cable pipeline offshore بشر بحار محيطات كابلات أنابيب منصات">
             <a href="assets/gallery/human-interaction-with-seas-and-oceans.webp" class="gallery-image" data-gallery="human-interaction-with-seas-and-oceans" aria-labelledby="title-human-interaction-with-seas-and-oceans"><img src="assets/gallery/thumbs/human-interaction-with-seas-and-oceans.webp" width="640" height="481" loading="lazy" decoding="async" alt="رسم لأنشطة الإنسان والبنية الأساسية في البحار والمحيطات"><span class="card-index" aria-hidden="true">13</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-seas-and-oceans">تفاعل البشر مع البحار والمحيطات</h3><p>أنشطة بحرية ومسارات خدمات فوق الماء وتحته.</p></div>
+            <div class="card-body">
+<span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-seas-and-oceans">تفاعل البشر مع البحار والمحيطات</h3>
+<p>أنشطة بحرية ومسارات خدمات فوق الماء وتحته.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="human-interaction-with-glacial-environments" data-category="human" data-keywords="human environment glacial polar research station بشر جليد قطب بحث محطة">
             <a href="assets/gallery/human-interaction-with-glacial-environments.webp" class="gallery-image" data-gallery="human-interaction-with-glacial-environments" aria-labelledby="title-human-interaction-with-glacial-environments"><img src="assets/gallery/thumbs/human-interaction-with-glacial-environments.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم لتفاعل الإنسان مع بيئة جليدية"><span class="card-index" aria-hidden="true">14</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-glacial-environments">تفاعل البشر مع البيئة الجليدية</h3><p>الحضور البشري في بيئات البرودة والجليد.</p></div>
+            <div class="card-body">
+<span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-glacial-environments">تفاعل البشر مع البيئة الجليدية</h3>
+<p>الحضور البشري في بيئات البرودة والجليد.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="human-interaction-with-coasts" data-category="human" data-keywords="human environment coast harbor tourism بشر ساحل ميناء سياحة عمران">
             <a href="assets/gallery/human-interaction-with-coasts.webp" class="gallery-image" data-gallery="human-interaction-with-coasts" aria-labelledby="title-human-interaction-with-coasts"><img src="assets/gallery/thumbs/human-interaction-with-coasts.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم لأنشطة بشرية وعمران على الساحل"><span class="card-index" aria-hidden="true">15</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-coasts">تفاعل البشر مع الساحل</h3><p>موانئ وعمران وأنشطة على حافة اليابس.</p></div>
+            <div class="card-body">
+<span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-coasts">تفاعل البشر مع الساحل</h3>
+<p>موانئ وعمران وأنشطة على حافة اليابس.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="human-interaction-with-deserts" data-category="human" data-keywords="human environment desert energy water supply بشر صحراء طاقة مياه عمران">
             <a href="assets/gallery/human-interaction-with-deserts.webp" class="gallery-image" data-gallery="human-interaction-with-deserts" aria-labelledby="title-human-interaction-with-deserts"><img src="assets/gallery/thumbs/human-interaction-with-deserts.webp" width="640" height="462" loading="lazy" decoding="async" alt="رسم لعلاقة الإنسان بالطاقة والماء في البيئة الصحراوية"><span class="card-index" aria-hidden="true">16</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-deserts">تفاعل البشر مع الصحراء</h3><p>الطاقة والمياه والاستقرار في بيئة جافة.</p></div>
+            <div class="card-body">
+<span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-deserts">تفاعل البشر مع الصحراء</h3>
+<p>الطاقة والمياه والاستقرار في بيئة جافة.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="human-interaction-with-forests" data-category="human" data-keywords="human environment forest agriculture infrastructure بشر غابات زراعة بنية أساسية عمران">
             <a href="assets/gallery/human-interaction-with-forests.webp" class="gallery-image" data-gallery="human-interaction-with-forests" aria-labelledby="title-human-interaction-with-forests"><img src="assets/gallery/thumbs/human-interaction-with-forests.webp" width="640" height="482" loading="lazy" decoding="async" alt="رسم لتجاور الغابات والزراعة والمنشآت البشرية"><span class="card-index" aria-hidden="true">17</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-forests">تفاعل البشر مع الغابات</h3><p>حياة وأنشطة بشرية ضمن المشهد الغابي.</p></div>
+            <div class="card-body">
+<span class="card-category">الإنسان والبيئة</span><h3 id="title-human-interaction-with-forests">تفاعل البشر مع الغابات</h3>
+<p>حياة وأنشطة بشرية ضمن المشهد الغابي.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="natural-environments-world-map" data-category="overview" data-keywords="map world biome illustrated relief خريطة عالم بيئات طبيعية قارات تضاريس">
             <a href="assets/gallery/natural-environments-world-map.webp" class="gallery-image" data-gallery="natural-environments-world-map" aria-labelledby="title-natural-environments-world-map"><img src="assets/gallery/thumbs/natural-environments-world-map.webp" width="640" height="452" loading="lazy" decoding="async" alt="خريطة مصورة للعالم توضح بيئاته الطبيعية"><span class="card-index" aria-hidden="true">18</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">خرائط وبانوراما</span><h3 id="title-natural-environments-world-map">خريطة العالم للبيئات الطبيعية</h3><p>المشهد البيئي على امتداد خريطة العالم.</p></div>
+            <div class="card-body">
+<span class="card-category">خرائط وبانوراما</span><h3 id="title-natural-environments-world-map">خريطة العالم للبيئات الطبيعية</h3>
+<p>المشهد البيئي على امتداد خريطة العالم.</p>
+</div>
           </article>
           <article class="gallery-card gallery-card-panorama" data-id="environments-overview" data-category="overview" data-keywords="overview wide panorama transition section بيئات نظرة عامة بانوراما قطاع">
             <a href="assets/gallery/environments-overview.webp" class="gallery-image" data-gallery="environments-overview" aria-labelledby="title-environments-overview"><img src="assets/gallery/thumbs/environments-overview.webp" width="640" height="213" loading="lazy" decoding="async" alt="بانوراما عريضة تجمع الجبال والغابات والصحارى والسواحل وقاع المحيط"><span class="card-index" aria-hidden="true">19</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">خرائط وبانوراما</span><h3 id="title-environments-overview">نظرة عامة للبيئات</h3><p>رحلة بصرية متصلة من القمم إلى أعماق المحيط.</p></div>
+            <div class="card-body">
+<span class="card-category">خرائط وبانوراما</span><h3 id="title-environments-overview">نظرة عامة للبيئات</h3>
+<p>رحلة بصرية متصلة من القمم إلى أعماق المحيط.</p>
+</div>
           </article>
           <article class="gallery-card" data-id="ancient-civilizations" data-category="human" data-keywords="human environment ancient civilizations heritage cultural landscape حضارات قديمة تراث عمران ثقافة آثار">
             <a href="assets/gallery/ancient-civilizations.webp" class="gallery-image" data-gallery="ancient-civilizations" aria-labelledby="title-ancient-civilizations"><img src="assets/gallery/thumbs/ancient-civilizations.webp" width="640" height="462" loading="lazy" decoding="async" alt="لوحة توضيحية تجمع مشاهد من حضارات قديمة وعلاقتها بالمكان"><span class="card-index" aria-hidden="true">20</span><span class="card-expand" aria-hidden="true">↗</span></a>
-            <div class="card-body"><span class="card-category">الإنسان والبيئة</span><h3 id="title-ancient-civilizations">الحضارات القديمة</h3><p>عمارة وتراث ومشاهد ثقافية تستحضر المكان.</p></div>
+            <div class="card-body">
+<span class="card-category">الإنسان والبيئة</span><h3 id="title-ancient-civilizations">الحضارات القديمة</h3>
+<p>عمارة وتراث ومشاهد ثقافية تستحضر المكان.</p>
+</div>
           </article>
         </div>
-        <div class="empty-state" id="gallery-empty" hidden><span aria-hidden="true">⌕</span><h3>لم نجد عملًا بهذه الكلمات.</h3><p>جرّب «ماء» أو «صحراء» أو اختر عرض الكل.</p><button type="button" class="text-link" id="reset-gallery">إعادة ضبط المعرض <span aria-hidden="true">←</span></button></div>
-        <div class="gallery-footnote"><span aria-hidden="true">✳</span><p>هذه أمثلة من المنتجات، وليست قائمة بالموضوعات المتاحة. يمكن أن يبدأ رسمك بفكرة جديدة تمامًا. تُراجع التفاصيل العلمية لكل طلب على حدة.</p><a href="assets/style-examples/catalog.json">بيانات المجموعة <span aria-hidden="true">↗</span></a></div>
+        <div class="empty-state" id="gallery-empty" hidden>
+<span aria-hidden="true">⌕</span><h3>لم نجد عملًا بهذه الكلمات.</h3>
+<p>جرّب «ماء» أو «صحراء» أو اختر عرض الكل.</p>
+<button type="button" class="text-link" id="reset-gallery">إعادة ضبط المعرض <span aria-hidden="true">←</span></button>
+</div>
+        <div class="gallery-footnote">
+<span aria-hidden="true">✳</span><p>هذه أمثلة من المنتجات، وليست قائمة بالموضوعات المتاحة. يمكن أن يبدأ رسمك بفكرة جديدة تمامًا. تُراجع التفاصيل العلمية لكل طلب على حدة.</p>
+<a href="assets/style-examples/catalog.json">بيانات المجموعة <span aria-hidden="true">↗</span></a>
+</div>
       </div>
-    </section>
-
-    <section class="paths-section section-space shell" id="paths" aria-labelledby="paths-title">
-      <div class="section-heading"><div><p class="eyebrow">ابدأ بما لديك <span class="section-number">03 /</span></p><h2 id="paths-title">أربعة أبواب.<br>والنتيجة <em>لغتك البصرية.</em></h2></div><p class="section-summary">لا تحتاج نقطة بداية مثالية. اختر المدخل الأقرب إليك، ثم تحسم المهارة معك التفاصيل المؤثرة قبل الرسم.</p></div>
-      <div class="route-grid">
-        <article class="route-card"><div class="route-top"><span class="route-number">01</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="7" y="9" width="34" height="30" rx="2"></rect><path d="m7 30 11-12 11 13 5-6 7 8M31 16h4"></path></svg></div><p class="route-kicker">لديّ صورة أو خريطة</p><h3>ارسم على أساسٍ موجود.</h3><p>خريطة عادية أو مسندة جغرافيًا؛ تُضاف الظواهر المطلوبة مع احترام الأبعاد والمنظور والعناصر المحمية.</p><span class="route-input">المدخل: PNG / JPEG / خريطة ممسوحة</span></article>
-        <article class="route-card"><div class="route-top"><span class="route-number">02</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m24 8 17 9-17 9L7 17l17-9ZM7 24l17 9 17-9M7 31l17 9 17-9"></path></svg></div><p class="route-kicker">لديّ خريطة وبيانات مساعدة</p><h3>دع البيانات تُرشد الرسم.</h3><p>مسار وادٍ أو نهر، حدود ظاهرة أو نموذج ارتفاع؛ ترشد المواضع والتضاريس وتتحول إلى صورة بأسلوب توضيحي.</p><span class="route-input">المدخل: خريطة + طبقات / DEM اختياري</span></article>
-        <article class="route-card"><div class="route-top"><span class="route-number">03</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m10 12 14-5 15 9-3 17-16 8L8 27l2-15Z" stroke-dasharray="3 3"></path><path d="m13 29 9-12 8 9 5-5M22 17v6"></path></svg></div><p class="route-kicker">لديّ حدود منطقة</p><h3>من المنطقة إلى مشهد.</h3><p>حدود دراسة أو ملفات GIS دون صورة؛ تُبنى منها لوحة جديدة، مع الاستفادة من التضاريس المتاحة والبحث المناسب.</p><span class="route-input">المدخل: حدود / Shapefile / بيانات منطقة</span></article>
-        <article class="route-card route-card-featured"><div class="route-top"><span class="route-number">04</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 30V10h28v20H25l-9 8v-8h-6ZM17 17h14M17 23h9"></path><path d="m35 34 2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4Z"></path></svg></div><p class="route-kicker">لديّ فكرة فقط</p><h3>الكلمات تكفي للبداية.</h3><p>صف بيئة أو ظاهرة أو قصة؛ يمكن إنشاء رسم ثنائي الأبعاد أو مشهد يبدو ثلاثي الأبعاد دون ملفات بيانات.</p><span class="route-input">المدخل: وصفك، ومراجع اختيارية</span></article>
-      </div>
-      <a href="references/intake-and-four-modes.md" class="text-link route-guide">اقرأ دليل اختيار المسار <span aria-hidden="true">←</span></a>
     </section>
 
     <section class="choices-section section-space section-contours" aria-labelledby="choices-title">
       <div class="shell choices-grid">
-        <div class="choices-heading"><p class="eyebrow">تفاصيل صغيرة، فرقٌ كبير <span class="section-number">04 /</span></p><h2 id="choices-title">أنت تختار<br><em>كيف ترى المشهد.</em></h2><p>طريقة العرض، زاوية النظر، المقاس، وحدود المكان: اختيارات مستقلة تُحسم بما يخدم فكرتك.</p><a class="text-link" href="references/camera-and-framing.md">دليل الكاميرا والتغطية <span aria-hidden="true">←</span></a></div>
+        <div class="choices-heading">
+<p class="eyebrow">تفاصيل صغيرة، فرقٌ كبير <span class="section-number">06 /</span></p>
+<h2 id="choices-title">أنت تختار<br><em>كيف ترى المشهد.</em>
+</h2>
+<p>طريقة العرض، زاوية النظر، المقاس، وحدود المكان: اختيارات مستقلة تُحسم بما يخدم فكرتك.</p>
+<a class="text-link" href="references/camera-and-framing.md">دليل الكاميرا والتغطية <span aria-hidden="true">←</span></a>
+</div>
         <div class="choice-list">
-          <article><span class="choice-index">A</span><div><h3>ثنائي الأبعاد أم عمق بصري؟</h3><p>رسم مسطح أو علوي أو قطاع علمي، أو مشهد يبدو ثلاثي الأبعاد بالأحجام والتراكب. كلاهما ممكن من الوصف أو بمساعدة البيانات.</p></div><span class="choice-mark" aria-hidden="true">▱</span></article>
-          <article><span class="choice-index">B</span><div><h3>اختر زاويتك واتساع اللقطة.</h3><p>مستوى العين، منظر مرتفع مائل، أو رأسي من أعلى؛ ولقطة قريبة أو متوسطة أو واسعة. لا تُفرض زاوية ٤٥° على كل مشهد.</p></div><span class="choice-mark" aria-hidden="true">↘</span></article>
-          <article><span class="choice-index">C</span><div><h3>المنطقة المحددة تظلّ هي المنطقة.</h3><p>الابتعاد بالكاميرا يغيّر التكوين، ولا يوسّع حدود الدولة أو نطاق الدراسة. واللوحة الموجودة تحتفظ بمنظورها ونطاق تعديلها.</p></div><span class="choice-mark" aria-hidden="true">⌗</span></article>
-          <article><span class="choice-index">D</span><div><h3>مقاسٌ يناسب وجهتك.</h3><p>ورق قياسي أو عرض × ارتفاع مخصص، مع الاتجاه ودقة الطباعة عند الحاجة. في التعديل، أبعاد صورتك الأصلية هي المرجع.</p></div><span class="choice-mark" aria-hidden="true">↔</span></article>
+          <article><span class="choice-index">A</span><div>
+<h3>ثنائي الأبعاد أم عمق بصري؟</h3>
+<p>رسم مسطح أو علوي أو قطاع علمي، أو مشهد يبدو ثلاثي الأبعاد بالأحجام والتراكب. كلاهما ممكن من الوصف أو بمساعدة البيانات.</p>
+</div>
+<span class="choice-mark" aria-hidden="true">▱</span></article>
+          <article><span class="choice-index">B</span><div>
+<h3>اختر زاويتك واتساع اللقطة.</h3>
+<p>مستوى العين، منظر مرتفع مائل، أو رأسي من أعلى؛ ولقطة قريبة أو متوسطة أو واسعة. لا تُفرض زاوية ٤٥° على كل مشهد.</p>
+</div>
+<span class="choice-mark" aria-hidden="true">↘</span></article>
+          <article><span class="choice-index">C</span><div>
+<h3>المنطقة المحددة تظلّ هي المنطقة.</h3>
+<p>الابتعاد بالكاميرا لا يوسّع حدود المنطقة. وتحتفظ الصورة القائمة بمنظورها في تعديل المحتوى، إلا إذا طلبت تغيير الكاميرا صراحةً.</p>
+</div>
+<span class="choice-mark" aria-hidden="true">⌗</span></article>
+          <article><span class="choice-index">D</span><div>
+<h3>مقاسٌ يناسب وجهتك.</h3>
+<p>ورق قياسي أو عرض × ارتفاع مخصص، مع الاتجاه ودقة الطباعة عند الحاجة. في التعديل، أبعاد صورتك الأصلية هي المرجع.</p>
+</div>
+<span class="choice-mark" aria-hidden="true">↔</span></article>
         </div>
       </div>
     </section>
 
     <section class="tools-section section-space shell" aria-labelledby="tools-title">
-      <div class="section-heading"><div><p class="eyebrow">أدوات تخدم الفكرة <span class="section-number">05 /</span></p><h2 id="tools-title">ما الذي تعمل به المهارة؟</h2></div><p class="section-summary">تعليمات ومراجع وفحوص تنظّم عمل الوكيل، وتستفيد من الأدوات المتاحة في بيئة تشغيلك.</p></div>
+      <div class="section-heading">
+<div>
+<p class="eyebrow">أدوات تخدم الفكرة <span class="section-number">07 /</span></p>
+<h2 id="tools-title">ما الذي تعمل به المهارة؟</h2>
+</div>
+<p class="section-summary">تعليمات ومراجع وفحوص تنظّم عمل الوكيل، وتستفيد من الأدوات المتاحة في بيئة تشغيلك.</p>
+</div>
       <div class="tool-grid">
-        <article><span class="tool-tag">ILLUSTRATE /</span><h3>الرسم والتحرير</h3><p>توجيه أداة الصور المتاحة لإنشاء اللوحات أو تعديل الأجزاء المطلوبة بأسلوب علمي مصوّر وواضح.</p><a href="references/visual-style.md">دليل الأسلوب <span aria-hidden="true">↗</span></a></article>
-        <article><span class="tool-tag">RESEARCH /</span><h3>البحث وفهم الظواهر</h3><p>الرجوع إلى مصادر علمية عند الحاجة لفهم التكوّن والشكل والتوزيع وعلاقات السبب والنتيجة.</p><a href="references/scientific-sources.md">المصادر العلمية <span aria-hidden="true">↗</span></a></article>
-        <article><span class="tool-tag">GUIDE /</span><h3>بيانات جغرافية اختيارية</h3><p>طبقاتك المحلية وDEM تساعد في تحديد المسارات والمواضع والتضاريس، حين تضيف فائدة للمهمة.</p><a href="references/data-and-terrain.md">البيانات والتضاريس <span aria-hidden="true">↗</span></a></article>
-        <article><span class="tool-tag">REVIEW /</span><h3>فحصٌ قبل التسليم</h3><p>مراجعة الأسلوب والمنطق العلمي والنطاق والأبعاد، مع سكربتات لفحص المقاس ومناطق الخريطة المحمية.</p><a href="references/quality-checklist.md">قائمة مراجعة الجودة <span aria-hidden="true">↗</span></a></article>
+        <article><span class="tool-tag">ILLUSTRATE /</span><h3>الرسم والتحرير</h3>
+<p>توجيه أداة الصور المتاحة لإنشاء اللوحات أو تعديل الأجزاء المطلوبة بأسلوب علمي مصوّر وواضح.</p>
+<a href="references/visual-style.md">دليل الأسلوب <span aria-hidden="true">↗</span></a></article>
+        <article><span class="tool-tag">RESEARCH /</span><h3>البحث وفهم الظواهر</h3>
+<p>الرجوع إلى مصادر علمية عند الحاجة لفهم التكوّن والشكل والتوزيع وعلاقات السبب والنتيجة.</p>
+<a href="references/scientific-sources.md">المصادر العلمية <span aria-hidden="true">↗</span></a></article>
+        <article><span class="tool-tag">GUIDE /</span><h3>بيانات جغرافية اختيارية</h3>
+<p>طبقاتك المحلية وDEM تساعد في تحديد المسارات والمواضع والتضاريس، حين تضيف فائدة للمهمة.</p>
+<a href="references/data-and-terrain.md">البيانات والتضاريس <span aria-hidden="true">↗</span></a></article>
+        <article><span class="tool-tag">REVIEW /</span><h3>فحصٌ قبل التسليم</h3>
+<p>مراجعة الأسلوب والمنطق العلمي والنطاق والأبعاد، مع سكربتات لفحص المقاس ومناطق الخريطة المحمية.</p>
+<a href="references/quality-checklist.md">قائمة مراجعة الجودة <span aria-hidden="true">↗</span></a></article>
       </div>
-      <p class="tools-note">تُعرض هنا صور من منتجات المهارة وأدلة استخدامها. يتم الرسم داخل جلسة الوكيل بأدواتها المتاحة؛ والرسم ذو العمق البصري صورة توضيحية، أما النموذج ثلاثي الأبعاد القابل للتحرير فهو طلب مستقل.</p>
+      <p class="tools-note">هذه حزمة تعليمات ومراجع تحتاج إلى أداة رسم أو تحرير متاحة في جلسة الوكيل. يُراجع الناتج الفعلي؛ التعليمات وحدها لا تضمن دقة الكاميرا أو حفظ كل التفاصيل. النموذج ثلاثي الأبعاد القابل للتحرير طلب مستقل.</p>
     </section>
 
     <section class="start-section section-space" id="start" aria-labelledby="start-title">
       <div class="shell start-grid">
-        <div class="start-copy"><p class="eyebrow">الفكرة القادمة قد تكون فكرتك <span class="section-number">06 /</span></p><h2 id="start-title">أضف المهارة.<br><em>وابدأ الحوار.</em></h2><p>احتفظ بالمجلد كاملًا مع المراجع والصور والسكربتات، وضعه في مجلد المهارات الخاص بمشروعك أو حسابك. ثم استدعِ المهارة باسمها داخل جلسة Codex.</p><a class="button button-light" href="https://github.com/ahmadibrahim4geo/Scientific-Geomorphology-Illustration">المستودع على GitHub <span aria-hidden="true">↗</span></a><p class="repository-note">الوصول إلى المستودع الخاص يتطلب حسابًا مخوّلًا.</p><div class="doc-links"><a href="README_AR.md">دليل الاستخدام بالعربية <span aria-hidden="true">↗</span></a><a href="SKILL.md">ملف المهارة <span aria-hidden="true">↗</span></a></div></div>
+        <div class="start-copy">
+<p class="eyebrow">الفكرة القادمة قد تكون فكرتك <span class="section-number">08 /</span></p>
+<h2 id="start-title">أضف المهارة.<br><em>وابدأ الحوار.</em>
+</h2>
+<p>احتفظ بالمجلد كاملًا مع المراجع والصور والسكربتات، وضعه في مجلد المهارات الخاص بمشروعك أو حسابك. ثم استدعِ المهارة باسمها داخل جلسة Codex.</p>
+<a class="button button-light" href="https://github.com/ahmadibrahim4geo/Scientific-Geomorphology-Illustration">المستودع على GitHub <span aria-hidden="true">↗</span></a><p class="repository-note">الوصول إلى المستودع الخاص يتطلب حسابًا مخوّلًا.</p>
+<div class="doc-links">
+<a href="README.md">التعريف بالعربية والإنجليزية <span aria-hidden="true">↗</span></a><a href="README_AR.md">دليل الاستخدام بالعربية <span aria-hidden="true">↗</span></a><a href="SKILL.md">ملف المهارة <span aria-hidden="true">↗</span></a>
+</div>
+</div>
         <div class="start-panels">
-          <article class="install-panel"><span class="panel-label">01 / التثبيت في المشروع</span><p>يكون <bdi>SKILL.md</bdi> داخل جذر المجلد التالي:</p><code class="install-path" dir="ltr">.agents/skills/<br>scientific-geomorphology-illustration/</code><p class="small-copy">أو ضع المجلد في <bdi dir="ltr">%USERPROFILE%\.agents\skills\</bdi> على Windows. افتح جلسة جديدة إذا لم يقرأ Codex الإضافة. <a href="https://learn.chatgpt.com/docs/build-skills">دليل OpenAI للمهارات ↗</a></p></article>
-          <article class="prompt-panel"><div class="prompt-header"><span class="panel-label">02 / طلبٌ تبدأ منه</span><button type="button" class="copy-button" id="copy-prompt" hidden>نسخ الطلب <span aria-hidden="true">⧉</span></button></div><p id="starter-prompt" class="starter-prompt">استخدم مهارة scientific-geomorphology-illustration لرسم [الموضوع أو المكان]. أريد توضيح [الظواهر والعلاقات المهمة]. سأرفق [خريطة أو بيانات إن وُجدت]. ناقش معي التفاصيل الناقصة، وطريقة العرض 2D أو مشهد يبدو ثلاثي الأبعاد، وزاوية النظر والتغطية وحدود المنطقة والمقاس قبل الرسم. حافظ على عناصر الخريطة الموجودة، ولا تضف مسميات جديدة إلا إذا طلبتها.</p><p class="copy-status" id="copy-status" aria-live="polite" aria-atomic="true">عدّل ما بين الأقواس بما يناسب فكرتك.</p></article>
+          <article class="install-panel getting-started"><span class="panel-label">01 / بداية بسيطة</span><h3>المجلد كاملًا. والطلب واضحًا.</h3>
+<ol>
+<li>أضف مجلد المهارة ومراجعه إلى مهارات مشروعك أو حسابك.</li>
+<li>استدعِ المهارة وحدد: إنشاء، تعديل محتوى، أم تغيير كاميرا فقط.</li>
+<li>أرفق أصل التحرير للمشهد القائم، وناقش التفاصيل الناقصة فقط.</li>
+</ol>
+<a href="README.md" class="getting-started-link">اقرأ التعريف ودليل البداية <span aria-hidden="true">↗</span></a></article><article class="prompt-panel"><div class="prompt-header">
+<span class="panel-label">02 / طلبٌ تبدأ منه</span><button type="button" class="copy-button" id="copy-prompt" hidden>نسخ الطلب <span aria-hidden="true">⧉</span></button>
+</div>
+<label class="prompt-select-label" for="prompt-operation">اختر طلب البداية</label><select id="prompt-operation" class="prompt-select"><option value="create">إنشاء مشهد جديد</option>
+<option value="edit">تعديل محتوى موجود</option>
+<option value="camera" selected>تغيير الكاميرا فقط</option></select><p id="starter-prompt" class="starter-prompt">استخدم الصورة المرفقة أصلًا للتحرير. أريد تغيير الكاميرا فقط إلى [الموضع والارتفاع والزاوية]. احتفظ بنفس المشهد والعناصر ومواقعها وعلاقاتها والمقاس والأسلوب، واسمح بالحجب الطبيعي. أحتاج ظهور [الجزء المطلوب، إن وُجد]. ناقش معي فقط تفاصيل الكاميرا غير المحسومة.</p>
+<p class="copy-status" id="copy-status" aria-live="polite" aria-atomic="true">اختر نوع المهمة، ثم عدّل ما بين الأقواس.</p></article>
         </div>
       </div>
     </section>
 
     <section class="creator-section shell" aria-label="صاحب المهارة">
       <div class="creator-logo"><img src="assets/branding/ahmad-logo.svg" width="180" height="115" loading="lazy" alt="شعار أحمد إبراهيم"></div>
-      <div class="creator-copy"><p class="eyebrow">من فكرةٍ إلى أثرٍ بصري</p><h2>أحمد إبراهيم</h2><p>صاحب مهارة الرسم الجغرافي والجيومورفولوجي العلمي.</p></div>
+      <div class="creator-copy">
+<p class="eyebrow">من فكرةٍ إلى أثرٍ بصري</p>
+<h2>أحمد إبراهيم</h2>
+<p>صاحب مهارة الرسم الجغرافي والجيومورفولوجي العلمي.</p>
+</div>
       <a href="https://github.com/ahmadibrahim4geo" class="creator-link"><span lang="en" dir="ltr">ahmadibrahim4geo</span><span aria-hidden="true">↗</span></a>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="shell footer-inner"><a class="footer-brand" href="#top"><img src="assets/branding/logo-selected.png" width="34" height="34" alt=""><span>العلم أوضح حين نراه.</span></a><span lang="en" dir="ltr">SCIENTIFIC GEOMORPHOLOGY ILLUSTRATION</span><a href="#top">إلى البداية <span aria-hidden="true">↑</span></a></div></footer>
+  <footer class="site-footer"><div class="shell footer-inner">
+<a class="footer-brand" href="#top"><img src="assets/branding/logo-selected.png" width="34" height="34" alt=""><span>العلم أوضح حين نراه.</span></a><span lang="en" dir="ltr">SCIENTIFIC GEOMORPHOLOGY ILLUSTRATION</span><a href="#top">إلى البداية <span aria-hidden="true">↑</span></a>
+</div></footer>
 
   <dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
-    <div class="dialog-top"><span id="dialog-category" class="dialog-category"></span><span id="dialog-position" class="dialog-position" dir="ltr"></span><button type="button" class="dialog-close" id="dialog-close" aria-label="إغلاق المعاينة">إغلاق <span aria-hidden="true">×</span></button></div>
+    <div class="dialog-top">
+<span id="dialog-category" class="dialog-category"></span><span id="dialog-position" class="dialog-position" dir="ltr"></span><button type="button" class="dialog-close" id="dialog-close" aria-label="إغلاق المعاينة">إغلاق <span aria-hidden="true">×</span></button>
+</div>
     <div class="dialog-image-wrap"><img id="dialog-image" alt="" width="1600" height="1154"></div>
-    <div class="dialog-bottom"><div class="dialog-caption"><h2 id="dialog-title"></h2><p id="dialog-description"></p></div><div class="dialog-actions"><a id="dialog-original" href="assets/style-examples/manifest.md">فتح الصورة <span aria-hidden="true">↗</span></a><div class="dialog-navigation"><button type="button" id="dialog-prev" aria-label="الصورة السابقة">→</button><button type="button" id="dialog-next" aria-label="الصورة التالية">←</button></div></div></div>
+    <div class="dialog-bottom">
+<div class="dialog-caption">
+<h2 id="dialog-title"></h2>
+<p id="dialog-description"></p>
+</div>
+<div class="dialog-actions">
+<a id="dialog-original" href="assets/style-examples/manifest.md">فتح الصورة <span aria-hidden="true">↗</span></a><div class="dialog-navigation">
+<button type="button" id="dialog-prev" aria-label="الصورة السابقة">→</button><button type="button" id="dialog-next" aria-label="الصورة التالية">←</button>
+</div>
+</div>
+</div>
     <p class="dialog-hint">استخدم السهمين للتنقل وEsc للإغلاق.</p>
   </dialog>
 </body>

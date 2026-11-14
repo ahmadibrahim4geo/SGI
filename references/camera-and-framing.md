@@ -18,6 +18,31 @@ Use the user's existing answers first. For a new scene, ask unresolved view/angl
 
 Ask direction/target only when it changes what is visible (for example sea-to-land versus land-to-sea). Do not force focal length, FOV or heading terminology on the user.
 
+## Direction, movement and requested versus achievable pose
+
+- Record **camera origin** separately from **gaze/target**: "from north looking south" and "looking north" are different requests. "Offshore toward inland" is scene-relative and does not require inventing a compass bearing.
+- Geographic bearings need a known orientation source. An image's top edge or a model's "front-right" preset does not establish north/east. Resolve material uncertainty; accept an explicitly delegated conceptual frame.
+- "Turn another 45°" is a relative change; "view from the east" is a target in a reference frame. An in-plane image rotation is a separate operation. Do not silently translate one into another.
+- Keep viewing angle, camera height, target distance, lens/FOV and framing distinct. An elevated view need not be wider. A height in kilometres needs its reference and calibrated scene geometry before it can be called measured.
+- Preserve the requested values separately from supported/sent values. Do not silently snap an exact 45° or straight-down request to another angle. Use a capable method or resolve an acceptable approximation. No particular editor's discrete presets limit the skill's other views.
+- For an adapter that quantizes azimuth, normalize modulo 360 and compare circular distances across 0°/360°. Verify the actual command sent, not only a controller's pose diagram or displayed value.
+
+For an existing-image change, continue with `viewpoint-reframing.md`; ordinary local map edits retain the existing view without reopening camera intake.
+
+## Scene reference → camera → coherent view and occlusion — required
+
+For a directed new view or a viewpoint change, resolve these practical facts before rendering. A short textual layout or top-view sketch is sufficient for a conceptual scene; no compulsory GIS or reconstructed 3D model is implied.
+
+Apply the operation boundary first: for NEW SCENE, compose the layout within the brief and binding guides; for CAMERA ONLY, recover/inherit the selected source's layout and keep it fixed while changing the view. For CONTENT EDIT, retain the view unless the user also changes it. Shared camera geometry does not make those operations interchangeable.
+
+1. **Fix the scene reference.** Identify the relevant sea/land sides, target features, relative heights and depth/neighbor relationships. Record whether directions come from supplied geography, the user's stated layout or an explicitly agreed conceptual frame. Keep unknown geometry unknown; do not infer north from the canvas. For an existing scene, retain its established entity locations and relationships.
+2. **Place and aim the camera in that reference.** Record its side/location, target/gaze, height and downward angle as relevant, with framing separate. Example only: if the user defines land north and sea south, an offshore camera south of that coast looking at inland features looks north. This example is not a universal coastal orientation.
+3. **Apply the view to the whole scene.** Terrain, water, structures and vegetation share a coherent projection and depth order. The camera changes their on-screen placement, apparent size, visible faces and overlap; it does not rearrange their scene positions. Do not preserve old screen-left/right positions as geographic locks, translate objects independently, or assemble incompatible perspectives. Use screen coordinates only to identify a source feature when necessary, then describe its stable scene relationships.
+4. **Accept natural occlusion.** A foreground mountain can partly or wholly hide a valley or building behind it. That is compatible with preservation; do not move, shrink, flatten or make the mountain transparent just to display everything. Assess the camera-to-feature sightline qualitatively when geometry is unavailable, and report uncertainty rather than claiming a computed visibility test.
+5. **Check explicit visibility requirements.** If the brief requires a particular edge, face, entrance, extent or connection to be shown, name that part and assess its facing direction, occluders and readable scale. If it cannot be seen under the fixed camera constraints, explain the conflict and resolve an allowed camera/presentation change. Do not silently relocate the feature. A submerged/internal feature may require an explicitly agreed transparency or cutaway treatment; camera movement alone does not establish its visibility.
+
+Review the result against the same scene reference and requested camera. Sea in the foreground, a shifted horizon or an attractive composition alone cannot verify camera location/direction or coherent scene projection. Ordinary, nonrequired elements may remain occluded. A scientific section keeps its stated explanatory projection; any combined surface/section treatment must be explicit and coherent.
+
 ## OPEN SCENE versus BOUNDED AREA — required
 - **OPEN SCENE:** a freely composed general environment without a requested geographic limit. Wider framing may add plausible surrounding context consistent with the subject.
 - **BOUNDED AREA:** the user specifies a country, region, mapped edit zone, or GIS study area as the extent to depict. That extent is a hard limit. Changing camera angle, height or distance never authorizes adding geography outside it.

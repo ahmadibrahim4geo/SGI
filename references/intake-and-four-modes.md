@@ -2,6 +2,14 @@
 
 Use for actual drawing/editing requests. The user's goal is a scientific-cartoon picture; GIS files are optional information that can save research, tracing and downloads. A product example does not restrict the subject.
 
+## Identify the operation and image role first
+
+- **NEW SCENE:** create a new composition within the user's subject, requirements and any supplied geographic/data constraints. Reference images can guide appearance or content without becoming a locked source scene.
+- **CONTENT EDIT:** the selected existing image is the edit target; change only the requested content and retain its camera/view unless explicitly changed too.
+- **CAMERA ONLY:** an uploaded or previously generated image is the selected edit target. Continue with `viewpoint-reframing.md` to change its camera while retaining the same scene. Do not start a new phenomena selection, invent a replacement composition, ask for new-image size or require another 2D/3D choice when those are inherited.
+
+File availability does not choose the operation. Determine whether each image is an edit target, a reference or an annotation. If the request explicitly combines content and camera changes, record both scopes. The four input routes remain unchanged; a camera-only scene image does not trigger the ordinary map-content research/redrawing recipe merely because it is a raster input.
+
 ## Ask before drawing, only about missing information
 
 Begin with a concise account of what the user supplied and wants. Use available chat/question tools for material unknowns; wait for the answer before image generation. Inspect files and research while waiting. Existing instructions and answers remain valid across turns.
@@ -36,13 +44,15 @@ Determine spatial scope from the task:
 - **BOUNDED AREA:** a specified country/region, AOI or drawing/edit boundary. Preserve that domain regardless of camera distance or angle; do not expand it to fill the frame or to include more features. Use the actual area boundary when available, not just its rectangular bounding box.
 - Existing sheets inherit view, geographic coverage and protected content. Do not ask for a new camera for an ordinary local edit. A wider camera never grants permission to redraw outside the existing edit scope.
 
+An explicit request to change an existing image's viewpoint uses `viewpoint-reframing.md` within the relevant route. Resolve its target and affected locks before rendering; the same-view sheet rules below govern ordinary map-content edits, not an explicitly scoped derived view.
+
 ## Route 1 — Illustrate an existing raster map
 
 - Accept a georeferenced raster, ordinary PNG/JPEG, scan or map image. The original sheet remains the edit target even if it lacks CRS metadata.
 - Measure its actual canvas. Protect dimensions, aspect, orientation, borders, coordinates/graticule, text, scale, inset positions and all unrequested content.
 - Research the named region and requested phenomena from credible sources, then illustrate them inside the permitted areas.
 - Do not demand DEM, shapefiles, an exact AOI or georeferencing before ordinary conceptual illustration. If a particular placement cannot be inferred reliably, discuss that point or use an explicitly understood approximation.
-- See `uploaded-map-workflow.md`. Do not tilt a planimetric sheet into a new perspective.
+- See `uploaded-map-workflow.md`. Do not tilt a planimetric sheet as part of an ordinary content edit; an explicit view-change request follows `viewpoint-reframing.md` and resolves affected locks.
 
 ## Route 2 — Same sheet plus geographic drawing guides
 
@@ -88,6 +98,7 @@ Use relevant fields, not a bureaucratic approval form:
 
 ```text
 ROUTE: existing raster / raster + guides / AOI-to-scene / free scene
+OPERATION / IMAGE ROLES: [new scene / content edit / camera only; selected target vs references]
 SUBJECT / PLACE: [supplied or inferred; uncertainty and scope]
 PHENOMENA / STORY: [user choices plus researched suggestions]
 STATE: [dry / moist / seasonal / flood / geological time as relevant]

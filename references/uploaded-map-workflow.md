@@ -2,6 +2,8 @@
 
 Read for a map, atlas sheet, regional plan, island map, or multi-panel geographic illustration supplied as the **edit target**. Keep the existing clean scientific-cartoon art direction, causal reasoning, and no-new-text default. The uploaded map supplies geometry; an art reference supplies drawing style.
 
+This is the same-view sheet-editing workflow. If the user explicitly requests a different viewpoint, use `viewpoint-reframing.md` to resolve its target and affected locks first; a derived view does not inherit a false claim of pixel registration with the original sheet.
+
 ## Before rendering
 
 Use `intake-and-four-modes.md`: this is route 1 (raster map, referenced or not) or route 2 (same sheet plus optional data guides). Discuss unresolved place, phenomena and edit scope first; ask about useful local layers/DEM if not already answered. Keep the original sheet size and furniture. A named-place raster can be researched and illustrated without GIS or compulsory georeferencing.

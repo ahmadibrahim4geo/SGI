@@ -1,5 +1,22 @@
 # Learning log
 
+## v0.6.6 — operation is separate from input route (2026-11-14)
+- **USER CLARIFICATION**: new-scene composition has design freedom within the brief; the viewpoint extension concerns changing the camera of an already existing scene, whether uploaded or generated earlier.
+- **INSTRUCTION CHANGE**: identify NEW SCENE / CONTENT EDIT / CAMERA ONLY and image roles before choosing among the four input routes. Camera-only work uses the source as the actual edit target, preserves the same scene, and inherits settled choices instead of reopening content design.
+- **LIMIT**: resynthesizing pixels is not permission to redesign the scene. If preservation cannot be achieved, report it; a fresh composition is a different task. No new image generation or visual acceptance is claimed by this instruction update.
+
+## v0.6.5 — whole-scene viewpoint and natural occlusion (2026-11-14)
+- **USER CLARIFICATION / APPROVED CORRECTION**: changing camera location/height/angle should change the view of the whole scene consistently while entities retain their scene locations. An element may naturally disappear behind a foreground mountain; forcing everything visible is wrong.
+- **INSTRUCTION CHANGE**: establish the scene reference and spatial layout, locate/aim the camera in it, and assess coherent depth/occlusion. Scene positions and screen positions are distinct. Sea foreground alone cannot prove the requested viewpoint.
+- **VISIBILITY**: only the specific parts explicitly required by the brief have mandatory visibility; assess their facing, blockers and readable scale. Resolve conflicts without silently rearranging terrain or inventing transparency.
+- **EVIDENCE LIMIT**: source review confirms that the example editor turns controls into generative prompts; it does not establish a terrain visibility solver. Earlier images remain insufficient to prove the revised direction criteria. New rendering acceptance is NOT RUN in this instruction correction.
+
+## v0.6.4 — explicit existing-image viewpoint changes (2026-11-14)
+- **USER-AUTHORIZED IMPLEMENTATION**: implement the reviewed camera/viewpoint improvement plan v0.2 against the current skill.
+- **INSTRUCTION CHANGE**: source identity, reframing versus orbit/image rotation, camera origin versus gaze, reference-frame source, relative versus target pose, requested versus sent settings and visibility observations now have a conditional procedure.
+- **PRESERVATION**: reuse existing causal relationships and mark essential readable links; maintain measured size and geographic/pixel scope, resolving incompatible locks without silent relaxation. No new legacy size, mandatory DEM or provider dependency.
+- **EVIDENCE LIMIT**: package checks and image trials have separate records. This log does not establish measured camera accuracy, universal editor fidelity or approval of new product examples. Consult the actual task evidence for performed and unperformed cases.
+
 ## v0.6.3 — camera, coverage and bounded geography (2026-11-08)
 - **USER REQUIREMENT**: ask eye-level/horizontal versus elevated-oblique angle versus straight-down view; also resolve camera distance or intuitive close/medium/wide coverage before a new drawing.
 - **USER CLARIFICATION**: widening a freely described environment may add context, but a specified country/region/map/GIS area remains the hard drawing limit regardless of camera movement.

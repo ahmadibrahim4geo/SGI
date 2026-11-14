@@ -1,6 +1,9 @@
 (() => {
   "use strict";
 
+  const i18n = window.SGI || { language: "ar", text: (value) => value };
+  const isEnglish = () => i18n.language === "en";
+
   const normalise = (value) => value
     .normalize("NFKC")
     .toLocaleLowerCase("ar")
@@ -28,8 +31,20 @@
   const filters = Array.from(document.querySelectorAll("button[data-filter]"));
   const count = document.getElementById("gallery-count");
   const empty = document.getElementById("gallery-empty");
-  const digits = new Intl.NumberFormat("ar-EG");
   let activeFilter = "all";
+
+  function refreshWorks() {
+    works.forEach((work) => {
+      work.title = work.card.querySelector("h3")?.textContent.trim() || "";
+      work.description = work.card.querySelector(".card-body p")?.textContent.trim() || "";
+      work.categoryTitle = work.card.querySelector(".card-category")?.textContent.trim() || "";
+      const fields = [work.title, work.description, work.categoryTitle];
+      work.searchText = normalise(fields.flatMap((value) => [
+        i18n.text(value, "ar"), i18n.text(value, "en"),
+      ]).join(" ") + " " + (work.card.dataset.keywords || ""));
+    });
+  }
+  refreshWorks();
 
   function updateGallery() {
     const words = normalise(search?.value || "").split(" ").filter(Boolean);
@@ -49,7 +64,10 @@
     });
 
     if (count) {
-      count.textContent = `عرض ${digits.format(visibleCount)} من ${digits.format(works.length)} عملًا`;
+      const digits = new Intl.NumberFormat(isEnglish() ? "en" : "ar-EG");
+      count.textContent = isEnglish()
+        ? `Showing ${digits.format(visibleCount)} of ${digits.format(works.length)} works`
+        : `عرض ${digits.format(visibleCount)} من ${digits.format(works.length)} عملًا`;
     }
     if (empty) empty.hidden = visibleCount !== 0;
   }
@@ -82,6 +100,7 @@
   const closeButton = document.getElementById("dialog-close");
   const previousButton = document.getElementById("dialog-prev");
   const nextButton = document.getElementById("dialog-next");
+  let refreshOpenDialog = () => {};
 
   // Unsupported browsers keep following the ordinary full-size image links.
   if (dialog && typeof dialog.showModal === "function" && dialogImage &&
@@ -104,6 +123,7 @@
       previousButton.disabled = sequence.length < 2;
       nextButton.disabled = sequence.length < 2;
     }
+    refreshOpenDialog = () => { if (dialog.open && sequence.length) showWork(currentIndex); };
 
     document.querySelectorAll("a[data-gallery]").forEach((link) => {
       link.addEventListener("click", (event) => {
@@ -134,7 +154,8 @@
       if (event.altKey || event.ctrlKey || event.metaKey) return;
       if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
         event.preventDefault();
-        showWork(currentIndex + (event.key === "ArrowLeft" ? 1 : -1));
+        const nextKey = isEnglish() ? "ArrowRight" : "ArrowLeft";
+        showWork(currentIndex + (event.key === nextKey ? 1 : -1));
       }
     });
     dialog.addEventListener("click", (event) => {
@@ -154,11 +175,36 @@
   const copyButton = document.getElementById("copy-prompt");
   const prompt = document.getElementById("starter-prompt");
   const copyStatus = document.getElementById("copy-status");
+  const promptOperation = document.getElementById("prompt-operation");
+  const prompts = {
+    create: {
+      ar: "استخدم مهارة scientific-geomorphology-illustration لإنشاء مشهد جديد عن [الموضوع أو المكان]. أريد توضيح [الظواهر والعلاقات]. سأرفق [بيانات أو مراجع إن وُجدت]. ناقش معي فقط التفاصيل الناقصة: طريقة العرض، الكاميرا، حدود المنطقة والمقاس. لا تضف مسميات إلا إذا طلبتها.",
+      en: "Use scientific-geomorphology-illustration to create a new scene about [subject or place], showing [features and relationships]. I will provide [optional data or references]. Discuss only unresolved presentation, camera, geographic scope and canvas details. Do not add labels unless requested.",
+    },
+    edit: {
+      ar: "استخدم الصورة المرفقة أصلًا للتحرير. عدّل [المحتوى المطلوب] داخل [نطاق التعديل]. احتفظ ببقية العناصر والكاميرا والمنظور والمقاس والأسلوب، ولا تضف تغييرات أو مسميات غير مطلوبة.",
+      en: "Use the attached image as the edit target. Change [requested content] within [edit scope]. Preserve the remaining entities, camera, viewpoint, canvas and style. Do not add unrelated changes or labels.",
+    },
+    camera: {
+      ar: "استخدم الصورة المرفقة أصلًا للتحرير. أريد تغيير الكاميرا فقط إلى [الموضع والارتفاع والزاوية]. احتفظ بنفس المشهد والعناصر ومواقعها وعلاقاتها والمقاس والأسلوب، واسمح بالحجب الطبيعي. أحتاج ظهور [الجزء المطلوب، إن وُجد]. ناقش معي فقط تفاصيل الكاميرا غير المحسومة.",
+      en: "Use the attached image as the edit target. Change the camera only to [position, height and angle]. Preserve the same scene, entity locations and relationships, canvas and style; allow natural occlusion. I need [required visible part, if any] to be shown. Ask only about unresolved camera details.",
+    },
+  };
+  function updatePrompt() {
+    if (!prompt) return;
+    const selected = prompts[promptOperation?.value] || prompts.camera;
+    prompt.textContent = selected[isEnglish() ? "en" : "ar"];
+    if (copyStatus) copyStatus.textContent = isEnglish()
+      ? "Choose the operation, then customize the brackets."
+      : "اختر نوع المهمة، ثم عدّل ما بين الأقواس.";
+  }
+  promptOperation?.addEventListener("change", updatePrompt);
+  updatePrompt();
   if (copyButton && prompt && copyStatus) {
     copyButton.hidden = false;
     copyButton.addEventListener("click", async () => {
       copyButton.disabled = true;
-      copyStatus.textContent = "جارٍ نسخ الطلب…";
+      copyStatus.textContent = isEnglish() ? "Copying the request…" : "جارٍ نسخ الطلب…";
       let clipboardTimeout;
       try {
         if (!document.hasFocus() || !navigator.clipboard?.writeText) {
@@ -170,7 +216,9 @@
             clipboardTimeout = window.setTimeout(() => reject(new Error("Clipboard timed out")), 2000);
           }),
         ]);
-        copyStatus.textContent = "تم نسخ الطلب. عدّل ما بين الأقواس بما يناسب فكرتك.";
+        copyStatus.textContent = isEnglish()
+          ? "Request copied. Customize the brackets for your task."
+          : "تم نسخ الطلب. عدّل ما بين الأقواس بما يناسب فكرتك.";
       } catch {
         const selection = window.getSelection();
         if (selection) {
@@ -180,9 +228,13 @@
           range.selectNodeContents(prompt);
           selection.removeAllRanges();
           selection.addRange(range);
-          copyStatus.textContent = "لم يتأكد النسخ التلقائي. حُدّد الطلب؛ استخدم أمر النسخ من جهازك لنسخه يدويًا.";
+          copyStatus.textContent = isEnglish()
+            ? "Automatic copying was not confirmed. The request is selected; use your device's Copy command."
+            : "لم يتأكد النسخ التلقائي. حُدّد الطلب؛ استخدم أمر النسخ من جهازك لنسخه يدويًا.";
         } else {
-          copyStatus.textContent = "لم يتأكد النسخ التلقائي. حدّد نص الطلب وانسخه يدويًا من جهازك.";
+          copyStatus.textContent = isEnglish()
+            ? "Automatic copying was not confirmed. Select the request and copy it manually."
+            : "لم يتأكد النسخ التلقائي. حدّد نص الطلب وانسخه يدويًا من جهازك.";
         }
       } finally {
         window.clearTimeout(clipboardTimeout);
@@ -190,4 +242,17 @@
       }
     });
   }
+
+  function updateDirectionControls() {
+    if (previousButton) previousButton.textContent = isEnglish() ? "←" : "→";
+    if (nextButton) nextButton.textContent = isEnglish() ? "→" : "←";
+  }
+  updateDirectionControls();
+  document.addEventListener("site:languagechange", () => {
+    refreshWorks();
+    updateGallery();
+    updatePrompt();
+    updateDirectionControls();
+    refreshOpenDialog();
+  });
 })();

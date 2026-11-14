@@ -8,6 +8,7 @@
 - [ ] The result follows the user's chosen subject and composition. Product examples are optional; if one was used, it was actually viewed and its unrelated content was not copied. No failure merely because no matching example exists.
 
 ## B. User scope / preservation
+- [ ] Operation was identified before input routing: NEW SCENE composes within its brief; CONTENT EDIT retains the existing view unless changed; CAMERA ONLY uses the selected existing image as the actual edit target and keeps the same scene. An upload/reference or full-frame generative method did not silently authorize a fresh composition.
 - [ ] Missing subject/place/phenomenon questions were discussed before rendering. Relevant local data availability was asked only when not already known; no unnecessary download replaced a supplied file.
 - [ ] New canvas: paper/custom dimensions, units, orientation and applicable DPI/pixels resolved. Existing sheet: actual source dimensions/furniture retained without an unsolicited size change.
 - [ ] Presentation is independent of input type: words alone can support 2D or 3D-looking drawing; GIS/DEM does not automatically select either. Still-picture versus editable-3D deliverable is clear.
@@ -22,6 +23,10 @@
 - [ ] For a map, each main/inset panel has an explicit edit/lock scope; internal labels, fine linework and small islands were considered separately from broad fill regions.
 - [ ] When pixel-exact map preservation is required, the actual delivered lossless file was checked against the source using a visually reviewed full-size authorization mask (`../scripts/verify_map_preservation.py`). No unchanged-copy or all-white-mask shortcut.
 - [ ] Requested DPI and profile handling checked independently from pixel count; JPEG convenience exports do not inherit a PNG's exact-pixel claim.
+- [ ] For an explicit viewpoint edit, the selected base and measured size are recorded; reframing, camera movement and image-plane rotation are distinguished. Camera origin, gaze and material reference-frame uncertainty are resolved (`viewpoint-reframing.md`).
+- [ ] Requested and actually sent settings remain distinct; no silent angle substitution, compass invention or claim of measured kilometres/pose from prompt values. A global view change does not bypass local pixel locks.
+- [ ] Important entity locations, identities, state and relations are retained in the scene. All elements follow one coherent view/depth order. Expected natural occlusion is accepted; mountains/objects were not rearranged to keep everything on screen. Comparison candidates use the same chosen source.
+- [ ] Directed views were planned and reviewed against a stated scene reference and camera site/gaze. Sea foreground or a changed composition alone is not accepted as direction evidence. Only explicitly required visible parts have mandatory facing/occluder/readability checks; any conflict was resolved without silently moving features. Hidden geometry remains unverified.
 
 ## C. Causal-spatial and human-functional logic (mandatory)
 - [ ] Every **major** landform, ecosystem or activity has a plausible formative process, setting, and effect; no random catalog-object scattering.

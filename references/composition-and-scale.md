@@ -18,7 +18,7 @@ For a chosen 3D-looking panorama, use a three-distance composition: **foreground
 
 ## Camera and geometry
 Read `camera-and-framing.md`: eye-level, elevated oblique and straight-down views are distinct. Close/medium/wide coverage is resolved separately from angle; numerical distance is optional. General open scenes may gain context with wider coverage, but a country/region/AOI never grows because the camera moves back.
-For a chosen 3D-looking shoreline scene, user may want the viewpoint **over water aimed toward land**; then arrange a balanced left/right field at similar distance. Use shore-to-sea only when selected or delegated; neither direction is an automatic fallback. Camera direction is content-specific and follows the chosen presentation. For 2D, use the agreed projection/profile/section; do not introduce a distant perspective camera.
+For a chosen 3D-looking shoreline scene, user may want the viewpoint **over water aimed toward land**. Establish the relevant sea/land sides and camera in the same scene reference, then derive a coherent whole-scene view; do not rearrange features to balance left/right or preserve old screen positions. Use shore-to-sea only when selected or delegated; neither direction is an automatic fallback. Accept natural terrain occlusion, checking only explicitly required visible parts as mandatory. For 2D, use the agreed projection/profile/section; do not introduce a distant perspective camera.
 
 ## Edit masks and marked areas
 - Capture `LOCK` and `EDIT/ADD/DELETE` as independent commands. User red/black circles, paths or numbered zones indicate instructions, not labels to copy into output.

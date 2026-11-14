@@ -20,6 +20,8 @@ REQUIRED = [
     "references/uploaded-map-workflow.md", "references/map-edit-contract-template.md",
     "references/learning-from-product-examples.md",
     "references/intake-and-four-modes.md", "references/scientific-sources.md",
+    "references/camera-and-framing.md", "references/viewpoint-reframing.md",
+    "references/viewpoint-regression-tests.md",
     "assets/style-examples/manifest.md", "assets/style-examples/catalog.json",
     "assets/style-examples/source-name-translations.json",
     "scripts/verify_map_preservation.py", "tests/test_map_preservation.py",
@@ -155,6 +157,8 @@ def main():
             "references/learning-from-product-examples.md",
             "references/intake-and-four-modes.md",
             "references/scientific-sources.md",
+            "references/viewpoint-reframing.md",
+            "references/viewpoint-regression-tests.md",
         ):
             if reference not in body:
                 problems.append(f"Critical module not routed: {reference}")

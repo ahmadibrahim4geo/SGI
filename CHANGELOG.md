@@ -1,5 +1,27 @@
 # Changelog
 
+## Bilingual showcase and introduction — 2026-11-14
+- Updated the local showcase to introduce the three operations before input routes and explain same-scene camera changes, coherent perspective and natural occlusion.
+- Added Arabic-default / English language switching with RTL/LTR layout, translated gallery metadata and controls, bilingual search, and operation-specific starting requests.
+- Reworked README as an Arabic-first bilingual introduction without images or command blocks; moved developer commands to DEVELOPMENT.md. Existing image assets remain unchanged. No publication is implied by these local changes.
+
+## 0.6.6 — 2026-11-14
+- Added operation selection before input routing: new-scene composition, existing-content editing, or camera-only editing of the same selected scene.
+- Required an uploaded or previously generated source to be the actual camera-edit target; a style reference or full-frame generative method does not authorize a new composition.
+- Removed the ambiguous redraw fallback for unsupported same-scene camera changes and added scope-specific intake/QA/regression cases. Structural checks remain separate from rendered-image fidelity.
+
+## 0.6.5 — 2026-11-14
+- Added required scene-reference → camera → coherent whole-scene view/occlusion planning for directed views and camera changes.
+- Preserved entity locations and relationships in the scene while allowing consistent screen-position, perspective, apparent-size and natural visibility changes; removed an old left/right balancing suggestion that could encourage rearrangement.
+- Limited mandatory visibility to explicitly required parts; natural hiding behind terrain is valid, and conflicts do not authorize moving features or exposing all content.
+- Expanded viewpoint scenarios and review evidence requirements. Existing rendered examples do not establish compliance with the stronger scene-frame criteria; no new image fidelity claim is made.
+
+## 0.6.4 — 2026-11-14
+- Added conditional existing-image viewpoint/reframing guidance and acceptance scenarios, reusing the four routes, camera conventions and causal-spatial reasoning.
+- Distinguished source identity, camera origin/gaze, relative/target pose, framing/orbit/image rotation, requested/sent settings and observed visibility.
+- Preserved measured canvas, geographic domains, map/pixel locks, style and critical educational relationships; added explicit handling of incompatible constraints.
+- Kept model/provider/controller integrations optional. Instruction changes and structural validation do not certify image-edit fidelity or measured 3D camera accuracy.
+
 ## Showcase and repository package — 2026-11-08
 - Adopted the user-approved dark river/terrain logo and the owner's supplied SVG; removed obsolete logo proposals and prompt records from the package.
 - Added an Arabic RTL static showcase with all 20 example products, search/filter controls, image previews, usage routes and a copyable starting prompt.

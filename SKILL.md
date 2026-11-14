@@ -1,9 +1,9 @@
 ---
 name: scientific-geomorphology-illustration
-description: Create and edit clean scientific-cartoon geography and geomorphology illustrations from an existing map, optional user GIS/DEM drawing guides, an area boundary, or a freely described scene. Discuss missing drawing requirements and output size before rendering; preserve supplied sheets and use authoritative phenomenon research when needed.
+description: Create, edit and change the viewpoint of clean scientific-cartoon geography and geomorphology illustrations from an existing map, optional GIS/DEM guides, an area boundary, or a freely described scene. Resolve missing drawing requirements and size before rendering; preserve scene relationships, geographic limits and supplied-sheet locks.
 ---
 
-# Scientific Geomorphological Illustration — v0.6.3
+# Scientific Geomorphological Illustration — v0.6.6
 
 ## North star
 **STYLE FIRST.** Produce clean, colorful, deliberately illustrated scientific geography, with readable relationships and flat or modeled forms according to the chosen 2D or 3D-looking presentation. Data guides the drawing; the requested result remains an illustration rather than an unstyled GIS layer view, raw hillshade, photograph or generic realistic 3D render.
@@ -11,6 +11,16 @@ description: Create and edit clean scientific-cartoon geography and geomorpholog
 The user's brief defines the subject and composition. The bundled images are non-exhaustive **product examples**, optionally useful for drawing attributes. They impose no category, matching-image requirement, or reference quota. Arabic originals remain in Environments; English copies remain inside this skill.
 
 A base map supplies the drawing surface and protected geometry; vectors/DEM supply optional placement/shape guidance; scientific sources explain phenomena; product examples can illustrate style. These roles are distinct.
+
+## Choose the operation before the input route
+
+| Operation | What the request authorizes |
+|---|---|
+| **NEW SCENE** | Compose a new illustration from the user's brief and any binding data/constraints. Images may be references; they do not automatically become an edit target. |
+| **CONTENT EDIT** | Change specified content of a selected existing image; inherit its camera/view unless the request also changes it. |
+| **CAMERA ONLY** | Show the same selected scene from the requested camera location/height/angle/framing. Use the existing image as the edit target; preserve scene content, locations, relationships, state and style, allowing coherent perspective and natural occlusion changes. |
+
+An uploaded image or a scene generated earlier in the chat can be the same edit target. Determine its role and the requested operation from the brief; ask only if materially unclear. CAMERA ONLY is the focus of the viewpoint extension: do not substitute a newly composed scene, use the source merely as a style reference, or reopen content design. Explicitly requested content-plus-camera changes combine their stated scopes. The four routes below describe inputs, not interchangeable permissions to redesign the scene.
 
 ## Choose one of four input routes
 Read `references/intake-and-four-modes.md` before a new drawing task.
@@ -31,12 +41,16 @@ Read `references/intake-and-four-modes.md` before a new drawing task.
 Ordinary local edits operate within these routes. If asked only to research, discuss, critique or update the skill, do not generate an image or ask for its paper size.
 
 ## Camera and spatial scope
-Read `references/camera-and-framing.md` for new scenes or an explicitly requested view change. Before rendering, resolve the viewing position (eye-level / elevated oblique / straight-down, or a scientific profile/section), oblique angle when relevant, and close/medium/wide framing. Ask what is missing; accept plain-language choices or explicit delegation. Never silently impose 45° or a distant camera.
+Read `references/camera-and-framing.md` for new scenes or an explicitly requested view change. NEW SCENE resolves missing view/framing alongside its composition. CAMERA ONLY inherits the selected scene and changes only the requested camera parameters; do not reopen settled content, presentation, size or other camera choices. Resolve material unknowns, accept plain-language choices or explicit delegation, and never silently impose 45° or a distant camera.
+
+For a directed view or camera change, establish the scene's spatial reference, then place/aim the camera in that reference, then assess visibility using `references/camera-and-framing.md`. The whole scene follows one coherent view: keep entities in their scene locations while their screen positions, apparent sizes and natural occlusion change. A mountain may hide an entity behind it; require visibility only for parts explicitly required by the brief, and resolve any conflict without rearranging terrain to expose them.
 
 Keep **OPEN SCENE** distinct from **BOUNDED AREA**. A specified country/region, study-area boundary or mapped edit region limits the geography to draw. Pulling the camera back changes framing, not that boundary; do not introduce outside terrain/features. Existing sheets keep their own view, extent and all protected content unless explicitly changed.
 
+For an explicit **existing-image viewpoint or framing change**, read `references/viewpoint-reframing.md`. Distinguish reframing from moving/orbiting a camera and from rotating the image in its own plane. Retain the selected source, measured size and causal relationships; resolve camera origin versus gaze and any material conflict with sheet/pixel locks. Record requested versus sent settings and actual visibility without claiming measured 3D geometry from a generative edit. This is an operation within the four input routes, not a fifth route.
+
 ## Before rendering — REQUIRED
-- Discuss missing material requirements first, using `references/intake-and-four-modes.md`. Establish subject/place, intended phenomena, dry/wet/seasonal condition when material, requested changes, locks, 2D versus 3D-looking presentation, camera/framing, open-versus-bounded spatial scope and text policy. Research and propose relevant phenomena rather than expecting the user to list them all.
+- Discuss missing material requirements first, using `references/intake-and-four-modes.md`. Establish subject/place, intended phenomena, dry/wet/seasonal condition when material, requested changes, locks, 2D versus 3D-looking presentation, camera/framing, open-versus-bounded spatial scope and text policy. Inherit settled choices for existing-scene work. Research/propose phenomena for new scenes or requested content additions, not as a mandatory redesign step for camera-only edits.
 - For a **new canvas**, resolve missing size: standard paper (A4/A3/A0/etc.) or custom width × height, units, orientation, and print DPI when applicable. Do not silently choose 1477×1065 or 1000 DPI.
 - For an **existing sheet**, measure and retain its actual dimensions/orientation and preserve frame, margins, labels, coordinates, scale bars, compass, inset layout and protected geography. Changes to these need an explicit user instruction. Unknown DPI is not permission to invent metadata.
 - In place-based work, ask once whether useful local layers/DEM are available if this is not already answered. Prefer relevant supplied/local data. Accept none; do not require GIS or download a replacement automatically.
@@ -47,7 +61,7 @@ Keep **OPEN SCENE** distinct from **BOUNDED AREA**. A specified country/region, 
 2. **Study the place/phenomena:** use `references/phenomenon-research.md` and the topic entry points in `references/scientific-sources.md`. Search and open appropriate sources through available tools when the subject is new, uncertain or location-specific. A stored URL is not evidence of a current lookup or a permanent tool connection.
 3. **Use data as drawing guidance:** preserve a river's supplied route, a depression's indicated position/footprint and DEM-informed relief at the agreed detail level. Inspect only metadata/semantics needed for the task. Georeferencing is conditional on the required placement fidelity, never an entry requirement for illustrating an unreferenced map.
 4. **Reason before drawing — REQUIRED:** use `references/causal-spatial-reasoning.md` and `references/scene-logic-template.md` for source → process → movement/effect → recipient, neighboring interactions, service networks and site fit. A wadi may be dry; moisture-dependent vegetation and seasonal water must follow the setting, not a decorative rule.
-5. **Render the illustration:** use `references/visual-style.md` and `references/composition-and-scale.md`. Keep the existing map view in routes 1–2. For new images, follow the resolved 2D or 3D-looking presentation; follow the resolved camera/framing and geographic limits without substituting a standard oblique view. Either presentation can use description alone in route 4 or area/terrain guides in route 3. An actual editable 3D model is a separate requested deliverable.
+5. **Render the illustration:** use `references/visual-style.md` and `references/composition-and-scale.md`. Keep the existing map view in routes 1–2 unless the task explicitly changes it and affected locks have been resolved. Apply `references/viewpoint-reframing.md` for existing-image camera changes. For new images, follow the resolved 2D or 3D-looking presentation; follow the resolved camera/framing and geographic limits without substituting a standard oblique view. Either presentation can use description alone in route 4 or area/terrain guides in route 3. An actual editable 3D model is a separate requested deliverable.
 6. **Review and deliver:** apply `references/quality-checklist.md`, `references/scientific-accuracy.md` and the relevant regression cases. Verify actual delivered dimensions and locks, requested paths/locations, style and causal logic. `scripts/check_dimensions.py` checks size; `scripts/verify_map_preservation.py` checks protected pixels against a reviewed mask, not all interior geography.
 7. **Record useful learning:** retain actual sources, data roles and uncertainties outside the picture. Follow `references/agent-handoff.md` and `references/learning-log.md`; do not promote a product example into a mandatory scene recipe.
 
@@ -63,6 +77,8 @@ Keep **OPEN SCENE** distinct from **BOUNDED AREA**. A specified country/region, 
 - `references/intake-and-four-modes.md` — route selection, pre-render dialogue, paper/custom sizing and drawing brief.
 - `references/scientific-sources.md` — scientific glossaries, atlases, observations and source lookup by phenomenon.
 - `references/camera-and-framing.md` — required missing-camera questions, angle convention, coverage and fixed geographic limits.
+- `references/viewpoint-reframing.md` — explicit existing-image camera/framing changes, source identity, scene preservation, visibility and tool feasibility.
+- `references/viewpoint-regression-tests.md` — viewpoint decision scenarios and bounded image-evaluation protocol; unexecuted cases remain NOT RUN.
 - `references/visual-style.md` — art direction, color and no-label policy.
 - `references/reference-library.md` — how to use past images as style exemplars, correction pairs and regression cases.
 - `references/learning-from-product-examples.md` — optional visual lessons from example products; generalize to the user's chosen subject.

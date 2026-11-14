@@ -5,12 +5,19 @@ Complete internally **before** making a new multi-feature image or editing any h
 ```text
 SCENE: [working name, conceptual or real-place]
 INPUT ROUTE: [existing map / map + guides / area-to-scene / free scene]
+OPERATION / IMAGE ROLES: [new scene / content edit / camera only; target vs reference images]
 SIZE CONTRACT: [existing measured canvas OR resolved new paper/custom size]
 INTAKE STATUS: [questions resolved before rendering; local-data availability if useful]
 PRESENTATION: [2D drawing / 3D-looking scene / inherit existing sheet]
 SPATIAL SCOPE: [OPEN SCENE / BOUNDED AREA; source of geographic/edit boundary]
 CAMERA / VIEW: [eye-level / elevated oblique / straight-down / profile/section / inherit base]
 ANGLE / FRAMING: [downward angle if relevant; close/medium/wide or bounded coverage]
+SCENE REFERENCE: [orientation source; fixed feature locations/sea-land sides;
+                  heights/depth order; camera site and target in that frame]
+VIEWPOINT EDIT, IF ANY: [selected base identity/measured size; operation; camera-from vs gaze;
+                        frame/source; relative change vs target pose; requested vs sent settings]
+PRESERVE / VISIBILITY: [fixed scene entity IDs/links; only explicitly required visible parts;
+                       expected blockers and actual visible/partly occluded/not visible/uncertain]
 VISUAL STYLE: [house style; selected 2D or modeled treatment]
 EDIT CONTRACT: [ADD / DELETE / EDIT / LOCK / NO LABEL / SIZE]
 MAP INPUT, IF ANY: [base/style roles; panels; projection status; see map-edit-contract-template.md]

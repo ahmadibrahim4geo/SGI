@@ -17,6 +17,14 @@ This skill is a **router + small focused scientific/visual references**, not a m
 
 10. Resolve missing camera/view and framing for a new scene using `camera-and-framing.md`; no silent 45°/distant view. OPEN SCENE context may widen; a specified country/region/AOI remains fixed through all camera changes. Protect existing sheet view and outside-edit pixels.
 
+11. For an explicitly requested existing-image viewpoint/framing change, use `viewpoint-reframing.md`. Preserve the selected source identity, actual dimensions, entity relationships and agreed scope. Distinguish origin/gaze, relative/target pose, reframing/orbit/image rotation, requested/sent settings and visible/unknown geometry. Resolve incompatible sheet or pixel locks rather than silently relaxing them.
+
+12. Establish scene reference → camera site/target → whole-scene projection and natural occlusion using `camera-and-framing.md`. Preserve entity locations in the scene, not their old screen positions. A foreground mountain can hide nonrequired content; require visibility only for the parts the brief explicitly requires, resolving actual conflicts without moving terrain.
+
+## v0.6.4 viewpoint extension
+
+The new references extend existing camera and causal reasoning; they are instructions, not an installed editor, a provider adapter or proof of output fidelity. `viewpoint-regression-tests.md` defines the observed acceptance cases. Keep any run evidence outside product examples and distinguish instruction/package checks from live image evaluation. No provider or interactive controller is a required dependency.
+
 ## Suggested modules to add, without breaking baseline
 - `references/phenomena/<domain>/<name>.md`: brief bilingual phenomenon cards; references and diagramming notes.
 - `scripts/style_audit.py` or visual QA harness: compare output to user-selected anchors using structured human review, not a false automated 'scientifically accurate' score.

@@ -7,6 +7,8 @@ The target is **stylized scientific geographical illustration / clean cartoon dr
 
 **Viewpoint — uploaded maps**: retain the base map's projection and planimetric/oblique view. Transfer the clean contours, smooth colors and readable terrain treatment, not a new panoramic camera or horizon. Read `uploaded-map-workflow.md`; source geography and panel layout remain authoritative even when the style anchor is a 45° panorama.
 
+An explicitly requested viewpoint change uses `viewpoint-reframing.md` to resolve the new view and affected locks. The map-preservation rules above apply to ordinary content/style edits; a style reference alone never authorizes changing projection.
+
 **Stroke/edge**: sharp yet elegant illustrated ridges, borders, waterlines, plant masses and rock layers. No noisy grit, photographic pores, film grain, muddy haze or artificial blur. Simple forms should remain legible at atlas scale.
 
 **Color**: luminous, rich but controlled and naturally differentiated. Keep smooth gradations within forms, stable sky and water palettes, crisp highlights. Snow/ice white–cyan, sea-water depth gradients blue/turquoise, submerged rock blue/blue-gray, desert sand ochre–warm tan, rock color geology-specific, forest green; avoid default grassy green on seamounts. No unnecessary lava-orange in ordinary underwater bedrock. Do not let saturation overwhelm shape.
