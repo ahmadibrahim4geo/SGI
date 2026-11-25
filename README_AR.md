@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="assets/branding/sgi-banner.png" width="100%" alt="بانر الهوية البصرية الرسمي لمهارة الرسم الجغرافي والجيومورفولوجي العلمي — إعداد أحمد إبراهيم">
-</p>
-
-<p align="center">
-  <img src="assets/branding/sgi-logo.png" width="150" alt="شعار أداة الرسم الجغرافي والجيومورفولوجي العلمي SGI">
+  <img src="assets/branding/sgi-banner.png" width="100%" alt="بانر الهوية البصرية الرسمي لمهارة الرسم الجيومورفولوجي العلمي التوضيحي — إعداد أحمد إبراهيم">
 </p>
 
 # Scientific Geomorphology Illustration — v0.7.0
@@ -11,9 +7,9 @@
 
 > **اللغة الافتراضية للمستودع هي الإنجليزية:** [English README (Default)](README.md) · [الصفحة التعريفية التفاعلية](index.html) · [ملف المهارة](SKILL.md) · [أطلس الرسم](references/atlas/README.md) · [دليل التطوير](DEVELOPMENT.md)
 
-تتوفر [صفحة تعريف ومعرض تفاعلي للمنتجات](index.html) تضم **28 عملًا** وتجارب المهارة الموثّقة (`SGI-SCI-01` و`SGI-SCI-02`)، مع شعار المهارة الجديد وهويتها البصرية وشعار أحمد إبراهيم. راجع [الواجهة الإنجليزية الرئيسية](README.md) و[دليل التطوير](DEVELOPMENT.md) للتشغيل المحلي والفحوص واسترجاع الأصل الكبير عبر Git LFS.
+تتوفر [صفحة تعريف ومعرض تفاعلي للمنتجات](index.html) تضم **28 عملًا** وتجارب المهارة الموثّقة (`SGI-SCI-01` و`SGI-SCI-02`)، مع الهوية البصرية الرسمية وشعار أحمد إبراهيم. راجع [الواجهة الإنجليزية الرئيسية](README.md) (التي تشمل أيضًا دليل التثبيت والمساهمة عبر **OpenAI** و**Claude** و**Gemini**) و[دليل التطوير](DEVELOPMENT.md) للتشغيل المحلي والفحوص واسترجاع الأصل الكبير عبر Git LFS.
 
-مهارة لإنتاج ومراجعة **رسوم جيومورفولوجية علمية توضيحية شبه واقعية ومجسّمة** بأسلوب واضح ونظيف، مع دراسة الظاهرات والعلاقات الطبيعية والبشرية قبل الرسم واحترام طلب المستخدم.
+مهارة لإنتاج ومراجعة **رسوم جيومورفولوجية علمية توضيحية شبه واقعية ومجسّمة** بأسلوب واضح ونظيف، مع دراسة الظاهرات والعلاقات الطبيعية والبشرية قبل الرسم واحترام طلب المستخدم، وتعمل عبر بيئات **OpenAI** و**Claude** و**Gemini**.
 
 ## تحديث 0.7.0 — أطلس الظواهر والقطاعات
 
@@ -149,8 +145,31 @@
 - نظام فحص بخمسة أبواب منفصلة: الأسلوب، الالتزام بالمطلوب، المعقولية العلمية، التسليم والتعلم.
 - ملفات تسليم للوكيل القادم، وحالات اختبار لأخطاء ظهرت في الرسومات السابقة.
 
-## التثبيت في Codex
-انسخ مجلد `scientific-geomorphology-illustration` بالكامل إلى `.agents/skills/scientific-geomorphology-illustration/` في المستودع، أو إلى `%USERPROFILE%\.agents\skills\scientific-geomorphology-illustration\` على Windows. تأكد من وجود `SKILL.md` في جذر المجلد. افتح جلسة جديدة إذا لم يقرأ Codex التغيير.
+## التثبيت والتشغيل والمساهمة (OpenAI · Claude · Gemini)
+
+المهارة مصممة بهيكل مستقل عن مزوّد واحد (`SKILL.md` + `references/` + `scripts/`) لتعمل بسلاسة عبر بيئات **OpenAI** و**Claude** و**Gemini**:
+
+| البيئة | مسار التثبيت المقترح | التكامل وفحص المقاسات المسبق |
+|---|---|---|
+| **OpenAI** *(Codex CLI / ChatGPT Agents)* | انسخ المجلد إلى `.agents/skills/scientific-geomorphology-illustration/` في المستودع أو `%USERPROFILE%\.agents\skills\...` | يدعم فحص أبعاد `gpt-image-2.6-sunburst` / `2.6-flare` / `2.5-sunburst` عبر `check_image_model_size.py --surface openai-images` |
+| **Anthropic Claude** *(Claude Code / Claude Skills)* | انسخ المجلد إلى `.claude/skills/scientific-geomorphology-illustration/` (أو `~/.claude/skills/...`) أو استخدم الحزمة الخفيفة | يتولّى تحليل الطلب وبناء الرسم البياني السببي وفحص البوابات الخمس مع ربط التوليد بأداة الصور المتاحة في الجلسة (`references/image-models-and-sizing.md`) |
+| **Google Gemini** *(Antigravity / Gemini CLI / Interactions API)* | ضع المجلد في مسار مهارات مساحة العمل أو `~/.gemini/`، ويمكن تفعيل إضافة `gemini-api` ومكتبة `google-genai` | يدعم فحص مقاسات `gemini-nano-banana-2.1` (`1K` `1264×848` / `2K` `2528×1696`) و`gemini-3-pro-image` أو أداة `image-generator` المدمجة |
+
+### المساهمة في تطوير المستودع (`Contributing`)
+نرحب بالمساهمات وطلبات السحب (PRs) الداعمة لتجارب **OpenAI** و**Claude** و**Gemini**:
+- إضافة أو تحديث ملفات تعريف النماذج ومقاساتها في `references/image-model-capabilities.json` مع اختبارات `tests/test_image_model_sizes.py`.
+- إضافة بطاقات ظواهر YAML جديدة في `references/phenomena/` ومصادر علمية موثّقة في `references/source-registry.json` وتحديث `reports/SOURCE_CHANGELOG.md`.
+- توثيق تجارب مقارنة بصرية جديدة للنماذج تحت `reports/visual-evidence/` و`references/learning-log.md` دون خلطها بأمثلة المنتجات إلا باعتماد صريح.
+- الحفاظ على تزامن الترجمة بين [README.md](README.md) و[README_AR.md](README_AR.md) و[index.html](index.html) و`web/i18n.js`، وتشغيل الفحوص التالية قبل الرفع:
+
+```sh
+python -B scripts/validate_skill.py
+python -B scripts/validate_scientific_registry.py
+python -B -m unittest discover -s tests -v
+node --check web/i18n.js
+node --check web/site.js
+git diff --check
+```
 
 ## أمثلة على الطلبات
 > استخدم مهارة `scientific-geomorphology-illustration` لإنشاء لوحة تعليمية جديدة للصحراء للطباعة على A4 أفقي بدقة 300 بكسل لكل بوصة. استخدم مراجع الأسلوب المرفقة، منظرًا بعيدًا مائلاً 45°، وألوانًا ناعمة وحدودًا واضحة. ابحث سريعًا عن شكل الحرّة والوادي ومجرى السيول قبل الرسم. لا نصوص ولا صور فوتوغرافية.
