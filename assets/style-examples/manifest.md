@@ -1,6 +1,6 @@
-# Example products of this skill — v0.6.3
+# Example products of this skill — v0.7.0
 
-The user identifies these 20 illustrations as products made with this skill. They illustrate possibilities and may help explain the drawing style; their subjects and compositions are not requirements or a closed menu. The current user's brief controls the new result, including subjects with no matching example. Scientific/geographic correctness remains independently reviewable.
+The user identifies these 28 works (20 core environment/human scenes, 5 `SGI-SCI-01` dry wadi/alluvial fan/road-crossing stages, and 3 `SGI-SCI-02` meander & oxbow trials generated via the built-in Gemini `image-generator` tool at `1264×848`) as products made with this skill. They illustrate possibilities and may help explain the drawing style and iterative editing/causal workflow; their subjects and compositions are not requirements or a closed menu. The current user's brief controls the new result, including subjects with no matching example. Scientific/geographic correctness remains independently reviewable.
 
 Consult examples only when useful; there is no required reference count or matching topic. Filenames and tags are browsing aids. English-named copies live here; the original files in Environments retain their exact Arabic names. `catalog.json` and `source-name-translations.json` record the pairs and hashes. See `../../references/learning-from-product-examples.md` for optional transferable observations.
 
@@ -26,6 +26,14 @@ Consult examples only when useful; there is no required reference count or match
 | [natural-environments-world-map.png](natural-environments-world-map.png) | 16542×11694 | Flat world-map footprint with generalized illustrated environments, existing Arabic furniture and two polar insets. |
 | [environments-overview.png](environments-overview.png) | 2172×724 | A very wide connected panorama joining ice, mountains, forest, desert, coast and a continuous lower cutaway. |
 | [ancient-civilizations.png](ancient-civilizations.png) | 1477×1065 | Distinctive architectural groups integrated into a river/relief landscape, with clear color, hierarchy and regional scene transitions. |
+| [dry-wadi-fan-baseline.png](dry-wadi-fan-baseline.png) | 1536×1024 | Mountain catchment opening onto a desert alluvial fan apron in clean contour linework (baseline negative case where the road blocks the fan without a crossing). |
+| [dry-wadi-fan-crossing.png](dry-wadi-fan-crossing.png) | 1536×1024 | Evidence-directed pass: dry tributaries converge at the bedrock outlet into the radial fan apex while the ephemeral wadi continues under an aligned road bridge. |
+| [dry-wadi-fan-wildflowers.png](dry-wadi-fan-wildflowers.png) | 1536×1024 | Localized content edit adding sparse foreground wildflowers while holding terrain, fan geometry, road, and bridge opening fixed. |
+| [dry-wadi-fan-tonal-shading.png](dry-wadi-fan-tonal-shading.png) | 1536×1024 | Tonal relief modeling widening light-dark contrast across rock ridges while keeping the depositional fan apron readable and calm. |
+| [dry-wadi-fan-selective-color.png](dry-wadi-fan-selective-color.png) | 1536×1024 | Selective ochre warmth on sunlit bedrock faces strengthening focal hierarchy while preserving pale alluvial fan sand and bridge clarity. |
+| [meander-cutoff-candidate-01.png](meander-cutoff-candidate-01.png) | 1264×848 | `SGI-SCI-02` Trial 1 (Gemini built-in `image-generator`, 3:2 1K): initial unanchored baseline confirming cutbank, point bar, and dual-plugged oxbow geometry with flat-comic shading. |
+| [meander-cutoff-candidate-03.png](meander-cutoff-candidate-03.png) | 1264×848 | `SGI-SCI-02` Trial 2 (Gemini built-in `image-generator`, 3:2 1K): gallery-style upgrade plus scoped `CONTENT EDIT` closing an unwanted inner chute channel across the neck. |
+| [meander-cutoff-candidate-04.png](meander-cutoff-candidate-04.png) | 1264×848 | `SGI-SCI-02` Trial 3 (Gemini built-in `image-generator`, 3:2 1K): causal research (`USGS_MEANDER`/`LIBRETEXTS_ALLUVIAL`) and semi-realistic volumetric brushwork without heavy comic outlines. |
 
 The [world-map viewing preview](previews/natural-environments-world-map-preview.png) is a derived 2400×1697 inspection aid. Its full original remains `natural-environments-world-map.png` at 16542×11694. The preview does not replace the master or prove fine-scale map accuracy.
 

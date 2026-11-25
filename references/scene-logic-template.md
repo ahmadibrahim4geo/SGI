@@ -23,6 +23,8 @@ EDIT CONTRACT: [ADD / DELETE / EDIT / LOCK / NO LABEL / SIZE]
 MAP INPUT, IF ANY: [base/style roles; panels; projection status; see map-edit-contract-template.md]
 CONTEXT / TIME: [climate, season, ordinary vs flood/disaster, schematic assumptions]
 CORE FEATURES: [landforms + natural processes + human uses]
+SOURCE EVIDENCE (when it affects drawing): [source ID or URL, evidence role,
+  specific feature/relationship/state supported, place/time, uncertain points]
 
 RELATIONSHIPS (3–10 significant connections only):
 - [Source/process] --[directed relationship]--> [recipient/form]
@@ -31,6 +33,8 @@ RELATIONSHIPS (3–10 significant connections only):
 
 SPATIAL CHECK: [upstream/downstream; high/low; shore/shelf/slope; near/far;
                 overlaps or remains separate; actual crossings]
+VISIBLE DIAGNOSTIC, IF NEEDED: [feature and location in the requested view;
+  what stays in place across a section or sequence; observation on the finished image]
 NEIGHBOR INTERACTIONS: [deposition, erosion, merging, drainage, plants, risks]
 HUMAN-SITING CHECK: [opportunity, infrastructure, access, constraints, hazard]
 CONNECTION CHECK: [all required endpoints and transitions visible]
@@ -55,3 +59,5 @@ VISUAL CHECK: chosen 2D/profile view or agreed 3D-looking camera; clean landform
 ```
 
 A particular scene can choose a **different** plausible flow destination, landscape age or human activity. The point is to check dependencies, not impose the above plot.
+
+For complex scenes or durable handoff, optional structured notes can hold `features` (stable IDs), `spatial_relations` (from/relation/to), `process_links` (input/process/receiver), `states` (by feature), `protected_regions` (scope and lock), `style_reference` (role and identity), `source_evidence` (claim/support/limits) and `uncertainty`. The short worksheet above is sufficient for ordinary work.

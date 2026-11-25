@@ -11,6 +11,23 @@ The agent must know **what it is, what process creates it, and what shape/settin
 ## Actual source access
 Read `scientific-sources.md` for verified topic entry points, glossaries, atlases and observation pages. When lookup is needed, use an available search/browser tool to open the relevant source, then inspect its explanation and useful visual evidence before translating the phenomenon into the house style. A directory link is not a live connection or a claim that a new lookup occurred. Ask about useful local data before new DEM/data downloads.
 
+## Choose evidence for the drawing
+
+1. Identify the Arabic/English terms, ambiguity, scale and time state. If a [phenomenon card](phenomena/README.md) exists, read it for the requested feature only.
+2. Resolve the open decision: definition, formation, plan/profile/section shape, materials, relationships or actual region. Find the appropriate ID in the [registry](source-registry.json) or look beyond it when a better source is available.
+3. Open the useful source. Add another independent or site-specific source when it resolves an important gap. Inspect the relevant figure itself if a drawing decision depends on visual evidence.
+4. Record a short observation per material claim and its role. Use geometry, state, material and causal dependencies in the scene brief. Apply the written visual style or a genuinely available internal example.
+
+| Task | Appropriate check |
+|---|---|
+| Familiar generic drawing | Quick internal morphology and relationship check |
+| Unfamiliar form or scientific section | Authoritative process/structure source, plus an appropriate diagram or observation if shape remains uncertain |
+| Named or bounded place | Confirm where the feature is, plus material state and scale. Use suitable local evidence or explain schematic limits |
+| Small content edit | Research only the changed condition or feature if needed |
+| CAMERA ONLY | Preserve the selected scene. Investigate only an unresolved scientific issue affecting the requested perspective |
+
+See [scientific evidence and media rights](source-research-rules.md) for access status, the three evidence roles and image terms.
+
 ## Source priorities
 Scientific surveys and public agencies (e.g., USGS, NOAA, GEBCO, geological surveys, national mapping agencies), peer-reviewed papers and textbooks, reputable university documentation; field photos and satellite imagery are secondary visual evidence; social-media/AI art are inspiration **not factual proof**. Never cite a source not actually checked.
 

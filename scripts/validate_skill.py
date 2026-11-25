@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Validate skill resources and the user-selected reference catalog (requires Pillow).
-Asset integrity is independent from style quality and scientific correctness.
+"""Validate the full or lightweight skill package and its local resources.
+Full image verification requires Pillow.
 """
 from pathlib import Path
 import argparse
@@ -22,11 +22,37 @@ REQUIRED = [
     "references/intake-and-four-modes.md", "references/scientific-sources.md",
     "references/camera-and-framing.md", "references/viewpoint-reframing.md",
     "references/viewpoint-regression-tests.md",
-    "assets/style-examples/manifest.md", "assets/style-examples/catalog.json",
-    "assets/style-examples/source-name-translations.json",
+    "references/execution-protocol.md", "references/session-capture-template.md",
+    "references/source-registry.json", "references/phenomena/README.md",
+    "references/source-research-rules.md", "references/scientific-regression-tests.md",
+    "references/atlas/README.md", "references/atlas/dune-pair.svg", "references/atlas/dunes-west.webp",
+    "references/atlas/dune-error.webp", "references/atlas/dunes-north.webp",
+    "references/atlas/oxbow-sequence.svg", "references/atlas/terrain-section.svg",
+    "references/atlas/dunes-south.webp", "references/atlas/valley-mesh.webp",
+    "references/atlas/meanderpy-cutoff.webp",
+    "references/phenomena/parabolic-dune.yaml", "references/phenomena/meander-cutoff.yaml",
+    "scripts/draw_terrain_section.py", "scripts/model_cutoff_guide.py",
+    "references/canvas-formats.md", "references/image-models-and-sizing.md", "references/image-model-capabilities.json",
+    "reports/SOURCE_CHANGELOG.md",
     "scripts/verify_map_preservation.py", "tests/test_map_preservation.py",
-    "tests/test_reference_catalog.py",
+    "scripts/validate_scientific_registry.py", "scripts/build_lightweight.py",
+    "scripts/check_image_model_size.py", "scripts/check_dimensions.py", "tests/test_image_model_sizes.py",
+    "scripts/resolve_canvas_size.py",
+    "tests/test_reference_catalog.py", "tests/test_scientific_registry.py",
+    "tests/test_package_profiles.py",
+    "index.html", "web/site.js", "web/site.css", "web/i18n.js",
+    "assets/branding/sgi-logo.png", "assets/branding/sgi-logo-384.png",
+    "assets/branding/sgi-banner.png", "assets/branding/sgi-banner.webp",
+    "assets/branding/sgi-icon.ico", "assets/branding/sgi-icon-64.png",
+    "assets/branding/sgi-icon-256.png", "assets/branding/ahmad-logo.svg",
 ]
+EXAMPLE_METADATA = (
+    "assets/style-examples/manifest.md",
+    "assets/style-examples/catalog.json",
+    "assets/style-examples/source-name-translations.json",
+    "assets/gallery/manifest.json",
+)
+PRODUCT_IMAGE_TYPES = {".png", ".webp", ".jpg", ".jpeg", ".avif", ".gif", ".svg", ".tif", ".tiff", ".bmp"}
 MAX_REFERENCE_PIXELS = 250_000_000
 
 
@@ -138,10 +164,80 @@ def validate_assets(root):
     return problems, len(images), previews
 
 
+def validate_gallery(root):
+    """Verify each website derivative against the manifest and original catalog."""
+    from PIL import Image
+
+    gallery = root / "assets/gallery"
+    try:
+        manifest = json.loads((gallery / "manifest.json").read_text(encoding="utf-8"))
+        catalog = json.loads((root / "assets/style-examples/catalog.json").read_text(encoding="utf-8"))
+        originals = {entry["id"]: entry for entry in catalog["images"]}
+        rows = manifest["images"]
+        if manifest["schema_version"] != "1.0" or manifest["source_catalog"] != "../style-examples/catalog.json":
+            raise ValueError("invalid gallery schema or original catalog reference")
+        if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
+            raise ValueError("gallery images must be a list of objects")
+        if len(rows) != len(originals) or {row["id"] for row in rows} != originals.keys():
+            raise ValueError("gallery IDs differ from original catalog")
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        return [f"Invalid gallery manifest: {exc}"], 0
+
+    problems = []
+    files = set()
+    for row in rows:
+        identifier = row["id"]
+        if not isinstance(identifier, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", identifier):
+            problems.append(f"Invalid gallery id: {identifier}")
+            continue
+        original = originals[identifier]
+        if (row.get("source"), row.get("source_sha256"), row.get("source_width"), row.get("source_height")) != (
+            f"../style-examples/{original['file']}", original["sha256"], original["width"], original["height"]
+        ):
+            problems.append(f"Gallery source mismatch: {identifier}")
+        for kind, file, maximum in (
+            ("display", f"{identifier}.webp", 1600),
+            ("thumbnail", f"thumbs/{identifier}.webp", 640),
+        ):
+            files.add(file)
+            path = gallery / file
+            try:
+                record = row[kind]
+                if record["file"] != file or path.is_symlink() or not path.is_file():
+                    raise ValueError("invalid path, symlink or missing derivative")
+                if path.stat().st_size != record["bytes"] or _sha256(path) != record["sha256"]:
+                    raise ValueError("size or SHA-256 mismatch")
+                with Image.open(path) as picture:
+                    expected = (record["width"], record["height"])
+                    if picture.format != "WEBP" or picture.size != expected or max(expected) > maximum:
+                        raise ValueError("format, dimensions or size limit mismatch")
+                    picture.load()
+            except (OSError, ValueError, KeyError, TypeError, Image.DecompressionBombError) as exc:
+                problems.append(f"Bad gallery derivative {file}: {exc}")
+    extra = {path.relative_to(gallery).as_posix() for path in gallery.rglob("*.webp")} - files
+    problems.extend(f"Uncataloged gallery derivative: {file}" for file in sorted(extra))
+    return problems, len(files)
+
+
+def profile_asset_problems(root, profile):
+    if profile == "full-assets":
+        return [f"Missing required file: {file}" for file in EXAMPLE_METADATA if not (root / file).is_file()]
+    problems = [f"Lightweight package contains full asset metadata: {file}"
+                for file in EXAMPLE_METADATA if (root / file).exists()]
+    for directory in ("assets/style-examples", "assets/gallery"):
+        for path in sorted((root / directory).rglob("*")):
+            if path.suffix.lower() in PRODUCT_IMAGE_TYPES:
+                problems.append(f"Lightweight package contains product media: {path.relative_to(root).as_posix()}")
+    return problems
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
-    root = parser.parse_args().root.resolve()
+    parser.add_argument("--assets", choices=("full-assets", "lightweight"), default="full-assets",
+                        help="explicit package profile (default: full-assets)")
+    args = parser.parse_args()
+    root = args.root.resolve()
     problems = [f"Missing required file: {file}" for file in REQUIRED if not (root / file).is_file()]
     entry = root / "SKILL.md"
     if entry.is_file():
@@ -156,9 +252,15 @@ def main():
             "references/map-edit-contract-template.md",
             "references/learning-from-product-examples.md",
             "references/intake-and-four-modes.md",
+            "references/canvas-formats.md",
+            "references/image-models-and-sizing.md",
             "references/scientific-sources.md",
+            "references/phenomena/README.md",
+            "references/atlas/README.md",
             "references/viewpoint-reframing.md",
             "references/viewpoint-regression-tests.md",
+            "references/execution-protocol.md",
+            "references/session-capture-template.md",
         ):
             if reference not in body:
                 problems.append(f"Critical module not routed: {reference}")
@@ -166,15 +268,31 @@ def main():
             problems.append("Missing mandatory reasoning or style-first instruction")
         # \x60 is a Markdown inline-code backtick.
         for reference in re.findall(r"\x60((?:references|assets)/[^\x60]+\.md)\x60", body):
+            if args.assets == "lightweight" and reference in EXAMPLE_METADATA:
+                continue
             if not (root / reference).is_file():
                 problems.append(f"Broken inline reference: {reference}")
-    asset_problems, originals, previews = validate_assets(root)
+    asset_problems = profile_asset_problems(root, args.assets)
     problems.extend(asset_problems)
+    if not asset_problems and args.assets == "full-assets":
+        asset_problems, originals, previews = validate_assets(root)
+        problems.extend(asset_problems)
+        if not asset_problems:
+            gallery_problems, derivatives = validate_gallery(root)
+            problems.extend(gallery_problems)
+    if args.assets == "lightweight" and (root / "index.html").is_file():
+        html = (root / "index.html").read_text(encoding="utf-8")
+        if re.search(r'(?:src|href)="assets/(?:style-examples|gallery)/', html):
+            problems.append("Lightweight showcase still links to omitted example assets")
     if problems:
         for problem in problems:
             print("FAIL:", problem)
         return 1
-    print(f"PASS: skill resources, {originals} product-example copies and {previews} preview variant(s); dimensions, PNG integrity and SHA-256 checked")
+    if args.assets == "lightweight":
+        print("PASS: lightweight skill resources and text-only showcase; product images intentionally omitted")
+    else:
+        print(f"PASS: full-assets skill resources, {originals} product examples, {previews} PNG preview(s) "
+              f"and {derivatives} gallery derivatives; format, dimensions and SHA-256 checked")
     print("NOTE: style, scientific plausibility and geographic accuracy require separate visual/domain review")
     return 0
 

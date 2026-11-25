@@ -1,5 +1,7 @@
 # How prior drawings improve the agent (without magically training a model)
 
+Use the written house style when product-example images are unavailable. For sources that explain a process or show natural morphology, use the separate [evidence and rights guide](source-research-rules.md).
+
 Past drawings are examples of what the skill can produce. They can support optional visual learning without defining every future scene. The current user determines the subject and composition. Use an actual image when it helps explain a drawing attribute; neither a matching filename nor an example selection is required.
 
 The current collection is classified **PRODUCT_EXAMPLE**, based on the user's statement that it was made with this skill. Its English-named copies are optional visual aids. A product example becomes a task-specific style anchor only when the current brief uses it that way.

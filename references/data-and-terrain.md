@@ -58,6 +58,12 @@ A normally dry wadi can be drawn as a channel/depositional floor without flowing
 
 DEM can help relief reasoning but does not alone identify rock type, biome, water permanence or all geomorphic names. Hydrologically derived drainage is a model-dependent interpretation, not proof of present river flow.
 
+## Optional terrain-hydrology-lidar handoff
+
+For a real site, send the companion the supplied DEM/AOI, CRS and units, named outlet or transect endpoints, existing surveyed channel lines, and the exact drawing question. Request only the layers that answer it, such as the enclosing divide and drainage path to the outlet, or an A–B profile with distances. Ask for the grid spacing, height reference, NoData gaps and any conditioning applied. Use actual returned guides in the same scene coordinates. Check the outlet and crossings against the base. A dry wadi can follow a modeled flow path.
+
+For a transect with just a local DEM, the [atlas section helper](atlas/README.md) produces a construction sheet directly. For a free scene, sketch the same relationships conceptually. Show the cartoon rendering in the selected presentation.
+
 ## Export and limits
 
 Deliver the requested picture, not only colored GIS layers, a hillshade or a mesh. Additional GIS/3D files are separate user-requested outputs. Preserve the uploaded sheet's size/geometry unless changed explicitly; for new scenes resolve print/custom sizing first.

@@ -1,6 +1,8 @@
 # Scientific sources and research access
 
-This is a **non-exhaustive reference directory**, not a permanent web connection, API service or automatically installed tool. The entries below were opened and their relevant text/captions checked on **2026-11-08**. That does not verify every linked child page, visually inspect every photograph, authorize copying images, or validate future artwork.
+Use the [source registry](source-registry.json) to find a page by phenomenon, institution or evidence role. The [phenomenon cards](phenomena/README.md) link source IDs to specific drawing decisions. Search the relevant topic or ID instead of loading the entire registry into context.
+
+The original entries below were checked on 2026-11-08. The registry records subsequent checks, changed addresses and new candidates; the [source changelog](../reports/SOURCE_CHANGELOG.md) records the initial expansion. Use [source research and media rights](source-research-rules.md) to interpret access and licensing fields.
 
 ## Use the available tools for the requested phenomenon
 
@@ -23,7 +25,7 @@ Reference reading does not require downloading DEMs or large datasets. Prefer re
 | Dry channel / وادي جاف / arroyo | [New Mexico Bureau of Geology: Arroyos](https://geoinfo.nmt.edu/hazards/erosion/home.html) | Usually dry channels, rapid runoff response and vegetation/climate interactions. Regional terminology and setting do not transfer unchanged to all wadis. |
 | Col / arête / horn / سرج جبلي | [NPS: Nunataks, Arêtes, and Horns](https://www.nps.gov/articles/nunataksareteshorns.htm) | Forms and photo captions for glacial ridges, ridge low points and peaks. Glacial origin here is not a universal origin for every mountain saddle. |
 | Saddle/pass/gap / ممر أو سرج | [USGS GNIS feature classes](https://www.usgs.gov/us-board-on-geographic-names/gnis-domestic-names-feature-classes) | Naming/definition reference for gaps, valleys, basins and related terms. It is not a complete formation-process encyclopedia. |
-| Karst / كارست / كهوف | [NPS: Karst Landscapes](https://www.nps.gov/subjects/caves/karst-landscapes.htm/index.htm) | Soluble bedrock, surface depressions, sinking streams, caves and springs, with a conceptual section. Distinguish solution karst from volcanic/sea/ice cave processes. |
+| Karst / كارست / كهوف | [NPS: Karst Landscapes](https://www.nps.gov/subjects/caves/karst-landscapes.htm) | Soluble bedrock, surface depressions, sinking streams, caves and springs, with a conceptual section. Distinguish solution karst from volcanic/sea/ice cave processes. |
 | Volcano / حرّة / caldera / lava field | [NPS: About Volcanoes](https://www.nps.gov/subjects/volcanoes/about-volcanoes.htm) | Navigable hub for landform types, lava, deposits, anatomy and observations. Open the requested subtype; not every volcanic landscape is a currently erupting cone. Some hub sections are under development. |
 | Seafloor / قاع المحيط / shelf / trench | [NOAA: Ocean floor features](https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-floor-features) | Shelf/slope/plain/ridge/seamount/trench geometry and explanatory resources. Use BGS for crust/mantle properties rather than adopting simplified molten-interior wording. |
 | Bathymetry / أعماق البحر | [GEBCO 2026 grid documentation](https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2026-grid) | Land/ocean elevation grid and source-type documentation. Grid spacing is not uniform measured detail; source coverage varies. No dataset download is implied by consulting this entry. |
@@ -34,6 +36,8 @@ Reference reading does not require downloading DEMs or large datasets. Prefer re
 | Climate / مناخ / climatic setting | [NOAA: Climate data monitoring](https://www.noaa.gov/education/resource-collections/climate/climate-data-monitoring) | Long-term climate, monitoring and links to climate-zone/data resources. Separate climatic context from a particular weather event or forecast. |
 
 The NSIDC glossary, USGS definitions, NPS educational hubs and WMO atlas can function as searchable scientific reference works. They support subjects beyond the packaged image examples.
+
+For sections and diagram discovery, start with `NPS_GEO_ILLUSTRATIONS`, `LIBRETEXTS_ALLUVIAL` or `LIBRETEXTS_GLACIAL`. For landform classification use `NPS_LANDFORMS` or `BGS_LANDFORMS`. For Egyptian regional observations start with `NASA_FANS_EGYPT`, `NASA_EGYPT_DUNES` or `USGS_EGYPT_AEOLIAN` when relevant.
 
 ## Small phenomenon-to-drawing note
 

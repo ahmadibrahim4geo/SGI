@@ -3,7 +3,7 @@ name: scientific-geomorphology-illustration
 description: Create, edit and change the viewpoint of clean scientific-cartoon geography and geomorphology illustrations from an existing map, optional GIS/DEM guides, an area boundary, or a freely described scene. Resolve missing drawing requirements and size before rendering; preserve scene relationships, geographic limits and supplied-sheet locks.
 ---
 
-# Scientific Geomorphological Illustration — v0.6.6
+# Scientific Geomorphology Illustration — v0.7.0
 
 ## North star
 **STYLE FIRST.** Produce clean, colorful, deliberately illustrated scientific geography, with readable relationships and flat or modeled forms according to the chosen 2D or 3D-looking presentation. Data guides the drawing; the requested result remains an illustration rather than an unstyled GIS layer view, raw hillshade, photograph or generic realistic 3D render.
@@ -51,14 +51,20 @@ For an explicit **existing-image viewpoint or framing change**, read `references
 
 ## Before rendering — REQUIRED
 - Discuss missing material requirements first, using `references/intake-and-four-modes.md`. Establish subject/place, intended phenomena, dry/wet/seasonal condition when material, requested changes, locks, 2D versus 3D-looking presentation, camera/framing, open-versus-bounded spatial scope and text policy. Inherit settled choices for existing-scene work. Research/propose phenomena for new scenes or requested content additions, not as a mandatory redesign step for camera-only edits.
-- For a **new canvas**, resolve missing size: standard paper (A4/A3/A0/etc.) or custom width × height, units, orientation, and print DPI when applicable. Do not silently choose 1477×1065 or 1000 DPI.
+- For a **new canvas**, use `references/canvas-formats.md`. If size is unresolved, offer relevant screen or print standards and a custom option, then get the user's choice before rendering. Resolve any ambiguous `2K`/`4K` label and the orientation and density for print. Take dimensions from this brief. Use an example's size only when the user explicitly asks to match it.
 - For an **existing sheet**, measure and retain its actual dimensions/orientation and preserve frame, margins, labels, coordinates, scale bars, compass, inset layout and protected geography. Changes to these need an explicit user instruction. Unknown DPI is not permission to invent metadata.
+- **Check the active image tool's native size support** using `references/image-models-and-sizing.md`. Identify the actual renderer and interface where visible, then check the requested pixels against the controls for that operation. If unsupported or unverified, explain the active tool's limits and supported sizes before rendering. Resolve the size or method with the user before substituting anything. Measure the saved result against the agreed dimensions.
 - In place-based work, ask once whether useful local layers/DEM are available if this is not already answered. Prefer relevant supplied/local data. Accept none; do not require GIS or download a replacement automatically.
 - Resolve blocking questions before any generated preview/final image. Read-only inspection and targeted research may continue while awaiting answers. Do not re-ask settled questions or require a separate approval ritual for already specified reversible work.
 
+## Execution and acceptance
+Before rendering, name the applicable observable success criteria and how to check them. Scale the record to the task: a small edit needs a short checklist; multi-step work, camera changes and protected maps use `references/execution-protocol.md` and the relevant fields in `references/session-capture-template.md`. Execution effort is independent of operation, input route and presentation. Reuse settled requirements; do not add approval rounds or mandatory tools.
+
+Check the actual candidate against the five quality gates, repair a diagnosed failure within scope, and recheck affected criteria on the final artifact. Record evidence and VERIFIED / PARTIAL / FAILED / BLOCKED / NOT RUN outcomes; file/helper checks cannot certify visual or scientific fidelity. Report material gaps before claiming acceptance.
+
 ## Drawing workflow
 1. **Interpret the inputs:** distinguish base, data guide, optional visual example and annotation. Read `references/uploaded-map-workflow.md` for routes 1–2 and `references/data-and-terrain.md` for routes 2–3.
-2. **Study the place/phenomena:** use `references/phenomenon-research.md` and the topic entry points in `references/scientific-sources.md`. Search and open appropriate sources through available tools when the subject is new, uncertain or location-specific. A stored URL is not evidence of a current lookup or a permanent tool connection.
+2. **Study the place/phenomena:** use `references/phenomenon-research.md` and `references/scientific-sources.md`. Open a relevant phenomenon card or source when evidence would change the geometry, state, relationships or placement. For new, uncertain or site-specific claims, check the applicable sources through available tools and record what each supports. Camera-only and simple content edits need research only for a material open question.
 3. **Use data as drawing guidance:** preserve a river's supplied route, a depression's indicated position/footprint and DEM-informed relief at the agreed detail level. Inspect only metadata/semantics needed for the task. Georeferencing is conditional on the required placement fidelity, never an entry requirement for illustrating an unreferenced map.
 4. **Reason before drawing — REQUIRED:** use `references/causal-spatial-reasoning.md` and `references/scene-logic-template.md` for source → process → movement/effect → recipient, neighboring interactions, service networks and site fit. A wadi may be dry; moisture-dependent vegetation and seasonal water must follow the setting, not a decorative rule.
 5. **Render the illustration:** use `references/visual-style.md` and `references/composition-and-scale.md`. Keep the existing map view in routes 1–2 unless the task explicitly changes it and affected locks have been resolved. Apply `references/viewpoint-reframing.md` for existing-image camera changes. For new images, follow the resolved 2D or 3D-looking presentation; follow the resolved camera/framing and geographic limits without substituting a standard oblique view. Either presentation can use description alone in route 4 or area/terrain guides in route 3. An actual editable 3D model is a separate requested deliverable.
@@ -66,8 +72,9 @@ For an explicit **existing-image viewpoint or framing change**, read `references
 7. **Record useful learning:** retain actual sources, data roles and uncertainties outside the picture. Follow `references/agent-handoff.md` and `references/learning-log.md`; do not promote a product example into a mandatory scene recipe.
 
 ## Shared drawing rules
+- For similar-looking landforms, matched plan/section views or a process through time, consult `references/atlas/README.md`. Choose the visible feature that distinguishes the requested case. Locate it in the scene, project it into the requested view, then inspect it on the finished image. For time sequences keep the same landmarks and check which physical connections change at each stage.
+- **Line, light and color:** use the scene's materials and state to choose a palette. Choose how much contour and tonal modeling carry the forms, then tune saturation by material and focal priority. Follow `references/visual-style.md` when creating or recoloring a scene. Inherit established colors for camera-only and protected areas.
 - **Existing-sheet priority:** supplied projection/view, canvas and all unrequested details remain fixed. A style example or DEM never authorizes changing the sheet. Follow marked edit bounds and remove user markup from the clean result.
-- **New-image size:** ask for missing dimensions; measure the final file. Old series sizes such as 1477×1065 and 4431×3195 are historical options only if explicitly chosen/already established for this task.
 - **Words:** no new labels, arrows, title panels or legends by default. Preserve existing text/symbols unless the request changes them; explicit requests for text/arrows take priority.
 - **Science and ecology:** maintain plausible drainage, crossings, geological sections and conditional vegetation. Do not force permanent water, green strips, caves, eruptions, lava or all catalog objects into a scene.
 - **Honesty:** a stylized image is not automatically a surveyed map or a quantitative 3D model. Report conceptual placement versus data-guided shape without inventing accuracy. Upscaling or DPI tags do not add geographic detail.
@@ -75,7 +82,10 @@ For an explicit **existing-image viewpoint or framing change**, read `references
 
 ## Lookup table for agent
 - `references/intake-and-four-modes.md` — route selection, pre-render dialogue, paper/custom sizing and drawing brief.
+- `references/canvas-formats.md` — user-selected screen, print and custom canvas formats with exact pixel conversions.
+- `references/image-models-and-sizing.md` — renderer selection, native size preflight, unsupported-size dialogue and measured output.
 - `references/scientific-sources.md` — scientific glossaries, atlases, observations and source lookup by phenomenon.
+- `references/phenomena/README.md` — optional evidence-based drawing cards for specific landforms.
 - `references/camera-and-framing.md` — required missing-camera questions, angle convention, coverage and fixed geographic limits.
 - `references/viewpoint-reframing.md` — explicit existing-image camera/framing changes, source identity, scene preservation, visibility and tool feasibility.
 - `references/viewpoint-regression-tests.md` — viewpoint decision scenarios and bounded image-evaluation protocol; unexecuted cases remain NOT RUN.
@@ -93,12 +103,15 @@ For an explicit **existing-image viewpoint or framing change**, read `references
 - `references/environment-catalog.md` — optional phenomena menus by environment.
 - `references/scientific-accuracy.md` — physical checks and frequent mistaken depictions.
 - `references/quality-checklist.md` — separate style / science / edits / delivery gates.
+- `references/execution-protocol.md` — task-sized acceptance criteria, evidence, bounded repair and delivery.
+- `references/session-capture-template.md` — optional expanded execution record and reusable learning capture.
 - `references/regression-tests.md` — prior failure scenarios to prevent recurrence.
 - `references/agent-handoff.md` — next agent's extension points and safe edits.
-- `assets/style-examples/manifest.md` — non-exhaustive gallery of 20 skill product examples, with English-named copies.
-- `assets/style-examples/catalog.json` — Arabic/English filename pairs, dimensions, hashes and optional example-search metadata.
+- `assets/style-examples/manifest.md` and `assets/style-examples/catalog.json` — optional full-package gallery and product metadata. With the lightweight package, use the written style reference.
 
 ## Tool behavior
 Use web/scientific catalogs only if those capabilities are available and would materially improve correctness. Never invent search results, downloaded files, citations, or visual inspection. If no rendering tool exists, output a fully specified drawing plan instead of claiming that an image was generated. Do not automatically upload, modify GitHub repositories, or change external files without a user request.
 
 The map workflow is self-contained. When available, compose with `prompt-intent-orchestrator` for requirements, `gis-cartography-symbology` for scale/palettes/linework, and `imagegen` for raster creation/editing. Follow actual host tool rules and supported arguments; no companion skill, GIS installation, API key or historical atlas folder is a prerequisite.
+
+For a named area with a suitable elevation model, use the optional `terrain-hydrology-lidar` handoff in `references/data-and-terrain.md` when a divide, outlet, flow path or measured surface profile materially affects the drawing.

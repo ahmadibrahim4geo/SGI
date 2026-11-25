@@ -10,3 +10,6 @@ desktop.ini
 .env
 .env.*
 !.env.example
+/.agent-development-log/
+/dist/
+/SGI_Branding_Package/

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "purpose": "Web display derivatives of all 20 user-supplied product examples",
+  "purpose": "Web display derivatives of all 28 cataloged product & trial examples",
   "source_catalog": "../style-examples/catalog.json",
   "preparation": {
     "format": "WebP",
@@ -430,6 +430,174 @@
         "height": 461,
         "bytes": 187680,
         "sha256": "c154951692278bf686070918c531152a4310cdbb8fa97682199ffd0da3644f69"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-baseline",
+      "source": "../style-examples/dry-wadi-fan-baseline.png",
+      "source_sha256": "1850e6d87597b8f54d312f40f0c8e9224af1e4ed5248f295066b6a295d02bf35",
+      "source_width": 1536,
+      "source_height": 1024,
+      "display": {
+        "file": "dry-wadi-fan-baseline.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 495460,
+        "sha256": "b70bc349ec60280c4a3a63468b6211111fda9b3ff4589aa7253f74c62c6d47c1"
+      },
+      "thumbnail": {
+        "file": "thumbs/dry-wadi-fan-baseline.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 97824,
+        "sha256": "63fc325715ce4f0308879fd77b97beb3c1c363038b242c4399ab83ed945be6ba"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-crossing",
+      "source": "../style-examples/dry-wadi-fan-crossing.png",
+      "source_sha256": "a8e96524c906ab9802d042483a5f04b509ad863d4a0a13169f0c3ff5839f42b6",
+      "source_width": 1536,
+      "source_height": 1024,
+      "display": {
+        "file": "dry-wadi-fan-crossing.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 509680,
+        "sha256": "8def88015f3470e0c905aec0cd760a94821ed58ed63ab1f15f9f5f0cbad4b5a0"
+      },
+      "thumbnail": {
+        "file": "thumbs/dry-wadi-fan-crossing.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 99576,
+        "sha256": "2f6b888f219a0224196b59736e4f81ac21173fc72b45391e2652b79cf6e0bb4c"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-wildflowers",
+      "source": "../style-examples/dry-wadi-fan-wildflowers.png",
+      "source_sha256": "bf5157df49df685f53594dbdf983e583dff92609004c9d4c296b2fbc1c82fb6b",
+      "source_width": 1536,
+      "source_height": 1024,
+      "display": {
+        "file": "dry-wadi-fan-wildflowers.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 448814,
+        "sha256": "6f8a4ccf0a919ba4319fabf6bf67433cea73734a72fd50c724481e56ce9255ae"
+      },
+      "thumbnail": {
+        "file": "thumbs/dry-wadi-fan-wildflowers.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 92420,
+        "sha256": "0ced7d9a35deb9f66ae1a6c160f4464079ccbe849df59e752329f22f7c6c811c"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-tonal-shading",
+      "source": "../style-examples/dry-wadi-fan-tonal-shading.png",
+      "source_sha256": "55a0d31f92cdf18626e82f7c77aa3d56527fa28b49a6d35ca997e3b94db72d13",
+      "source_width": 1536,
+      "source_height": 1024,
+      "display": {
+        "file": "dry-wadi-fan-tonal-shading.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 470030,
+        "sha256": "3b70872b156ad56a7483ee141477b9d8cda69d875eb7d9d96f213c0757e0fde8"
+      },
+      "thumbnail": {
+        "file": "thumbs/dry-wadi-fan-tonal-shading.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 94522,
+        "sha256": "d4723ef07de1e7e89f68877980f8a2bafabe8e19d287ac27719d419f833bed8c"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-selective-color",
+      "source": "../style-examples/dry-wadi-fan-selective-color.png",
+      "source_sha256": "c2e2fe61f9cf68fb19da4ce481466bd11ae2bb207098dbf69861ab045a283021",
+      "source_width": 1536,
+      "source_height": 1024,
+      "display": {
+        "file": "dry-wadi-fan-selective-color.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 417146,
+        "sha256": "d429f402928c9509fbd6edf00a840c78a6c5e1b603153310baa359bdac5e002e"
+      },
+      "thumbnail": {
+        "file": "thumbs/dry-wadi-fan-selective-color.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 91752,
+        "sha256": "aa844205299b0b5f45be188f7608df82cf0748f894b6062657a2b8b26d11243a"
+      }
+    },
+    {
+      "id": "meander-cutoff-candidate-01",
+      "source": "../style-examples/meander-cutoff-candidate-01.png",
+      "source_sha256": "0e7cf480f2ae77ed4392247717c616cc738f2970d9a49b98b5d771b4ae5fe26b",
+      "source_width": 1264,
+      "source_height": 848,
+      "display": {
+        "file": "meander-cutoff-candidate-01.webp",
+        "width": 1264,
+        "height": 848,
+        "bytes": 121800,
+        "sha256": "191ed01ee4889c7027995b7505c85235e9097807b98448a8da25006eb6731e4d"
+      },
+      "thumbnail": {
+        "file": "thumbs/meander-cutoff-candidate-01.webp",
+        "width": 640,
+        "height": 429,
+        "bytes": 42032,
+        "sha256": "af077f796790bc87156b26ef8293473633fd31dabb73a40cdaa4ec5076e7d886"
+      }
+    },
+    {
+      "id": "meander-cutoff-candidate-03",
+      "source": "../style-examples/meander-cutoff-candidate-03.png",
+      "source_sha256": "d622862201d47e0e5323962e27b52617b72786764735ee072bc2103f52a41da2",
+      "source_width": 1264,
+      "source_height": 848,
+      "display": {
+        "file": "meander-cutoff-candidate-03.webp",
+        "width": 1264,
+        "height": 848,
+        "bytes": 290702,
+        "sha256": "502ef40f2a7793bc18389a11636ae5551964d8203422eb8e2c8b989b95a52002"
+      },
+      "thumbnail": {
+        "file": "thumbs/meander-cutoff-candidate-03.webp",
+        "width": 640,
+        "height": 429,
+        "bytes": 100764,
+        "sha256": "c23ef2b305bcc4337e1ab5325b5e1306eac725de8180214ed62fe97c37a99971"
+      }
+    },
+    {
+      "id": "meander-cutoff-candidate-04",
+      "source": "../style-examples/meander-cutoff-candidate-04.png",
+      "source_sha256": "89081f1a1578624bfbac75c584388c4d6c0eaf7b9dc5c6af20836b4012ff756d",
+      "source_width": 1264,
+      "source_height": 848,
+      "display": {
+        "file": "meander-cutoff-candidate-04.webp",
+        "width": 1264,
+        "height": 848,
+        "bytes": 280762,
+        "sha256": "4abef340abf6aa9788da7eb229692f3c0df1ebab217a423e0b7de9401b4ddd19"
+      },
+      "thumbnail": {
+        "file": "thumbs/meander-cutoff-candidate-04.webp",
+        "width": 640,
+        "height": 429,
+        "bytes": 94436,
+        "sha256": "8be00a0cf78421a62ec18e70d4e7db86a38d62d86d6ac9ef9f0d3ebcb9d245d9"
       }
     }
   ]

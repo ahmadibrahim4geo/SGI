@@ -161,6 +161,76 @@
       "height": 1065,
       "bytes": 3689081,
       "sha256": "e2482f1ef39d48076f64b83bdf0bc98a103473e64456f7439ace3957210abf46"
+    },
+    {
+      "original_name": "تجربة-الوادي-والمروحة-الفيضية-الخط-الأساسي.png",
+      "english_name": "dry-wadi-fan-baseline.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2795801,
+      "sha256": "1850e6d87597b8f54d312f40f0c8e9224af1e4ed5248f295066b6a295d02bf35"
+    },
+    {
+      "original_name": "تجربة-الوادي-والمروحة-الفيضية-معبر-الطريق.png",
+      "english_name": "dry-wadi-fan-crossing.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2888871,
+      "sha256": "a8e96524c906ab9802d042483a5f04b509ad863d4a0a13169f0c3ff5839f42b6"
+    },
+    {
+      "original_name": "تجربة-الوادي-والمروحة-الفيضية-زهور-موضعية.png",
+      "english_name": "dry-wadi-fan-wildflowers.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2905092,
+      "sha256": "bf5157df49df685f53594dbdf983e583dff92609004c9d4c296b2fbc1c82fb6b"
+    },
+    {
+      "original_name": "تجربة-الوادي-والمروحة-الفيضية-التظليل-اللوني.png",
+      "english_name": "dry-wadi-fan-tonal-shading.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3025369,
+      "sha256": "55a0d31f92cdf18626e82f7c77aa3d56527fa28b49a6d35ca997e3b94db72d13"
+    },
+    {
+      "original_name": "تجربة-الوادي-والمروحة-الفيضية-التشبع-الانتقائي.png",
+      "english_name": "dry-wadi-fan-selective-color.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2820949,
+      "sha256": "c2e2fe61f9cf68fb19da4ce481466bd11ae2bb207098dbf69861ab045a283021"
+    },
+    {
+      "original_name": "meander-cutoff-candidate-01.jpg",
+      "english_name": "meander-cutoff-candidate-01.png",
+      "title_ar": "تجربة المنعطف النهري (١): نموذج التوليد الأولي بدون مراجع أسلوب",
+      "title_en": "Meander & Oxbow Trial (1): Initial Baseline Without Style Anchors",
+      "width": 1264,
+      "height": 848,
+      "bytes": 1331351,
+      "sha256": "0e7cf480f2ae77ed4392247717c616cc738f2970d9a49b98b5d771b4ae5fe26b"
+    },
+    {
+      "original_name": "meander-cutoff-candidate-03.jpg",
+      "english_name": "meander-cutoff-candidate-03.png",
+      "title_ar": "تجربة المنعطف النهري (٢): ترقية الأسلوب وإزالة التفرع الزائد موضعيًا",
+      "title_en": "Meander & Oxbow Trial (2): Gallery Style Upgrade & Scoped Chute Repair",
+      "width": 1264,
+      "height": 848,
+      "bytes": 1873019,
+      "sha256": "d622862201d47e0e5323962e27b52617b72786764735ee072bc2103f52a41da2"
+    },
+    {
+      "original_name": "meander-cutoff-candidate-04.jpg",
+      "english_name": "meander-cutoff-candidate-04.png",
+      "title_ar": "تجربة المنعطف النهري (٣): الدراسة السببية والأسلوب شبه الواقعي",
+      "title_en": "Meander & Oxbow Trial (3): Deep Causal Study & Semi-Realistic Style",
+      "width": 1264,
+      "height": 848,
+      "bytes": 1845811,
+      "sha256": "89081f1a1578624bfbac75c584388c4d6c0eaf7b9dc5c6af20836b4012ff756d"
     }
   ],
   "arabic_originals_directory": "Environments",

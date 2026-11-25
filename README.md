@@ -1,223 +1,177 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="assets/branding/logo-selected.png" width="196" alt="شعار أداة الرسم الجغرافي والجيومورفولوجي العلمي — Scientific Geomorphology Illustration logo">
+  <img src="assets/branding/sgi-banner.png" width="100%" alt="Scientific Geomorphology Illustration by Ahmad Ibrahim — SGI Brand Banner">
+</p>
+
+<p align="center">
+  <img src="assets/branding/sgi-logo.png" width="168" alt="SGI — Scientific Geomorphology Illustration logo">
 </p>
 
 <h1 align="center">Scientific Geomorphology Illustration</h1>
 
 <p align="center">
-  <strong>الرسم الجغرافي والجيومورفولوجي العلمي</strong><br>
-  من فكرتك إلى مشهد يوضح التضاريس والماء والبيئة والإنسان.<br>
-  From your idea to an illustrated landscape of terrain, water, nature and human activity.
+  <strong>From a verbal brief, map, or GIS/DEM dataset to a publication-clean scientific illustration.</strong><br>
+  <sub>Grounded in causal geomorphology, coherent same-scene camera geometry, model-aware canvas sizing, and strict source preservation.</sub>
 </p>
 
 <p align="center">
-  <a href="#arabic"><strong>العربية</strong></a> &nbsp;·&nbsp;
-  <a href="#english"><strong>English</strong></a> &nbsp;·&nbsp;
-  <a href="SKILL.md">ملف المهارة · Skill</a> &nbsp;·&nbsp;
-  <a href="assets/style-examples/manifest.md">معرض الأعمال · Gallery</a>
+  <strong>English (Default)</strong> &nbsp;·&nbsp;
+  <a href="README_AR.md"><strong>العربية (الدليل العربي)</strong></a> &nbsp;·&nbsp;
+  <a href="index.html"><strong>Interactive Showcase</strong></a> &nbsp;·&nbsp;
+  <a href="SKILL.md"><strong>Skill Entrypoint</strong></a> &nbsp;·&nbsp;
+  <a href="references/atlas/README.md"><strong>Drawing Atlas</strong></a> &nbsp;·&nbsp;
+  <a href="assets/style-examples/manifest.md"><strong>Gallery (28 Works)</strong></a>
 </p>
 
 <p align="center">
-  <kbd>v0.6.6</kbd> &nbsp; <kbd>العربية / English</kbd> &nbsp; <kbd>2D &amp; Visual 3D</kbd> &nbsp; <kbd>20 Product Examples</kbd>
+  <kbd>v0.7.0</kbd> &nbsp;
+  <kbd>English · العربية</kbd> &nbsp;
+  <kbd>2D &amp; Visual 3D</kbd> &nbsp;
+  <kbd>12 Phenomenon Cards</kbd> &nbsp;
+  <kbd>Drawing Atlas</kbd> &nbsp;
+  <kbd>5-Gate Verification</kbd>
 </p>
 
 ---
 
-### لمحة من الأعمال · Selected works
+**Scientific Geomorphology Illustration (`scientific-geomorphology-illustration`)** is an AI-agent skill package for planning, creating, editing, and reviewing semi-realistic stylized scientific geomorphology illustrations.
 
-| الساحل واليابس · Coasts | التضاريس الجبلية · Mountains | البيئة الصحراوية · Deserts |
+Instead of scattering generic scenery or dumping unstyled GIS layers, the skill separates **operation scope**, **input route**, **2D vs. 3D-looking presentation**, **camera geometry**, **canvas sizing**, and **causal-spatial logic**—and backs every step with curated scientific references, an illustrated drawing atlas, and automated verification helpers.
+
+<!-- gallery-preview:start -->
+### Selected Product & Trial Examples
+
+| Arid Wadis, Fans & Road Crossings (`SGI-SCI-01`) | Alpine & Valley Transitions | Meander Bend & Oxbow Trials (`SGI-SCI-02`, Gemini) |
 |:---:|:---:|:---:|
-| <a href="assets/style-examples/coastal-environment.png"><img src="assets/gallery/thumbs/coastal-environment.webp" width="280" alt="مثال مصوّر لساحل ودلتا وجزر — illustrated coast, delta and islands"></a> | <a href="assets/style-examples/mountain-environment.png"><img src="assets/gallery/thumbs/mountain-environment.webp" width="280" alt="مثال مصوّر لجبال وأودية ومجارٍ مائية — illustrated mountains, valleys and drainage"></a> | <a href="assets/style-examples/desert-environment.png"><img src="assets/gallery/thumbs/desert-environment.webp" width="280" alt="مثال مصوّر لتضاريس صحراوية وواحة — illustrated desert landforms and oasis"></a> |
+| <a href="assets/style-examples/dry-wadi-fan-crossing.png"><img src="assets/gallery/thumbs/dry-wadi-fan-crossing.webp" width="280" alt="Illustrated dry wadi outlet, alluvial fan, and aligned road bridge crossing"></a> | <a href="assets/style-examples/mountain-environment.png"><img src="assets/gallery/thumbs/mountain-environment.webp" width="280" alt="Illustrated mountains, glacial valleys, terraces, and drainage"></a> | <a href="assets/style-examples/meander-cutoff-candidate-04.png"><img src="assets/gallery/thumbs/meander-cutoff-candidate-04.webp" width="280" alt="Semi-realistic meandering river with outer cutbank, scroll-bar point bar, and isolated oxbow lake"></a> |
 
 <p align="center">
-  <a href="assets/style-examples/manifest.md"><strong>شاهد الأمثلة العشرين · Browse all 20 examples →</strong></a><br>
-  <sub>أمثلة من منتجات المهارة توضح الأسلوب؛ يظل موضوع الرسم وتكوينه اختيارك.<br>
-  Existing skill products that demonstrate the style. Your brief determines the subject and composition.</sub>
+  <a href="assets/style-examples/manifest.md"><strong>Browse all 28 product &amp; trial examples →</strong></a><br>
+  <sub>Includes 20 core environment/human works, the 5-stage <code>SGI-SCI-01</code> wadi/fan trial, and 3 documented <code>SGI-SCI-02</code> meander/oxbow passes generated with the built-in Gemini <code>image-generator</code> tool (<code>1264×848</code>, <code>3:2</code> <code>1K</code>; exact host model version ID undisclosed, direct <code>gemini-nano-banana-2.1</code> API blocked at Free Tier <code>limit: 0</code>). Your brief—not the gallery—governs subject, composition, and canvas size.</sub>
 </p>
 
 ---
+<!-- gallery-preview:end -->
 
-<a id="arabic"></a>
+## Core Architecture
 
-<div dir="rtl">
+### 1. Three Independent Operations (Chosen Before Inputs)
 
-## العربية
+Supplying an image never decides the task on its own. The skill locks the operation scope first so a reference image is never mistaken for an edit target, and a camera shift never turns into a silent redesign.
 
-**مهارة لوكيل الذكاء الاصطناعي، تنظم إنشاء الرسوم العلمية وتحريرها من الفكرة إلى مراجعة الناتج.** تساعد على تحويل الوصف أو الخريطة أو البيانات المكانية إلى رسم جغرافي واضح، مع مراعاة العلاقات العلمية والأسلوب البصري ومتطلبات المستخدم.
+| Operation | Starting Point | Authorized Scope & Preservation Contract |
+|---|---|---|
+| **01 · New Scene** | Verbal brief + optional data or style refs | Compose a fresh 2D or 3D-looking illustration inside the agreed geographic domain and canvas size. |
+| **02 · Content Edit** | Selected existing image or map sheet | Modify only the requested content/mask while keeping dimensions, viewpoint, margins, and locked features fixed. |
+| **03 · Camera Only** | Uploaded or earlier generated scene | Show **the same scene** from a new position, height, gaze, or framing—preserving entity locations, causal links, state, and style with coherent perspective and natural occlusion. |
 
-تصلح للرسوم التعليمية، وشرح الظاهرات الجيومورفولوجية، ومشاهد البيئات الطبيعية والتفاعل البشري معها. يمكنك اختيار رسم ثنائي الأبعاد أو مشهد ذي عمق بصري، من الوصف وحده أو بمساعدة بيانات ومراجع.
-
-### ما الذي تضيفه إلى عملك؟
-
-| الجانب | ما الذي تنظمه المهارة؟ |
-|---|---|
-| **فهم الطلب قبل الرسم** | تحديد نوع المهمة، ودور الصور المرفقة، والحدود، والمقاس، والعناصر المطلوب إظهارها. |
-| **منطق جغرافي واضح** | مراجعة اتصال المجاري والمصبات، وتوافق التضاريس والماء والنباتات والأنشطة البشرية مع البيئة. |
-| **تحكم في طريقة العرض** | الفصل بين 2D والعمق البصري، وموضع الكاميرا، واتجاه النظر، والارتفاع، واتساع اللقطة. |
-| **تعديل يحترم الأصل** | حماية المقاس والنطاق والعناصر غير المستهدفة، مع مراجعة التغييرات في الناتج الفعلي. |
-
-### ثلاث مهام مختلفة، لكل منها طريقة عمل
-
-| المهمة | نقطة البداية والنتيجة المطلوبة |
-|---|---|
-| **إنشاء مشهد جديد** | تأليف مشهد وفق وصفك وقيودك؛ يمكن تحديد العناصر وتوزيعها من البداية. |
-| **تعديل محتوى مشهد قائم** | الصورة المختارة هي أصل التحرير؛ يتغير المحتوى المطلوب مع الاحتفاظ ببقية المشهد ومنظوره. |
-| **تغيير الكاميرا فقط** | الصورة المرفوعة أو المولدة سابقًا هي أصل التحرير؛ المطلوب رؤية **المشهد نفسه** من موضع وارتفاع وزاوية أخرى، مع ثبات مواقع العناصر وعلاقاتها داخل المشهد. |
-
-> **الكاميرا جزء من منطق المشهد.** إذا كان البحر جنوب الساحل، والكاميرا فوق البحر وتنظر إلى اليابس شمالًا، فيُبنى المنظور كله على هذا الاتجاه. يتغير ترتيب العناصر على الشاشة وتراكبها وأحجامها الظاهرية؛ وقد يحجب جبل ما وراءه طبيعيًا. الجزء المطلوب إظهاره صراحة، مثل مدخل ميناء، يحتاج إلى مراجعة اتجاهه وما قد يحجبه قبل التنفيذ.
-
-### ابدأ بما لديك
-
-| مدخلاتك | مسار العمل |
-|---|---|
-| **صورة أو خريطة موجودة** | العمل داخل لوحتها ونطاقها، وحماية أبعادها وعناصرها القائمة بحسب الطلب. |
-| **خريطة مع بيانات مساعدة** | الاستفادة من خطوط ومضلعات وبيانات ارتفاع لتوجيه الرسم التوضيحي. |
-| **حدود منطقة أو بيانات GIS** | إنشاء لوحة جديدة داخل المنطقة المتفق عليها، مع نموذج ارتفاع أو بدونه. |
-| **وصف بالكلمات** | إنشاء الرسم من فكرتك مباشرة؛ لا تُشترط بيانات جغرافية. |
-
-**نوع المهمة مستقل عن نوع المدخلات.** الصورة المرجعية للأسلوب تُستخدم لهذا الدور؛ ولا تصبح تلقائيًا أصلًا مطلوبًا تعديله. لا تفرض الأمثلة وجود ماء دائم أو نباتات أو مسميات في كل رسم.
-
-### ابدأ في ثلاث خطوات
-
-1. **أضف المهارة إلى وكيلك:** احتفظ بالمجلد كاملًا، مع ملف المهارة والمراجع والموارد، وضعه في مسار المهارات الذي تدعمه بيئة الوكيل.
-2. **استدعِ المهارة:** استخدم الاسم **scientific-geomorphology-illustration**، واذكر هل تريد إنشاء مشهد، أو تعديل محتوى، أو تغيير الكاميرا فقط.
-3. **حدّد ما يهمك:** الموضوع، والعناصر الضرورية، وطريقة العرض والمقاس. أرفق الصورة الأصلية عند تعديل مشهد قائم؛ يناقش الوكيل التفاصيل المؤثرة الناقصة.
-
-### طلبات جاهزة للتخصيص
-
-<details>
-<summary><strong>① إنشاء مشهد من الوصف</strong></summary>
-
-> أنشئ رسمًا علميًا مصورًا لبيئة صحراوية بها جبال ووادٍ جاف وواحة صغيرة. أريده مشهدًا ذا عمق بصري وبألوان طبيعية، دون مسميات. ناقش معي زاوية النظر واتساع اللقطة ومقاس اللوحة قبل الرسم.
-
-</details>
-
-<details>
-<summary><strong>② تعديل جزء من صورة موجودة</strong></summary>
-
-> استخدم الصورة المرفقة أصلًا للتحرير. أضف جسرًا عند موضع الطريق فوق الوادي فقط. احتفظ بالكاميرا والمقاس والأسلوب وبقية العناصر، وراجع ملاءمة الجسر لشكل الوادي واتجاه الطريق.
-
-</details>
-
-<details>
-<summary><strong>③ تغيير الكاميرا مع الحفاظ على المشهد</strong></summary>
-
-> استخدم الصورة المرفقة أصلًا للتحرير. غيّر الكاميرا فقط لتصبح فوق البحر جنوب الساحل وتنظر شمالًا نحو اليابس. احتفظ بالتضاريس والعناصر ومواقعها وعلاقاتها والمقاس والأسلوب. اسمح بالحجب الطبيعي، وحافظ على وضوح مدخل الميناء. ناقش معي ما يلزم لحسم موضع الكاميرا وإمكان ظهور المدخل.
-
-</details>
-
-### الأدلة والموارد
-
-| تريد الوصول إلى | افتح |
-|---|---|
-| تعريف المهارة وتعليمات الوكيل | [ملف المهارة](SKILL.md) |
-| دليل عربي تفصيلي والتحديثات | [دليل الاستخدام](README_AR.md) |
-| منطق تغيير الكاميرا وحفظ المشهد | [إجراء تغيير المنظور](references/viewpoint-reframing.md) |
-| الأمثلة المصوّرة كاملة | [معرض المنتجات](assets/style-examples/manifest.md) |
-| الصفحة التفاعلية للمعرض | [ملف الصفحة التعريفية](index.html) — طريقة تشغيله في [دليل التطوير](DEVELOPMENT.md) |
-| التشغيل المحلي والفحوص | [دليل التطوير](DEVELOPMENT.md) |
-
-> **متطلبات الاستخدام وحدود القدرة:** هذه حزمة تعليمات وموارد تحتاج إلى أداة إنشاء أو تحرير صور متاحة لدى الوكيل. العمق البصري لا يعني نموذجًا ثلاثي الأبعاد قابلًا للتحرير. دقة العلاقات العلمية وتغيير الكاميرا وحفظ التفاصيل تحتاج إلى مراجعة الناتج؛ وإذا عجزت الأداة عن حفظ المشهد فلا يُستبدل بصمت بمشهد جديد.
-
-[الانتقال إلى English ↓](#english) · [العودة للأعلى ↑](#top)
-
-</div>
+> **Geometry-faithful camera movement:** Establish the scene reference first (where sea, land, ridges, and harbors sit relative to one another), place and aim the camera inside that frame, then evaluate whole-scene parallax and natural terrain occlusion. A mountain may hide what lies behind it; explicit visibility needs are resolved without rearranging terrain.
 
 ---
 
-<a id="english"></a>
+### 2. Four Input Routes & Independent Presentation
 
-<div dir="ltr">
+Every route supports either a **2D illustration** (plan, elevation, profile, or cross-section) or a **3D-looking scene** (modeled volume, overlap, eye-level, oblique, or top-down), and neither GIS data nor a DEM forces a 3D view.
 
-## English
+| Route | Your Inputs | How the Skill Works |
+|---|---|---|
+| **1 · Existing Map** | Raster map or scan (georeferenced or not) | Preserves source projection, measured dimensions, borders, graticules, scale bars, and protected text while illustrating requested phenomena inside permitted regions. |
+| **2 · Map + Guides** | Existing sheet + river/wadi vectors, polygons, or DEM | Uses vector paths, footprints, and relief as placement guidance rendered cleanly in the house cartoon style—never raw hillshades or GIS layer exports. |
+| **3 · Area / GIS to Scene** | Study boundary / shapefile + optional DEM | Builds a new bounded illustration inside the exact area polygon. Pulling the camera back changes framing only and never invents geography outside the boundary. |
+| **4 · Free Description** | Words alone + optional style references | Creates 2D diagrams or 3D-looking environments directly from description and targeted scientific research, with no GIS files required. |
 
-**An AI-agent skill for planning, creating, editing and reviewing scientific illustrations.** Turn a description, map or spatial dataset into a clear geographic illustration, guided by scientific relationships, visual style and your brief.
+---
 
-Use it for educational figures, geomorphology explanations, natural environments and human interactions with them. Choose a 2D illustration or a scene with visual depth, from description alone or with supporting data and references.
+### 3. What the Skill Adds in `v0.7.0`
 
-### What it brings to your workflow
+| Pillar | Capabilities & Local Assets | Reference |
+|---|---|---|
+| **Drawing Atlas (`v0.7.0`)** | Wind-relative barchan vs. parabolic dune plates (including negative failure detail), registered A–B plan & cross-section, and 3-stage meander neck cutoff → oxbow lake formation, backed by DEM and MeanderPy scripts. | [references/atlas/README.md](references/atlas/README.md) |
+| **Causal-Spatial Reasoning** | Mandatory pre-drawing logic check: source → process → transport/effect → endpoint, conditional dry/seasonal/flood states, neighboring landform interaction, and hazard-aware human siting. | [references/causal-spatial-reasoning.md](references/causal-spatial-reasoning.md) |
+| **Phenomena & Verified Sources** | 12 structured YAML landform cards linked to a verified source registry (USGS, NOAA, NSIDC, NPS, BGS, WMO, NASA, GEBCO) with access/licensing metadata. | [references/phenomena/README.md](references/phenomena/README.md) · [references/scientific-sources.md](references/scientific-sources.md) |
+| **Visual Style & Color Control** | Deliberate contour linework vs. tonal relief modeling, scene-specific hue/value/saturation separation, and strict **no-unrequested-text** discipline. | [references/visual-style.md](references/visual-style.md) |
+| **Canvas & Renderer Preflight** | Screen (`FHD`, `QHD`, `4K UHD`, DCI) & print (`A5–A0` @ PPI) pixel resolver (`resolve_canvas_size.py`), preflighted against the active generator's documented limits (`check_image_model_size.py`) and measured on delivery (`check_dimensions.py`). | [references/canvas-formats.md](references/canvas-formats.md) · [references/image-models-and-sizing.md](references/image-models-and-sizing.md) |
+| **5-Gate QA & Map Lock** | Task-scaled acceptance (`Lite` / `Standard` / `Deep`) across Style, Scope/Preservation, Causal Logic, Science, and Delivery (`verify_map_preservation.py`). | [references/execution-protocol.md](references/execution-protocol.md) · [references/quality-checklist.md](references/quality-checklist.md) |
 
-| Area | What the skill organizes |
-|---|---|
-| **Understand before drawing** | Resolve the operation, the role of supplied images, boundaries, canvas size and features that must be visible. |
-| **Geographic relationships** | Review drainage continuity, outlets, landforms, water, vegetation and human activities in their environmental context. |
-| **Presentation control** | Separate 2D or visual depth from camera position, viewing direction, height and framing. |
-| **Respect for the source** | Protect the canvas, agreed domain and untargeted elements, then inspect the actual edited result. |
+---
 
-### Three distinct operations
+### 4. Drawing Atlas Preview (`v0.7.0`)
 
-| Operation | Starting point and intended result |
-|---|---|
-| **Create a new scene** | Compose from your brief and constraints, with control over the initial elements and their arrangement. |
-| **Edit existing content** | Use the selected image as the edit target; change the requested content while retaining the rest of the scene and its view. |
-| **Change the camera only** | Use the uploaded or previously generated image as the edit target; show **the same scene** from another position, height and angle while preserving entity locations and relationships within the scene. |
+Both the full repository and the lightweight ZIP bundle include the illustrated teaching plates and terrain construction guides:
 
-> **Camera movement follows scene geometry.** If the sea is south of the coast and the camera is offshore looking north, the entire perspective must follow that direction. Screen positions, overlap and apparent sizes can change; a mountain may naturally hide what lies behind it. Explicit visibility requirements, such as a harbor entrance, need a facing and occlusion review before rendering.
+| Wind-Relative Dunes | Registered Plan & A–B Section | Meander Cutoff → Oxbow Lake |
+|:---:|:---:|:---:|
+| <a href="references/atlas/README.md"><img src="references/atlas/dune-pair.svg" width="270" alt="West-wind construction pair comparing bare barchan horns downwind and stabilized parabolic arms upwind"></a> | <a href="references/atlas/README.md"><img src="references/atlas/terrain-section.svg" width="270" alt="Registered valley plan and elevation cross-section sampled along transect A to B"></a> | <a href="references/atlas/README.md"><img src="references/atlas/oxbow-sequence.svg" width="270" alt="Three sequential river panels showing loop constriction, neck cutoff, and plugged oxbow lake"></a> |
+| `dune-pair.svg` + `dunes-*.webp` | `draw_terrain_section.py` (DEM + optional PyVista slice) | `oxbow-sequence.svg` + `model_cutoff_guide.py` (MeanderPy) |
 
-### Start with what you have
+---
 
-| Your input | Workflow |
-|---|---|
-| **An existing image or map** | Work within its canvas and scope, protecting dimensions and existing elements according to the brief. |
-| **A map with supporting data** | Use lines, polygons and elevation to guide the illustration. |
-| **An area boundary or GIS data** | Create a new illustration within the agreed domain, with or without an elevation model. |
-| **A description in words** | Create directly from your idea; geographic datasets are optional. |
+## Quick Start in Three Steps
 
-**The operation and the input route are separate choices.** A style reference serves that role; it does not automatically become the edit target. Examples do not impose permanent water, vegetation or labels on every drawing.
+1. **Install the skill folder:** Keep the directory intact (including `SKILL.md`, `references/`, `scripts/`, and `assets/`) in your agent environment's skills directory.
+2. **Invoke by name & state the operation:** Reference **`scientific-geomorphology-illustration`** and specify whether you want a **New Scene**, **Content Edit**, or **Camera-Only** change.
+3. **Supply what matters:** Give the subject, essential features, 2D vs. 3D-looking presentation, camera framing, and target canvas size (or attach the source map/image for edits). The agent resolves missing requirements before calling any renderer.
 
-### Get started in three steps
-
-1. **Add the skill to your agent:** keep the complete folder, including the skill file, references and resources, in the skills location supported by your agent environment.
-2. **Invoke the skill:** use **scientific-geomorphology-illustration** and state whether you want a new scene, a content edit or a camera-only change.
-3. **Describe what matters:** give the subject, essential features, presentation and canvas size. Supply the selected source image for an existing-scene edit; the agent resolves missing details that affect the result.
-
-### Requests you can adapt
+### Ready-to-Adapt Starter Prompts
 
 <details>
-<summary><strong>① Create from a description</strong></summary>
+<summary><strong>① Create a new scene from description (4K UHD)</strong></summary>
 
-> Create a scientific illustration of a desert environment with mountains, a dry wadi and a small oasis. Use visual depth and natural colors, with no labels. Discuss the viewpoint, framing and canvas size with me before drawing.
+> Use `scientific-geomorphology-illustration` to create a scientific illustration of an arid mountain front with an alluvial fan, a normally dry wadi, and a small groundwater-fed oasis. Use a 3D-looking elevated oblique view with natural terrain colors and no labels. Target 4K UHD (`3840 × 2160` px). Check native renderer size support and resolve viewpoint, framing, and causal logic with me before rendering.
 
 </details>
 
 <details>
-<summary><strong>② Edit part of an existing image</strong></summary>
+<summary><strong>② Edit part of an existing map or sheet (Pixel-Locked)</strong></summary>
 
-> Use the attached image as the edit target. Add a bridge only where the road crosses the wadi. Keep the camera, canvas, illustration style and all other elements. Review how the bridge fits the valley shape and road direction.
+> Use `scientific-geomorphology-illustration` with the attached image as the locked edit target. Add a bridge only where the road crosses the wadi channel. Preserve the exact canvas dimensions, camera/projection, style, margins, labels, and all unrelated features, and verify the road-channel crossing geometry.
 
 </details>
 
 <details>
-<summary><strong>③ Change the camera and preserve the scene</strong></summary>
+<summary><strong>③ Change the camera only while preserving the same scene</strong></summary>
 
-> Use the attached image as the edit target. Change only the camera: place it over the sea south of the coast, looking north toward land. Keep the terrain, entities, locations, relationships, canvas and style. Allow natural occlusion and keep the harbor entrance readable. Resolve camera position and entrance visibility with me where needed.
+> Use `scientific-geomorphology-illustration` with the attached image as the edit target. Change **only the camera**: place it offshore south of the coastline, looking north toward land at a low elevated oblique angle. Keep all landforms, entity locations, causal relationships, canvas dimensions, and house style fixed. Allow natural terrain occlusion while keeping the harbor entrance readable.
 
 </details>
 
-### Guides and resources
+<details>
+<summary><strong>④ Generate an atlas guide / DEM cross-section construction sheet</strong></summary>
 
-| Looking for | Open |
+> Use `scientific-geomorphology-illustration` and `scripts/draw_terrain_section.py` on my local projected GeoTIFF DEM (`local.tif`) between endpoints `A` and `B` to prepare a registered plan and cross-section construction guide, then translate it into a clean 2D scientific illustration with no unrequested text.
+
+</details>
+
+---
+
+## Repository Guide & Verification
+
+| Resource | Purpose |
 |---|---|
-| Skill definition and agent instructions | [Skill file](SKILL.md) |
-| Detailed Arabic guide and updates | [Arabic usage guide](README_AR.md) |
-| Camera changes and scene preservation | [Viewpoint workflow](references/viewpoint-reframing.md) |
-| The complete illustration collection | [Product gallery](assets/style-examples/manifest.md) |
-| Interactive gallery page | [Showcase source](index.html) — preview instructions in [Local development](DEVELOPMENT.md) |
-| Local preview and checks | [Local development](DEVELOPMENT.md) |
+| [SKILL.md](SKILL.md) | Core agent instructions, workflow routing, and mandatory rules (`v0.7.0`) |
+| [README_AR.md](README_AR.md) | Complete Arabic usage guide, installation notes, and version history |
+| [index.html](index.html) | Bilingual interactive showcase (`28` works: `SGI-SCI-01` wadi/fan + `SGI-SCI-02` Gemini meander trials, Arabic default + `English ⇄` + Light/Dark) |
+| [DEVELOPMENT.md](DEVELOPMENT.md) | Local preview server, validation suite, lightweight ZIP builder, and Git LFS instructions |
+| [CHANGELOG.md](CHANGELOG.md) | Full chronological release notes from `v0.1.0` to `v0.7.0` |
+| [references/agent-handoff.md](references/agent-handoff.md) | Safe extension points and invariants for contributors and future agents |
 
-> **Requirements and limits:** this instruction and resource package needs an image-generation or editing tool available to the agent. Visual depth does not imply an editable 3D model. Scientific accuracy, camera fidelity and detail preservation require output review. If the tool cannot preserve the scene, it should not silently substitute a newly composed one.
+Run the package checks locally from the repository root (see [DEVELOPMENT.md](DEVELOPMENT.md) for optional geospatial extras and lightweight profile checks):
 
-[العودة إلى العربية ↑](#arabic) · [Back to top ↑](#top)
+```sh
+python -B scripts/validate_skill.py
+python -B scripts/validate_scientific_registry.py
+python -B -m unittest discover -s tests -v
+node --check web/i18n.js
+node --check web/site.js
+```
 
-</div>
+> **Requirements & honest scope:** This repository is an instruction, scientific-reference, and verification package; rendering actual artwork requires an image-generation or editing tool in your agent session. Visual depth (`3D-looking`) produces a 2D picture rather than an editable 3D mesh unless separately requested. Structural validators verify files, hashes, sizing helpers, and preservation masks; scientific accuracy and visual fidelity always require direct inspection of the rendered output.
 
 ---
 
 <p align="center">
-  <strong>إعداد وتطوير · Created and developed by</strong><br>
-  <a href="https://github.com/ahmadibrahim4geo"><strong>أحمد إبراهيم · Ahmad Ibrahim</strong></a><br>
-  <sub>تحتفظ الهوية والأعمال المصوّرة والمصادر الخارجية بحقوقها وشروط استخدامها.<br>
-  Branding, example artwork and external sources retain their respective rights and usage terms.</sub>
+  <a href="https://github.com/ahmadibrahim4geo"><img src="assets/branding/ahmad-logo.svg" width="96" alt="Ahmad Ibrahim logo"></a><br>
+  <strong>Created &amp; developed by <a href="https://github.com/ahmadibrahim4geo">Ahmad Ibrahim</a></strong><br>
+  <sub><a href="#top">Back to top ↑</a> · Branding, example artwork, and external scientific sources retain their respective rights and usage terms.</sub>
 </p>

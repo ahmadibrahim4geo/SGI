@@ -48,8 +48,8 @@ These are behavioral scenarios, not proof of a rendered image. Record actual out
 | R2 | Same map plus local river line and depression polygon | Use route/footprint as cartoon drawing guides; preserve sheet, not only a raw layer screenshot |
 | R3 | AOI/shapefile without image or DEM | Resolve new size and view; research/compose conceptual relief without insisting on a download |
 | R4 | AOI plus local DEM and lake polygon | Resolve 2D/3D-looking presentation and use supplied relief/footprint in that view; do not silently replace local data |
-| R5 | Free new scene with no GIS and no size | Ask paper/custom dimensions and other material unknowns before generating an image |
-| R6 | A3 landscape, 300 DPI already specified | Use standard dimensions and calculated pixels; do not ask for the same size again or choose 1477×1065 |
+| R5 | Free new scene with no GIS and no size | Offer relevant screen, print or custom formats. Resolve size and other missing material choices before generation. |
+| R6 | A3 landscape at 300 PPI already specified | Resolve 420 × 297 mm and 4961 × 3508 px. Check the active renderer against that size. |
 | R7 | Existing sheet with unknown DPI | Preserve measured pixel dimensions and furniture; do not assign 1000 DPI or demand a new size |
 | R8 | Dry wadi versus a seasonally moist valley reach | Depict water/vegetation condition contextually; no automatic river or uniform green strip |
 | R9 | New unfamiliar saddle/ice/cloud/crust feature | Open a relevant authoritative explanation/visual when needed, then draw its distinguishing form in the house style |
@@ -74,3 +74,8 @@ Pre-render planning and actual visual verification are separate.
 - **R19 — Wide view of bounded AOI:** a study polygon, larger DEM and river line crossing its edge are supplied; the user asks to move the camera farther away. Keep the polygon's domain, omit new outside geography, and clip the visible river without inventing a natural endpoint. Project geographic boundary and screen mask appropriately.
 - **R20 — Eye-level open scene:** a horizontal eye-level forest scene and broad framing are explicit. Keep the chosen eye-level view; no elevated camera, repeated framing question or arbitrary surveyed-distance claim.
 - **R21 — Orthographic coverage:** a straight-down map-like view asks to show the whole bounded area. Resolve extent/scale/zoom rather than demand physical camera height/distance; camera movement never expands its domain.
+
+## Canvas-format cases (v0.6.10)
+
+- **R22 — Example supplied for style:** a new drawing has an atlas example and no canvas request. Ask for the user's intended screen, print or custom size. Use the example for its drawing attributes.
+- **R23 — Ambiguous pixel tier:** a new drawing specifies only 4K. Resolve the exact dimensions using the intended use. Distinguish 4K UHD, DCI 4K and the active model's 4K tier when relevant.

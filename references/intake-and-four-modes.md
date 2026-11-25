@@ -80,17 +80,11 @@ An explicit request to change an existing image's viewpoint uses `viewpoint-refr
 
 ## Size contract
 
-**Existing image:** its measured width and height are the default contract. Do not ask for a new paper size or change dimensions simply because old series examples have another ratio. Retain known DPI/profile metadata where required; do not guess a missing DPI. A requested new print export is a separate explicit size change.
+**Existing image:** use its measured width and height. Retain known DPI/profile metadata where required. A requested new print export is a separate size choice.
 
-**New image:** ask for unresolved size before rendering:
-- Paper format (for example A4, A3, A0) or custom dimensions.
-- Width × height and units for a custom canvas; portrait/landscape if not settled.
-- Pixel dimensions for a screen image, or print density (DPI/PPI) for physical paper dimensions.
-- If a paper standard is named, use its actual standard dimensions; do not ask the user to supply the same measurements again. If sizing/print density is delegated, state the chosen values.
+**New image:** use `canvas-formats.md` to present a short, relevant choice of screen, print or custom formats when the size is missing. Accept a selected named standard or explicit width × height. For print, resolve paper orientation and density. When a user delegates a missing choice, state the selected format and pixels before rendering. Use a product example's dimensions only if the user explicitly requests a size match.
 
-Resolve pixel dimensions before delivery: `pixels = round(mm / 25.4 × DPI)`, independently for width and height. Record rounding. DPI metadata alone does not create detail. Use a supported output workflow and verify the actual saved file; a prompt's requested size is not proof of that size.
-
-The former 1477×1065 panorama and 3× edition are optional legacy sizes, not automatic defaults. Do not substitute them for an unanswered size question.
+Convert a print size to pixels before rendering. Verify that the active generator and operation can request the selected size using `image-models-and-sizing.md`. Resolve any mismatch before generation and measure the saved file.
 
 ## Compact drawing brief
 
@@ -103,7 +97,7 @@ SUBJECT / PLACE: [supplied or inferred; uncertainty and scope]
 PHENOMENA / STORY: [user choices plus researched suggestions]
 STATE: [dry / moist / seasonal / flood / geological time as relevant]
 BASE / LOCKS: [existing sheet and measured size, if any]
-NEW CANVAS: [paper or custom; width × height; units; orientation; DPI/pixels]
+NEW CANVAS: [chosen screen standard, paper format, or custom; width × height in px; print units/orientation/PPI when applicable]
 LOCAL DATA: [asked/provided/none; roles of vector/DEM files]
 GUIDANCE LEVEL: [placement / terrain shape / quantitative only if requested]
 PRESENTATION: [2D drawing / 3D-looking scene / inherit existing sheet]

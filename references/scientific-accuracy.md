@@ -2,6 +2,8 @@
 
 **This is educational stylization, not topographic survey.** The goal is a readable truthful process. Generalized terrain is fine; false process connections, material identity or impossible relative arrangements are not. **Read `causal-spatial-reasoning.md` for the general inference method: physical causes, spatial neighbors, ecological consequences, and human functional/hazard relationships.**
 
+Use the [phenomenon cards](phenomena/README.md) for form-specific drawing errors and evidence. Base case selection on the requested site, view and time state.
+
 ## Ground, water and infrastructure
 - Wadi catchment → channel → fan/basin/receiving coast; bridge/culvert must sit on crossing, not alongside an unconnected road. In a dry desert most wadis are ephemeral; perennial flow needs source such as mountains/spring/reservoir or an explicitly schematic situation.
 - Alluvial fan occurs where confined drainage exits onto a lower-gradient open basin. Channel branches/flow direction must be plausible.

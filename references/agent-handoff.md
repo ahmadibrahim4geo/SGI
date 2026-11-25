@@ -11,7 +11,7 @@ This skill is a **router + small focused scientific/visual references**, not a m
 5. **Causal-spatial reasoning is mandatory:** the agent must check causes, path/receivers, adjacent landform interactions, ecological effects, human use, service networks, and hazard-aware siting. Read `references/causal-spatial-reasoning.md`, use `references/scene-logic-template.md`, and keep the logic independent of example-specific nouns.
 6. Intentional disasters are allowed; a default safety/planning heuristic must not overwrite the user's requested scenario.
 7. Actual reference image files + descriptions must be accessible to image-capable agent; a textual conversation does not automatically train or update a model.
-8. An uploaded map has its own view/projection and exact canvas. Use `uploaded-map-workflow.md` and `map-edit-contract-template.md`; do not apply the new-panorama 45° camera or 1477×1065 size to it.
+8. An uploaded map has its own view, projection and measured canvas. Preserve those with `uploaded-map-workflow.md` and `map-edit-contract-template.md`.
 
 9. Resolve 2D drawing versus 3D-looking scene independently of the four input routes. If a new image's mode is unclear, ask before rendering; both can use description alone or optional data. Inherit existing-sheet view unless explicitly changed.
 
@@ -26,7 +26,7 @@ This skill is a **router + small focused scientific/visual references**, not a m
 The new references extend existing camera and causal reasoning; they are instructions, not an installed editor, a provider adapter or proof of output fidelity. `viewpoint-regression-tests.md` defines the observed acceptance cases. Keep any run evidence outside product examples and distinguish instruction/package checks from live image evaluation. No provider or interactive controller is a required dependency.
 
 ## Suggested modules to add, without breaking baseline
-- `references/phenomena/<domain>/<name>.md`: brief bilingual phenomenon cards; references and diagramming notes.
+- [Phenomenon cards](phenomena/README.md): extend the existing YAML cards and source registry when evidence supports a recurring drawing decision. Validate links and roles with `scripts/validate_scientific_registry.py`.
 - `scripts/style_audit.py` or visual QA harness: compare output to user-selected anchors using structured human review, not a false automated 'scientifically accurate' score.
 - `scripts/geodata_pipeline.py`: optional GEBCO/local raster ingest, reprojection, hillshade/mesh, coarsening, cutaway shading and visual export. Must include input metadata and fallback when GIS modules missing.
 - `assets/edit-pairs/`: approved before/after crops with region masks, labels in metadata only.
@@ -38,7 +38,7 @@ The new references extend existing camera and causal reasoning; they are instruc
 Term and alternate language; shape; **causal inputs/process/results**; spatial neighbor graph; conditional interactions/risks; possible human uses and required inputs/outputs; palette; approximate relative scale; what NOT to draw; 1–3 real evidence sources if checked; whether data needed; one sample corrected depiction. Record CANDIDATE or APPROVED status.
 
 ## Input routes and intake
-Use `intake-and-four-modes.md` for raster-only, raster + data guides, AOI/GIS-to-scene, and free-scene requests. Resolve missing new-image size before rendering; preserve actual sheet dimensions for edits. Prefer user/local layers and DEM, accepting none. Source access is described in `scientific-sources.md`; links do not establish persistent tool connections.
+Use `intake-and-four-modes.md` for raster-only, raster + data guides, AOI/GIS-to-scene, and free-scene requests. Use `canvas-formats.md` to resolve the user's desired new canvas before checking the active model. Preserve actual sheet dimensions for edits. Prefer user/local layers and DEM, accepting none. Source access is described in `scientific-sources.md`; links do not establish persistent tool connections.
 
 ## Research vs drawing orchestration
 1. Input → four-route selection, missing-requirement discussion, 2D/3D-looking presentation choice, size/lock contract and local-data availability.

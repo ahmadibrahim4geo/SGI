@@ -1,16 +1,21 @@
 # Five-gate acceptance checklist — FAIL any gate and revise
 
+Use `execution-protocol.md` to select observable criteria before rendering and record evidence for the actual delivered artifact. Apply all relevant checks below; a small edit can use a brief record. A checked box represents an observed check, never just a prompt instruction. Mark a failed check FAILED, a partly supported one PARTIAL, an unavailable check BLOCKED, and an unperformed one NOT RUN. Only VERIFIED criteria support full acceptance.
+
 ## A. House style (highest visual priority)
 - [ ] Looks like a **clean stylized scientific-cartoon geographical illustration**, not a photograph, collage, hyperreal or unrelated 3D look.
 - [ ] New image: the requested 2D drawing or 3D-looking scene is followed; missing mode was resolved before rendering. Camera/view, relevant angle and framing were resolved with the user or explicitly delegated; no silent ~45°/distant default. Uploaded map: source projection/view and panel arrangement retained.
 - [ ] Crisply drawn, clean contour lines and a controlled palette without gritty/noisy textures; flat/diagrammatic forms for 2D or smooth modeled volume for the selected 3D-looking scene.
+- [ ] At the intended viewing size, the focus and critical boundaries read through hue and light–dark contrast. Saturation and highlights support the visual hierarchy while preserving material identity, scene state and any locked or inherited colors.
+- [ ] In a relief-style comparison, check slope and recess legibility before comparing color accents. In a line-led drawing, verify that the important contours and dry pathways remain easy to follow.
 - [ ] Terrain and underwater shapes are unmistakable; seafloor doesn't look like rhythmic surface waves; no randomly huge foreground features.
 - [ ] The result follows the user's chosen subject and composition. Product examples are optional; if one was used, it was actually viewed and its unrelated content was not copied. No failure merely because no matching example exists.
 
 ## B. User scope / preservation
 - [ ] Operation was identified before input routing: NEW SCENE composes within its brief; CONTENT EDIT retains the existing view unless changed; CAMERA ONLY uses the selected existing image as the actual edit target and keeps the same scene. An upload/reference or full-frame generative method did not silently authorize a fresh composition.
 - [ ] Missing subject/place/phenomenon questions were discussed before rendering. Relevant local data availability was asked only when not already known; no unnecessary download replaced a supplied file.
-- [ ] New canvas: paper/custom dimensions, units, orientation and applicable DPI/pixels resolved. Existing sheet: actual source dimensions/furniture retained without an unsolicited size change.
+- [ ] New canvas: user-selected screen, print or custom format and exact pixel target recorded, with orientation and density for print. An example sets the size only by explicit request. Existing sheet: measured source dimensions and page furniture retained within the agreed scope.
+- [ ] Active renderer/interface and size controls checked before generation; supported dimensions or verified limits disclosed if the request could not be used as stated. Any alternative matched the user's choice.
 - [ ] Presentation is independent of input type: words alone can support 2D or 3D-looking drawing; GIS/DEM does not automatically select either. Still-picture versus editable-3D deliverable is clear.
 - [ ] GIS guides are interpreted as feature paths/footprints/locations/relief for the cartoon drawing; a raw layer view/hillshade does not stand in for the requested image.
 - [ ] OPEN SCENE versus BOUNDED AREA is recorded. New geography/features stay inside a specified country/region/AOI despite camera changes; larger DEM/layer coverage and zoom-out do not widen authorization. A geographic footprint and image edit mask are handled distinctly.
@@ -38,6 +43,8 @@
 - [ ] The causal graph was sanity-checked using `references/causal-spatial-reasoning.md`, and changes remain inside authorized edit scope.
 
 ## D. Process and science
+- [ ] For an atlas case, inspect the feature that distinguishes it on the delivered picture: dune tips and nose in the chosen wind frame, the channel crossing at its distance along A–B, or the old bend and both plugs at the isolated-lake stage. Mark an obscured diagnostic as uncertain.
+- [ ] Material new, uncertain or site-specific drawing decisions identify the actual evidence and the part it supports (process, observed shape/state or regional placement). Conceptual geometry, false color and acquisition limits are accounted for where relevant.
 - [ ] Wadi water/vegetation state follows setting/time, not an automatic blue/green channel rule.
 - [ ] Unfamiliar or location-specific features were checked through actually consulted sources; any numeric crust/section dimensions retain their context, units and distinction from DEM relief.
 - [ ] Depicted concept identified correctly; basic morphology matches credible references where needed.
@@ -48,6 +55,9 @@
 - [ ] Data-source resolution/coverage acknowledged if a DEM or georeferenced result is used; illustration not misrepresented as surveyed elevation.
 
 ## E. Delivery and agent learning
+- [ ] Every binding request/lock has an applicable acceptance criterion and an observed result for the identified final artifact; material gaps are reported before any acceptance claim.
+- [ ] Any repair was checked against its original failure and affected gates; results from an earlier candidate were not carried forward without checking the replacement.
+- [ ] Metadata, protected-pixel, package/helper and actual visual/scientific evidence are distinguished. Unexecuted image cases remain NOT RUN even when package checks pass.
 - [ ] Clearly identify what changed in text outside the image if explanation is helpful.
 - [ ] Source/reference names actually inspected, not invented; provisional uncertainty noted honestly.
 - [ ] If an artifact was saved, exact file path exists and correct package delivered.

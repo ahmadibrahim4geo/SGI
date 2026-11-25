@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.7.0 — 2026-11-22
+- Added an illustrated atlas for wind-relative dune geometry, registered terrain sections and the stages of an oxbow. Compact plates ship in both packages.
+- Added parabolic-dune and meander-cutoff cards, a real-DEM section helper, an optional MeanderPy construction example and a focused terrain/hydrology handoff.
+- Adopted the new `SGI` visual identity (`sgi-logo.png`, `sgi-banner.png`, icon set, and WebP web derivative), reworked `README.md` as an English-default repository introduction featuring the banner, logo, and drawing atlas preview, and upgraded the Arabic-default interactive showcase (`index.html`, `web/site.css`, `web/site.js`, `web/i18n.js`) with SGI brand tokens, light/dark color-scheme toggling, v0.7.0 atlas & 5-gate QA sections, top-layer dialog transitions, and modern accessibility/keyboard support.
+- Integrated the 5-stage Dry Wadi, Alluvial Fan & Road Crossing experiment (`SGI-SCI-01`: baseline, crossing, localized wildflowers edit, tonal relief shading, and selective saturation) into `assets/style-examples/` and `assets/gallery/` (expanding the product-example catalog from 20 to 25 works) and added a dedicated `#experiment` case-study showcase plus `trial` gallery filter in `index.html`.
+- Added 3 Gemini built-in `image-generator` visual-trial milestones for `SGI-SCI-02` Meander & Oxbow (`meander-cutoff-candidate-01`, `meander-cutoff-candidate-03`, `meander-cutoff-candidate-04`, `1264×848`, `3:2` `1K`; exact internal host model ID undisclosed, direct `gemini-nano-banana-2.1` API blocked at `Free Tier limit: 0`) into `assets/style-examples/`, `assets/gallery/`, `catalog.json`, `#experiment`, and `#gallery` (total `28` works), refined `references/visual-style.md` toward semi-realistic volumetric illustration without heavy black comic outlines, logged findings in `references/learning-log.md`, and unified English/Arabic naming across `README.md`, `README_AR.md`, `SKILL.md`, `index.html`, and `web/i18n.js`.
+
+## 0.6.10 — 2026-11-21
+- Added user-selected screen, print, and custom canvas formats. Clarified how to resolve 2K/4K labels, aspect ratio, paper orientation, and print density before checking the active model.
+- Added a local conversion helper for named formats and custom physical dimensions. Product examples supply drawing guidance and set the canvas only on explicit request.
+
+## 0.6.9 — 2026-11-21
+- Added a model- and interface-specific size check before rendering. It reports documented native sizes or tool limits and requires consent before using a different canvas or renderer.
+- Added an offline sizing catalog and checker, with OpenAI first when selection is delegated. The existing dimension checker now accepts a target size for a new image.
+
+## 0.6.8 — 2026-11-21
+- Clarified how linework and tonal modeling carry terrain form, with saturation evaluated separately and product examples used to learn drawing techniques.
+- Added source-backed guidance for comparing development renders and applying relief shading to scene-specific material colors.
+- Specified how to choose scene-specific colors, tune saturation and tonal contrast, and check the rendered palette. Product examples guide the technique while each scene follows its own brief.
+- Added a scientific source registry with evidence roles, access states, media-level rights records and an offline structural check. Preserved the original 15 source entries.
+- Added ten optional phenomenon cards, source-to-scene guidance and three offline scientific acceptance cases. The existing operations, visual style, map locks and presentation choices remain in the entrypoint.
+- Added a text-only lightweight ZIP builder and explicit package profiles. Full validation checks original images, previews and gallery derivatives against recorded dimensions and hashes.
+- Updated the bilingual showcase to display a readable notice when previews are missing. Documented the original and evidence-directed fan renders separately from code checks.
+
+## 0.6.7 — 2026-11-15
+- Adapted selected execution-sizing, acceptance-evidence and repair ideas from the user-supplied AEO v2.0 (`Skill Argon.md`) into a focused illustration reference, without importing its general tool requirements.
+- Routed task-sized acceptance planning from the entrypoint, linked it to the existing five quality gates, and expanded the session template with artifact identities, evidence statuses, bounded repair and continuation notes.
+- Kept operation, input route and presentation independent of execution effort; preserved same-scene camera scope and existing scientific/style/map contracts.
+- Added the new reference and session template to package integrity/routing checks. Instruction/package validation does not certify rendering improvements; new visual trials are NOT RUN in this update.
+
 ## Bilingual showcase and introduction — 2026-11-14
 - Updated the local showcase to introduce the three operations before input routes and explain same-scene camera changes, coherent perspective and natural occlusion.
 - Added Arabic-default / English language switching with RTL/LTR layout, translated gallery metadata and controls, bilingual search, and operation-specific starting requests.

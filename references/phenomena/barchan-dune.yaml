@@ -1,0 +1,38 @@
+id: barchan-dune
+ar_name: "كثيب هلالي (برخان)"
+en_name: "Barchan dune"
+aliases: ["بارخان","برخان","barkhan","crescent dune"]
+family: ["aeolian","arid","depositional"]
+definition: "A migrating crescent-shaped dune with two horns pointing downwind and a slip face on the concave lee side."
+formation:
+  source: "An available but limited supply of mobile sand feeds the dune under a strongly dominant transport direction."
+  process: "Wind moves sand up the broad stoss slope; avalanching maintains the lee slip face."
+  destination: "The dune and its thinner horns advance downwind; dense supply may favor linked ridges."
+visual_geometry:
+  plan: "In plan the horns point with net transport; the lee face occupies the inside of the crescent."
+  oblique: "The oblique view shows one broad windward convex surface and a steep lee face."
+  cross_section: "Take an along-wind section through the body for stoss and slip slopes; a horn cut gives a different silhouette."
+materials_and_scale: "Mobile sand on a surface that may be sand-poor between dunes; crescent commonly wider than long but variable."
+relationships:
+  - "Compare with parabolic dunes, whose vegetated trailing arms can point upwind."
+  - "Honor local wind and topographic deflections; dunes may occur in chains or merge."
+states:
+  - "Isolated actively migrating dune"
+  - "Locally linked crescentic ridges where sand supply increases"
+common_errors:
+  - "Horns pointing upwind"
+  - "Every crescent labeled barchan despite parabolic context"
+  - "Dunes aligned to arrows or shading that imply opposite transport"
+rendering_notes: "Set the stoss side, lee slip face and horns in the scene frame before applying light."
+confidence: "Horns and slip face are diagnostic in suitable views; local prevailing transport needs site evidence."
+evidence:
+  - source_id: NPS_AEOLIAN_MONITORING
+    role: process
+    supports: "Supports the crescentic form, one dominant wind regime and contrast with parabolic landforms."
+  - source_id: NPS_WHITE_SANDS_DUNES
+    role: process
+    supports: "Documents downwind barchan horns and the opposite orientation of vegetated parabolic arms."
+  - source_id: USGS_EGYPT_AEOLIAN
+    role: regional_context
+    supports: "Documents barchan chains and topographic influences in the Western Desert of Egypt."
+related_cards: ["parabolic-dune","longitudinal-dune","star-dune"]

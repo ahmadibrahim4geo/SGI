@@ -7,19 +7,29 @@ For any topic, use `references/phenomenon-research.md` if morphology or adjacenc
 ## Desert / arid landscapes
 Rock deserts (hamada), reg/gravel pavement, basaltic harrat (can be flat and black; not automatically an eruption), pediment, plateau, mesa, butte, inselberg, yardang, badlands, gullies, escarpments, dry wadis, rills, fans/bajada, ephemeral flood pulses, playa/sabkha, saline lake, closed basin, spring/oasis, dune forms (barchan, star, longitudinal/seif), dust/sand storm, groundwater/aquifer, wells, terraced/center-pivot agriculture when water exists. Human infrastructure only when requested; verify road–wadi crossings and connected pipe networks.
 
+Cards: [alluvial fan](phenomena/alluvial-fan.yaml), [dry wadi](phenomena/dry-wadi.yaml), [barchan dune](phenomena/barchan-dune.yaml), [longitudinal dune](phenomena/longitudinal-dune.yaml), [star dune](phenomena/star-dune.yaml).
+
 ## Coasts, human interaction and marine water
+Card: [coastal spit and tombolo](phenomena/coastal-spit-tombolo.yaml).
+
 Sandy beach, rocky coast, cliffs/arches/stacks, headlands, embayments, spits, barrier islands, tombolo, estuary, river delta, tidal flats, lagoon, mangrove when climatic setting fits, coastal dunes, harbors, ports, marina entrances, seawalls, research vessels, offshore wind, floating rigs, subsea internet/energy cables, cable landing stations, desalination and pipelines when logical. Surface-water phenomena: surf/breakers, wave shoaling/refraction/diffraction, storm surge, rip currents, longshore drift, coastal plume, surface eddies, upwelling/downwelling, ocean gyres. Do not confuse surface wave structure with seabed geology.
 
 ## Oceanic depths, oceanography and tectonics
+Cards: [submarine canyon](phenomena/submarine-canyon.yaml), [mid-ocean ridge](phenomena/mid-ocean-ridge.yaml).
+
 Continental shelf, shelf break, continental slope, continental rise, submarine canyon, abyssal plain, mid-ocean ridge, axial valley/spreading center, transform faults/fracture zones, passive/active margin, guyot, seamount, oceanic plateau, trench and subduction zones. Optional marine ecosystems, hydrothermal vents or lava only when relevant. Ocean currents: warm/cold surface branches, deeper overturning, different current densities, internal waves, mixing, upwelling/downwelling, coherent arrow paths ONLY where requested. Underwater visual palette defaults to blue/blue-gray bedrock; no greenery on submerged seamounts.
 
 ## Mountains / glaciers / polar lands
+Card: [glacial trough](phenomena/glacier-valley.yaml).
+
 Mountain belts, ridges, passes, cirques, aretes, U-valleys, glacial troughs, hanging valleys, talus slopes, alpine lakes, moraines, glaciers, nunataks, crevasses, icefields, ice shelves, sea ice, iceberg. Human activities: research station, weather sensors, ice core drilling, greenhouse, renewable microgrid, icebreaker, sea monitoring, airstrip/road in suitable setting, tourism in safe areas. Arctic and Antarctic fauna must not be mixed as if co-located.
 
 ## Forests / inland waters / farms
 Rainforest canopy layers, humid montane forest, savanna, steppe transitions, temperate forest, tundra, wetlands and bogs, river source/tributaries, levees, floodplains, meanders/oxbows, braided channels, waterfalls, infiltration, lakes, agriculture, irrigation, settlements, roads, bridges, dams, wind/solar farms. Respect climate gradients; a dense rainforest should not abut sandy desert with no ecological transition unless that is the intended special case.
 
 ## Karst, caves, groundwater
+Card: [karst system](phenomena/karst-system.yaml).
+
 Carbonate limestone plateau, dolines, uvalas, polje, ponor, swallow holes, subsurface channels, speleothems, cave chambers, springs, water table, porous aquifers, wells, karst tower landscape and collapse features. Distinguish groundwater from magma; if drawn as a section, link infiltration/springs to terrain.
 
 ## Atmosphere

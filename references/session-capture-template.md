@@ -1,4 +1,39 @@
-# Session feedback → reusable rule (do not paste whole conversations)
+# Execution record and reusable learning
+
+Use only relevant fields; a small edit can keep a few lines instead of a full record. Follow `execution-protocol.md` for multi-step work and repairs. Keep this record outside the artwork; do not paste whole conversations or secrets.
+
+## Task and artifact identity
+
+- Goal and operation: NEW SCENE / CONTENT EDIT / CAMERA ONLY / instruction or research work
+- Execution effort: Lite / Standard / Deep (independent of input route and 2D/3D-looking presentation)
+- Selected base identity and role; inherited requirements:
+- Input route / presentation / camera and geographic scope, where applicable:
+- Active image tool and exposed renderer ID, requested dimensions and native sizing arguments; agreed export if applicable:
+- Candidate / final identity, actual size and format; panel/mask identities where applicable:
+- Next step, expected check and attempt/time budget for multi-pass work:
+- Existing project journal / record location, if used:
+
+## Acceptance evidence
+
+For science-dependent decisions, record the consulted source or figure, evidence role, drawing claim, and any geographic, temporal or schematic limit. Keep optional style examples identified separately where used.
+
+Include every binding request and lock, grouping related checks if useful. Rows need an actual result and identified artifact; a planned check alone is NOT RUN. Status: VERIFIED / PARTIAL / FAILED / BLOCKED / NOT RUN. Explain any material exclusion.
+
+| Criterion / request | Check and evidence type | Artifact / revision | Observed result and limits | Status |
+|---|---|---|---|---|
+| Fill from the actual task | Exact action/command or visual comparison | Identified candidate/final | Actual observation, or explain why unavailable/unperformed | NOT RUN until performed |
+
+## Repair and continuation (when needed)
+
+| Attempt / artifact | Failed criterion and observed defect | Suspected cause and probe | Scoped adjustment | Recheck result and affected gates |
+|---|---|---|---|---|
+| Fill only for an actual attempt | Record the actual failure | Distinguish known from suspected | Keep within the edit contract | Record new evidence/status |
+
+- Method/budget limit reached and remaining options, if any:
+- Last acceptable checkpoint / unresolved issues / next action:
+- Delivery: actual result and artifact; verified checks; material unverified limits:
+
+## Feedback → reusable rule
 
 - Date / type of environment:
 - User's requested change:
@@ -12,6 +47,6 @@
 - Source(s) actually checked (if any):
 - Regression scenario to verify fix:
 - Any conflict with new/latest user request?
-- Final status and reviewer approval:
+- Final acceptance status and any actual reviewer/user approval (do not invent or require an extra approval round):
 
 Promote only user-approved / independently grounded reusable rules into reference docs. Keep annotations out of final unlabelled assets.

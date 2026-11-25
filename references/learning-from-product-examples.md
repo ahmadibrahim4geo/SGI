@@ -18,7 +18,7 @@ The original Arabic-named collection remains in Environments. English-named copi
 - **Hierarchy:** broad relief supplies context; middle-distance rivers/settlements connect the scene; selected foreground details explain the subject. Surveyors occur in human-focused examples, not every natural scene.
 - **Readable sections:** geological/karst examples align surface forms with a bounded lower section. Use a cutaway when it helps the brief, not beneath every panorama or map.
 - **Human use in context:** access roads, harbors, energy, farms, water facilities and monitoring serve the landscape story. Select requested activities and check their separate service connections.
-- **Flexible format:** the library includes near-4:3/atlas panoramas, a very wide overview and a large map. Preserve a supplied image's actual aspect; no one reference size governs every output.
+- **Flexible format:** the library includes atlas panoramas, a very wide overview and a large map. Use them to study composition across shapes. Use the current brief to select the new canvas with `canvas-formats.md`. Copy a sample's dimensions only when the brief asks for a size match.
 
 These are tendencies, not fixed placements. Do not require the same sun, cloud band, foreground animal, river route or city layout.
 
@@ -26,6 +26,8 @@ These are tendencies, not fixed placements. Do not require the same sun, cloud b
 
 - Combine natural and human references only when useful. A forest request does not automatically need a city, mine, desert and glacier because one source shows them.
 - Transfer contours, color/material distinction and spatial clarity. Keep the new subject and the authoritative base's geometry.
+- Compare how examples use relative saturation and tonal contrast to separate materials, depths and focal features. Carry the useful technique into the next drawing with a palette chosen for its own setting, lighting and brief. See [Choose and tune colors](visual-style.md#choose-and-tune-colors).
+- The desert example uses light across dune crests and deeper shade on recessed rock faces to give them volume. That shading method can guide a different landscape. Choose its content, lighting and palette from the new brief, and use finer contours where a dry channel or crossing needs to remain clear.
 - Some human examples have signs; water/karst examples have arrows. Keep reference originals intact, while new labels/arrows still require a user request.
 - Atmospheric and multi-environment images are concept collections; do not require simultaneous occurrence at one literal place/time.
 - The ancient-civilizations image is a comparative cultural montage. Learn architectural readability and terrain/settlement integration; check historical period, cultural identity and location when a literal historical scene is requested.
