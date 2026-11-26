@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "skill_version": "0.6.3",
+  "skill_version": "0.8.0",
   "expected_asset_count": 28,
   "rights": "User-supplied images reported by the user as products generated using this skill. The user authorized inclusion of these examples in the named GitHub repository and its showcase on 2026-11-08. No general third-party redistribution license is inferred.",
   "interpretation": "Non-exhaustive example outputs, not required subjects, mandatory style masters or fixed scene templates. The current user's brief determines topic and composition; example consultation is optional.",
@@ -33,7 +33,14 @@
       ],
       "do_not_copy": [
         "Use active lava and a magma cutaway only when relevant; do not add an eruption to every rocky landscape."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "tectonic-environment",
@@ -64,7 +71,14 @@
       ],
       "do_not_copy": [
         "Treat structure and molten lower border as schematic; verify fault/strata relations for a requested scientific explanation."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "mountain-environment",
@@ -95,7 +109,14 @@
       ],
       "do_not_copy": [
         "Do not require glaciers, desert, karst and an erupting volcano in every mountain scene."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "coastal-environment",
@@ -126,7 +147,14 @@
       ],
       "do_not_copy": [
         "Preserve requested shore geometry and marina access; the source's ports and industry are optional scene content."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "karst-environment",
@@ -157,7 +185,14 @@
       ],
       "do_not_copy": [
         "Cave chambers, water routes and any arrows need task-specific scientific checks; no mandatory cave in unrelated rock."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "savanna-grasslands-lakes-and-wetlands",
@@ -189,7 +224,14 @@
       ],
       "do_not_copy": [
         "Use climate and moisture context for vegetation/fauna; do not copy every biome or basin color into one literal site."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "desert-environment",
@@ -221,7 +263,14 @@
       ],
       "do_not_copy": [
         "Permanent surface water, basalt footprint, storm corridor and subsurface geometry remain conditional on the brief."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "forest-environment",
@@ -253,7 +302,14 @@
       ],
       "do_not_copy": [
         "Choose relevant vegetation gradients; do not copy foreground animals or all climatic zones automatically."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "atmospheric-environment",
@@ -285,7 +341,14 @@
       ],
       "do_not_copy": [
         "Multiple weather/astronomical phenomena are a conceptual collection, not proof of simultaneous occurrence."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "water-environment",
@@ -316,7 +379,14 @@
       ],
       "do_not_copy": [
         "Do not copy arrows by default or claim a literal closed global circulation route; separate surface/internal waves from seabed."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "ocean-floor-environment",
@@ -348,7 +418,14 @@
       ],
       "do_not_copy": [
         "Do not treat repeated wave-like ridges, scale, bright vents or molten borders as measured bathymetry."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "environmental-features-collection",
@@ -378,7 +455,14 @@
       ],
       "do_not_copy": [
         "Select requested features rather than copying the whole collection or imposing universal climate adjacency."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "human-interaction-with-seas-and-oceans",
@@ -410,7 +494,14 @@
       ],
       "do_not_copy": [
         "Existing signage and mixed cable/pipeline routing are not defaults; verify the separate endpoints of each requested system."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "human-interaction-with-glacial-environments",
@@ -441,7 +532,14 @@
       ],
       "do_not_copy": [
         "Select Arctic/Antarctic ecology and ice/access conditions for the requested setting; no automatic aurora or fauna transfer."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "human-interaction-with-coasts",
@@ -472,7 +570,14 @@
       ],
       "do_not_copy": [
         "Copy useful access/network clarity, not a fixed city, tourism development or every foreground human."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "human-interaction-with-deserts",
@@ -503,7 +608,14 @@
       ],
       "do_not_copy": [
         "Do not reproduce source signage, assume perennial water, or place a facility without checking resource/service connections."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "human-interaction-with-forests",
@@ -534,7 +646,14 @@
       ],
       "do_not_copy": [
         "Match the requested forest setting; desert/glacier/mining content and dense development remain optional."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "natural-environments-world-map",
@@ -572,6 +691,13 @@
         "height": 1697,
         "sha256": "0cc547684c1d3a05e8e387f9fa847eac2907dd9eaeced2dd6f7796194f0d4064",
         "derived_from_sha256": "a6254483a32771732029b3cba216510868e721a4e4f1315b14375478a71062c6"
+      },
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
       }
     },
     {
@@ -603,7 +729,14 @@
       ],
       "do_not_copy": [
         "Its wide ratio, multi-biome juxtaposition and continuous cutaway are compositional examples, not output defaults."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "ancient-civilizations",
@@ -634,7 +767,14 @@
       ],
       "do_not_copy": [
         "A comparative cultural montage is not one literal place/time; verify chronology, architecture and cultural setting for a historical request, and do not copy monuments into unrelated scenes."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "dry-wadi-fan-baseline",
@@ -666,7 +806,14 @@
       ],
       "do_not_copy": [
         "Baseline negative case: the road cuts across the fan without a culvert or bridge opening; real crossings require aligned passage and downstream continuity."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "dry-wadi-fan-crossing",
@@ -699,7 +846,14 @@
       ],
       "do_not_copy": [
         "Bridge proportions and ordinary dry state match an arid schematic brief; adapt flow state and crossing style to each request."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "dry-wadi-fan-wildflowers",
@@ -731,7 +885,14 @@
       ],
       "do_not_copy": [
         "Keep desert vegetation sparse along margins unless a moist or seasonal bloom brief specifies denser cover."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "dry-wadi-fan-tonal-shading",
@@ -763,7 +924,14 @@
       ],
       "do_not_copy": [
         "Match shading strength to viewing size and material contrast without obscuring shallow channel traces."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "dry-wadi-fan-selective-color",
@@ -795,7 +963,14 @@
       ],
       "do_not_copy": [
         "Control saturation per material and focal priority rather than oversaturating entire arid aprons."
-      ]
+      ],
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
     },
     {
       "id": "meander-cutoff-candidate-01",
@@ -829,7 +1004,10 @@
         "preset_tier": "1K",
         "aspect_ratio": "3:2",
         "operation": "NEW_SCENE_BASELINE_UNANCHORED",
-        "source_artifact": "reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-01.jpg"
+        "source_artifact": "reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-01.jpg",
+        "platform": "Gemini",
+        "provider": "Google",
+        "provenance_basis": "user_confirmation_2026-11-26"
       },
       "visual_review": "direct_image_view",
       "learn": [
@@ -870,7 +1048,10 @@
         "preset_tier": "1K",
         "aspect_ratio": "3:2",
         "operation": "CONTENT_EDIT_FROM_CANDIDATE_02",
-        "source_artifact": "reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-03.jpg"
+        "source_artifact": "reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-03.jpg",
+        "platform": "Gemini",
+        "provider": "Google",
+        "provenance_basis": "user_confirmation_2026-11-26"
       },
       "visual_review": "direct_image_view",
       "learn": [
@@ -913,7 +1094,10 @@
         "preset_tier": "1K",
         "aspect_ratio": "3:2",
         "operation": "NEW_SCENE_CAUSAL_AND_SEMI_REALISTIC",
-        "source_artifact": "reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-04.jpg"
+        "source_artifact": "reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-04.jpg",
+        "platform": "Gemini",
+        "provider": "Google",
+        "provenance_basis": "user_confirmation_2026-11-26"
       },
       "visual_review": "direct_image_view",
       "learn": [
@@ -929,6 +1113,7 @@
   "usage_policy": "optional_product_examples_not_constraints",
   "provenance": {
     "origin": "user_reported_outputs_of_this_skill",
-    "basis": "User clarification in this chat"
+    "basis": "User clarification in this chat",
+    "generator_confirmation": "2026-11-26"
   }
 }

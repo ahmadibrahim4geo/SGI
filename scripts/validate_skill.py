@@ -32,6 +32,8 @@ REQUIRED = [
     "references/atlas/meanderpy-cutoff.webp",
     "references/atlas/valley-illustrated.webp", "references/atlas/oxbow-illustrated.webp",
     "references/atlas/wadi-crossing-detail.webp",
+    "references/artwork-provenance.json",
+    "scripts/build_plugin.py", "plugin-system/plugin.json", "SGI-Plugins/README.md",
     "references/phenomena/parabolic-dune.yaml", "references/phenomena/meander-cutoff.yaml",
     "scripts/draw_terrain_section.py", "scripts/model_cutoff_guide.py",
     "references/canvas-formats.md", "references/image-models-and-sizing.md", "references/image-model-capabilities.json",

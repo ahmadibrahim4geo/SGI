@@ -3,7 +3,7 @@ name: scientific-geomorphology-illustration
 description: Create, edit and change the viewpoint of clean scientific-cartoon geography and geomorphology illustrations from an existing map, optional GIS/DEM guides, an area boundary, or a freely described scene. Resolve missing drawing requirements and size before rendering; preserve scene relationships, geographic limits and supplied-sheet locks.
 ---
 
-# Scientific Geomorphology Illustration — v0.7.1
+# Scientific Geomorphology Illustration — v0.8.0
 
 ## North star
 **STYLE FIRST.** Produce clean, colorful, deliberately illustrated scientific geography, with readable relationships and flat or modeled forms according to the chosen 2D or 3D-looking presentation. Data guides the drawing; the requested result remains an illustration rather than an unstyled GIS layer view, raw hillshade, photograph or generic realistic 3D render.

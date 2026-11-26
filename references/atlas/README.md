@@ -2,6 +2,8 @@
 
 Use a plate when its geometry answers the current brief. These are original construction and review examples. Text, axes, construction lines and panel divisions belong to the guide; include them in the delivered artwork when requested.
 
+The illustrated dune, valley, dry-wadi and three-stage oxbow examples were generated with ChatGPT. The SVG drawings and the DEM/MeanderPy guides were produced in code. The [artwork registry](../artwork-provenance.json) records the platform or construction tool for each plate.
+
 ## الكثبان · Read the wind before reading the crescent
 
 اقرأ اللوحة والشمال لأعلى. تتجه قرون البرخان مع حركة الرمل، بينما تمتد ذراعا الكثيب المكافئ نحو الجهة التي تأتي منها الرياح. حدّد الطرفين والأنف على المسقط قبل التظليل. عند تغيير زاوية النظر، انقل هذه العلامات إلى المنظور الجديد. في [مثال الرياح الجنوبية](dunes-south.webp) يظهر الكثيب المكافئ على اليسار والبرخان على اليمين.

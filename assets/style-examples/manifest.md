@@ -4,6 +4,8 @@ The user identifies these 28 works (20 core environment/human scenes, 5 `SGI-SCI
 
 Consult examples only when useful; there is no required reference count or matching topic. Filenames and tags are browsing aids. English-named copies live here; the original files in Environments retain their exact Arabic names. `catalog.json` and `source-name-translations.json` record the pairs and hashes. See `../../references/learning-from-product-examples.md` for optional transferable observations.
 
+The gallery contains **25 ChatGPT examples and three Gemini meander trials**. The author confirmed the platform attribution on 2026-11-26. The Gemini entries are `meander-cutoff-candidate-01`, `-03` and `-04`. Exact image-model versions are retained only where recorded. See [artwork provenance](../../references/artwork-provenance.json).
+
 | Image | Original pixels | Useful visual lesson |
 |---|---|---|
 | [volcanic-environment.png](volcanic-environment.png) | 1477×1065 | Layered volcanic section, dark lava fields, bright molten channels, crater lake and coastal continuation. |

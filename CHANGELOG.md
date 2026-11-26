@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 — 2026-11-26
+- Made the HTML source and default showcase English while retaining the Arabic toggle and explicit Arabic URLs.
+- Recorded the author's platform attribution for 25 ChatGPT gallery examples and three Gemini meander trials, and added image credits in cards and the gallery viewer. The artwork registry also identifies the atlas's generated plates and code-based construction guides.
+- Expanded the drawing approach and valley-section explanation in the README and showcase.
+- Added a reproducible plugin build with the current SGI brand, portable/Codex/Claude manifests, a Gemini CLI entry point, repository marketplace catalogs and standalone-skill export.
+
 ## 0.7.1 — 2026-11-26
 - Recorded the dune orientation correction and the south-wind transfer in the skill. Added the illustrated valley section and the same-reach cutoff sequence alongside their construction guides.
 - Published the finished teaching plates and the dry-wadi crossing detail in both READMEs and the bilingual showcase. The teaching plates also ship in the lightweight package.

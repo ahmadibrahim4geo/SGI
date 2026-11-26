@@ -1,0 +1,13 @@
+{
+  "name": "sgi-local-plugins",
+  "owner": {
+    "name": "Ahmad Ibrahim"
+  },
+  "plugins": [
+    {
+      "name": "scientific-geomorphology-illustration",
+      "source": "./SGI-Plugins/scientific-geomorphology-illustration",
+      "description": "Scientific landform illustration with a drawing atlas and terrain guides."
+    }
+  ]
+}

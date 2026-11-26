@@ -1,5 +1,11 @@
 # Learning log
 
+## 0.8.0 · English entry point and artwork provenance
+
+The author confirmed that the original environment examples and dry-wadi passes were made with ChatGPT. The three cataloged meander milestones were made with Gemini. Record the platform in the catalog and use the same attribution in the gallery and preview dialog. The [artwork registry](artwork-provenance.json) covers the atlas plates and their computed construction guides.
+
+The English HTML source provides the default view, including when JavaScript is disabled. Arabic is selected through the language toggle or an explicit Arabic URL. The plugin builder copies the current skill, references, atlas, scripts and brand assets into one self-contained payload. The [build plan](../plugin-system/README.md) records its native entry points and remaining host-installation checks.
+
 ## 0.7.1 · Dune orientation and finished atlas plates
 
 The user selected the dune and wadi results as teaching examples. With north at the top and wind from the north, the initial barchan opened south correctly. The parabolic dune opened south as well. Vegetation on its arms made that error easy to miss. Specifying a southern nose and two northern arm tips corrected it. A new south-wind drawing with the panel order reversed retained the opposite openings. Compare the [failed detail](atlas/dune-error.webp), [corrected pair](atlas/dunes-north.webp) and [south-wind transfer](atlas/dunes-south.webp).

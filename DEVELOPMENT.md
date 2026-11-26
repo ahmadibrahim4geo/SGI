@@ -2,9 +2,16 @@
 
 [English README](README.md) · [الدليل العربي](README_AR.md)
 
-الصفحة التعريفية ثابتة، بملفات HTML وCSS وJavaScript وأصول المعرض والهوية المحلية، دون مرحلة بناء. العربية هي اللغة الافتراضية في `index.html` مع زر التبديل للإنجليزية (`index.html?lang=en`) وتبديل المظهر الفاتح/الداكن، بينما يعرض `README.md` على المستودع باللغة الإنجليزية افتراضيًا.
+The showcase is a static site with local assets and no build step. English is the default in the HTML and README. Use the language toggle or `index.html?lang=ar` for Arabic. The theme switch follows the system or the selected light/dark setting.
 
-The showcase is a static site with local assets and no build step. Arabic is the default on `index.html` (use the language toggle or `index.html?lang=en` for English, plus the Light/Dark theme switch), while the repository `README.md` defaults to English.
+## Plugin build
+
+```sh
+python -B scripts/build_plugin.py
+python -B scripts/build_plugin.py --check
+```
+
+The [plugin guide](SGI-Plugins/README.md) describes the generated folder, archives and host loading steps. Edit canonical sources and rebuild. The builder verifies the previous generated files before replacement and records archive hashes. The current SGI icon and logo are copied byte-for-byte into the plugin.
 
 ## المعاينة المحلية · Local preview
 
@@ -65,9 +72,7 @@ git lfs status
 
 ## الترجمة · Translation
 
-النص العربي موجود في HTML كي تظل الصفحة مقروءة دون JavaScript. يتضمن web/i18n.js المقابل الإنجليزي للنصوص والعناوين وخصائص الإتاحة. عند تعديل نص عربي، حدّث ترجمته هناك أيضًا. نصوص الطلبات والرسائل المتغيرة موجودة في web/site.js باللغتين.
-
-Arabic lives in the HTML as a readable no-JavaScript default. The local dictionary in web/i18n.js supplies English text and accessibility attributes. Keep it in sync when changing Arabic copy. Dynamic requests and feedback are defined in both languages in web/site.js.
+English lives in the HTML as a readable no-JavaScript default. The local dictionary in web/i18n.js contains the Arabic/English pairs for text and accessibility attributes. Keep both values in sync when editing copy. Dynamic requests and feedback are defined in both languages in web/site.js.
 
 ## الأصول الكبيرة · Large assets
 

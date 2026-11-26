@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "updated": "2026-11-26",
+  "note": "Platform attribution is supplied by the author or recorded execution. Exact image-model IDs are retained where recorded.",
+  "artworks": [
+    {
+      "id": "volcanic-environment",
+      "file": "assets/style-examples/volcanic-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "tectonic-environment",
+      "file": "assets/style-examples/tectonic-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "mountain-environment",
+      "file": "assets/style-examples/mountain-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "coastal-environment",
+      "file": "assets/style-examples/coastal-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "karst-environment",
+      "file": "assets/style-examples/karst-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "savanna-grasslands-lakes-and-wetlands",
+      "file": "assets/style-examples/savanna-grasslands-lakes-and-wetlands.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "desert-environment",
+      "file": "assets/style-examples/desert-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "forest-environment",
+      "file": "assets/style-examples/forest-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "atmospheric-environment",
+      "file": "assets/style-examples/atmospheric-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "water-environment",
+      "file": "assets/style-examples/water-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "ocean-floor-environment",
+      "file": "assets/style-examples/ocean-floor-environment.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "environmental-features-collection",
+      "file": "assets/style-examples/environmental-features-collection.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "human-interaction-with-seas-and-oceans",
+      "file": "assets/style-examples/human-interaction-with-seas-and-oceans.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "human-interaction-with-glacial-environments",
+      "file": "assets/style-examples/human-interaction-with-glacial-environments.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "human-interaction-with-coasts",
+      "file": "assets/style-examples/human-interaction-with-coasts.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "human-interaction-with-deserts",
+      "file": "assets/style-examples/human-interaction-with-deserts.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "human-interaction-with-forests",
+      "file": "assets/style-examples/human-interaction-with-forests.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "natural-environments-world-map",
+      "file": "assets/style-examples/natural-environments-world-map.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "environments-overview",
+      "file": "assets/style-examples/environments-overview.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "ancient-civilizations",
+      "file": "assets/style-examples/ancient-civilizations.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-baseline",
+      "file": "assets/style-examples/dry-wadi-fan-baseline.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-crossing",
+      "file": "assets/style-examples/dry-wadi-fan-crossing.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-wildflowers",
+      "file": "assets/style-examples/dry-wadi-fan-wildflowers.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-tonal-shading",
+      "file": "assets/style-examples/dry-wadi-fan-tonal-shading.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "dry-wadi-fan-selective-color",
+      "file": "assets/style-examples/dry-wadi-fan-selective-color.png",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "provider": "OpenAI",
+        "provenance_basis": "user_confirmation_2026-11-26",
+        "tool": "ChatGPT image generation",
+        "model_id": "not_recorded"
+      }
+    },
+    {
+      "id": "meander-cutoff-candidate-01",
+      "file": "assets/style-examples/meander-cutoff-candidate-01.png",
+      "kind": "generated_image",
+      "generator": {
+        "tool": "Gemini / Antigravity built-in image-generator",
+        "model_id": "undisclosed_by_host_ui",
+        "preset_tier": "1K",
+        "aspect_ratio": "3:2",
+        "operation": "NEW_SCENE_BASELINE_UNANCHORED",
+        "source_artifact": "reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-01.jpg",
+        "platform": "Gemini",
+        "provider": "Google",
+        "provenance_basis": "user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "meander-cutoff-candidate-03",
+      "file": "assets/style-examples/meander-cutoff-candidate-03.png",
+      "kind": "generated_image",
+      "generator": {
+        "tool": "Gemini / Antigravity built-in image-generator",
+        "model_id": "undisclosed_by_host_ui",
+        "preset_tier": "1K",
+        "aspect_ratio": "3:2",
+        "operation": "CONTENT_EDIT_FROM_CANDIDATE_02",
+        "source_artifact": "reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-03.jpg",
+        "platform": "Gemini",
+        "provider": "Google",
+        "provenance_basis": "user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "meander-cutoff-candidate-04",
+      "file": "assets/style-examples/meander-cutoff-candidate-04.png",
+      "kind": "generated_image",
+      "generator": {
+        "tool": "Gemini / Antigravity built-in image-generator",
+        "model_id": "undisclosed_by_host_ui",
+        "preset_tier": "1K",
+        "aspect_ratio": "3:2",
+        "operation": "NEW_SCENE_CAUSAL_AND_SEMI_REALISTIC",
+        "source_artifact": "reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-04.jpg",
+        "platform": "Gemini",
+        "provider": "Google",
+        "provenance_basis": "user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-dune-error",
+      "file": "references/atlas/dune-error.webp",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "tool": "OpenAI image_gen",
+        "model_id": "not_recorded",
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-dune-pair",
+      "file": "references/atlas/dune-pair.svg",
+      "kind": "computed_or_drawn_guide",
+      "generator": {
+        "platform": "Code",
+        "tool": "Original SVG drawing",
+        "model_id": null,
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-dunes-north",
+      "file": "references/atlas/dunes-north.webp",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "tool": "OpenAI image_gen",
+        "model_id": "not_recorded",
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-dunes-south",
+      "file": "references/atlas/dunes-south.webp",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "tool": "OpenAI image_gen",
+        "model_id": "not_recorded",
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-dunes-west",
+      "file": "references/atlas/dunes-west.webp",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "tool": "OpenAI image_gen",
+        "model_id": "not_recorded",
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-meanderpy-cutoff",
+      "file": "references/atlas/meanderpy-cutoff.webp",
+      "kind": "computed_or_drawn_guide",
+      "generator": {
+        "platform": "Code",
+        "tool": "MeanderPy and Matplotlib construction guide",
+        "model_id": null,
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-oxbow-illustrated",
+      "file": "references/atlas/oxbow-illustrated.webp",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "tool": "OpenAI image_gen",
+        "model_id": "not_recorded",
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-oxbow-sequence",
+      "file": "references/atlas/oxbow-sequence.svg",
+      "kind": "computed_or_drawn_guide",
+      "generator": {
+        "platform": "Code",
+        "tool": "Original SVG drawing",
+        "model_id": null,
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-terrain-section",
+      "file": "references/atlas/terrain-section.svg",
+      "kind": "computed_or_drawn_guide",
+      "generator": {
+        "platform": "Code",
+        "tool": "Rasterio and Matplotlib synthetic DEM profile",
+        "model_id": null,
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-valley-illustrated",
+      "file": "references/atlas/valley-illustrated.webp",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "tool": "OpenAI image_gen",
+        "model_id": "not_recorded",
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-valley-mesh",
+      "file": "references/atlas/valley-mesh.webp",
+      "kind": "computed_or_drawn_guide",
+      "generator": {
+        "platform": "Code",
+        "tool": "PyVista and Matplotlib synthetic DEM surface",
+        "model_id": null,
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    },
+    {
+      "id": "atlas-wadi-crossing-detail",
+      "file": "references/atlas/wadi-crossing-detail.webp",
+      "kind": "generated_image",
+      "generator": {
+        "platform": "ChatGPT",
+        "tool": "OpenAI image_gen",
+        "model_id": "not_recorded",
+        "provenance_basis": "local_execution_and_user_confirmation_2026-11-26"
+      }
+    }
+  ]
+}

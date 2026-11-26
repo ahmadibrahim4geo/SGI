@@ -1,0 +1,20 @@
+{
+  "name": "sgi-local-plugins",
+  "interface": {
+    "displayName": "SGI"
+  },
+  "plugins": [
+    {
+      "name": "scientific-geomorphology-illustration",
+      "source": {
+        "source": "local",
+        "path": "./SGI-Plugins/scientific-geomorphology-illustration"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

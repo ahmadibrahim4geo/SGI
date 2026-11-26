@@ -1,9 +1,22 @@
 (() => {
   "use strict";
 
-  // Arabic lives in the HTML for a complete, readable no-JavaScript default.
-  // Translations are local content; language changes never request a service.
+  // The source HTML is English. Local translations also accept either language
+  // so descriptions added by the gallery keep working when the user switches.
   const translations = {
+  "أضف SGI كبلاجين": "Install SGI as a plugin",
+  "تضم الحزمة شعار SGI الحالي والمهارة ومراجعها العلمية والأطلس المصوّر. أعد البناء بعد تطوير المهارة لتضمين التغييرات.": "The package includes the current SGI logo, the skill, its scientific references and the illustrated atlas. Build it again after developing the skill to include your changes.",
+  "شغّل": "Run",
+  "من جذر المستودع. يضم مجلد SGI-Plugins المولّد البلاجين وأرشيف المهارة المستقل وتقرير البناء.": "from the repository root. The generated SGI-Plugins folder contains the plugin, a standalone skill archive and a build report.",
+  "حمّل البلاجين من فهرس المستودع في Codex، أو بخيار مجلد البلاجين في Claude Code، أو كإضافة مرتبطة في Gemini CLI.": "Load the plugin through the repository marketplace in Codex, with Claude Code's plugin directory option, or as a linked Gemini CLI extension.",
+  "حزم البلاجين وخطوات الإضافة": "Plugin packages and installation steps",
+  "ادرس العملية ثم حدّد الدليل المرئي عليها. تتبّع الماء والرواسب من المصدر إلى النهاية، وراجع موسم المشهد وتضاريسه، وحدّد الشكل المميّز في زاوية النظر المطلوبة. بعد الرسم افحص هذه الروابط والمناطق التي يحميها الطلب.": "Study the process, then place its visible evidence. Trace water and sediment from their source to their destination, check the scene's season and terrain, and locate the diagnostic shape in the requested view. After rendering, inspect those connections and the areas protected by the brief.",
+  "يتبع القطاع خط A–B واحدًا خلال نموذج ارتفاع اصطناعي. عند عكس A وB ينعكس موضع أدنى نقطة. وتُظهر اللوحة المرسومة قاع الوادي نفسه بعيدًا عن منتصف القطاع.": "The profile follows one A–B transect through a synthetic DEM. Reversing A and B reverses the position of the low point. The illustrated plate shows the same off-center valley floor.",
+  "أُنتجت باستخدام ChatGPT": "Generated with ChatGPT",
+  "أُنتجت باستخدام Gemini": "Generated with Gemini",
+  "أُنتجت باستخدام ChatGPT · هندسة مسترشدة بنموذج ارتفاع اصطناعي": "Generated with ChatGPT · geometry guided by a synthetic DEM",
+  "أُنتجت باستخدام ChatGPT · مسارات مسترشدة بـMeanderPy": "Generated with ChatGPT · centerlines guided by MeanderPy",
+  "يضم المعرض 25 مثالًا من ChatGPT وثلاث تجارب منعطفات من Gemini. أُنتجت لوحات الكثبان وقطاع الوادي ومراحل البحيرة الهلالية أعلاه باستخدام ChatGPT. وأُعدّت أدلة DEM وSVG وMeanderPy بالحساب أو الرسم البرمجي.": "The gallery contains 25 ChatGPT examples and three Gemini meander trials. The dune, valley-section and three-stage oxbow plates above were generated with ChatGPT. Their DEM, SVG and MeanderPy construction guides were computed or drawn in code.",
   "رياح من الشمال؛ قرنا البرخان لأسفل وذراعا الكثيب المكافئ لأعلى": "In a wind from the north, barchan horns point down the page and parabolic arms point up",
   "مسقط وادٍ جاف يقطعه خط متقطع وتحته قطاع يوضّح موضع القاع": "Plan of a dry valley crossed by a dashed transect, with its floor shown in the profile below",
   "قاع الوادي في المسقط والقطاع": "The valley floor in plan and section",
@@ -16,8 +29,8 @@
   "الوادي الجاف عند الكوبري": "A dry wadi at the bridge",
   "ابدأ من رأس المروحة عند مخرج الوادي. يتجه المجرى نحو فتحة الكوبري ويظهر ثانيةً بعد عبور الطريق.": "Start at the fan apex where the wadi leaves the hills. The dry bed leads to the bridge opening and reappears beyond the road.",
   "شاهد مراحل تعديل مشهد الوادي": "View the stages of the wadi illustration",
-  "مهارة الرسم الجيومورفولوجي العلمي التوضيحي (v0.7.1): إنشاء مشاهد جديدة، تعديل الخرائط المحمية، تغيير الكاميرا للمشهد نفسه، مع أطلس رسوم ومنطق سببي وفحص جودة بخمسة أبواب.": "Scientific Geomorphology Illustration skill (v0.7.1): create new scenes, edit locked maps, or change the camera of the same scene, backed by an illustrated atlas, causal reasoning, and 5-gate QA.",
-  "الرسم الجيومورفولوجي العلمي التوضيحي | Scientific Geomorphology Illustration": "Scientific Geomorphology Illustration | SGI v0.7.1",
+  "مهارة الرسم الجيومورفولوجي العلمي التوضيحي (v0.8.0): إنشاء مشاهد جديدة، تعديل الخرائط المحمية، تغيير الكاميرا للمشهد نفسه، مع أطلس رسوم ومنطق سببي وفحص جودة بخمسة أبواب.": "Scientific Geomorphology Illustration skill (v0.8.0): create new scenes, edit locked maps, or change the camera of the same scene, backed by an illustrated atlas, causal reasoning, and 5-gate QA.",
+  "الرسم الجيومورفولوجي العلمي التوضيحي | Scientific Geomorphology Illustration": "Scientific Geomorphology Illustration | SGI v0.8.0",
   "انتقل إلى المحتوى": "Skip to content",
   "الرسم الجيومورفولوجي العلمي التوضيحي — البداية": "Scientific Geomorphology Illustration — home",
   "الرسم الجيومورفولوجي العلمي": "Scientific Geomorphology",
@@ -32,7 +45,7 @@
   "تبديل مظهر الصفحة": "Toggle color theme",
   "داكن": "Dark",
   "فاتح": "Light",
-  "الإصدار 0.7.1 · حيث يلتقي العلم بالرسم": "Version 0.7.1 · Where science meets illustration",
+  "الإصدار 0.8.0 · حيث يلتقي العلم بالرسم": "Version 0.8.0 · Where science meets illustration",
   "فكرتك،": "Your idea,",
   "في صورة": "clearly",
   "علمية.": "illustrated.",
@@ -116,7 +129,7 @@
   "أبعاد اللوحة ومنظورها ونصوصها وعناصرها المحمية تبقى مرجعًا ثابتًا، مع فحص المناطق المحمية بقناع تعديل صريح.": "Sheet dimensions, view, labels, and locked furniture stay fixed, verified against an explicit authorization mask when pixel locks apply.",
   "منطق سببي وبحث موثّق": "Causal logic and verified research",
   "١٢ بطاقة ظاهرة مرتبطة بسجل مصادر علمية (USGS, NOAA, NSIDC, BGS, WMO, NASA)، تراعي الجفاف والموسمية وتفاعل الظواهر.": "12 phenomenon cards linked to a verified source registry (USGS, NOAA, NSIDC, BGS, WMO, NASA), respecting dry wadi states, seasonality, and neighbor interactions.",
-  "جديد الإصدار 0.7.1": "New in v0.7.1",
+  "جديد الإصدار 0.8.0": "New in v0.8.0",
   "أطلس الرسم": "Drawing Atlas",
   "وهندسة التضاريس.": "and terrain geometry.",
   "ألواح تعليمية مدمجة في الحزمتين الكاملة والخفيفة لضبط اتجاه الرياح في الكثبان، ومطابقة القطاع للمسقط، وتتبع تحول المنعطف النهري.": "Prebuilt teaching plates included in both full and lightweight packages to anchor wind-relative dune geometry, plan-section registration, and meander cutoff stages.",
@@ -382,23 +395,25 @@
   while ((node = walker.nextNode())) {
     if (node.parentElement?.closest("script, style, noscript, #language-toggle")) continue;
     const original = node.nodeValue;
-    const translated = translations[normalise(original)];
-    if (translated !== undefined) textRecords.push({ node, original, translated });
+    const key = normalise(original);
+    const ar = translations[key] !== undefined ? key : reverse.get(key);
+    if (ar !== undefined) textRecords.push({ node, ar, en: translations[ar], original });
   }
   document.querySelectorAll("*").forEach((element) => {
     if (element.id === "language-toggle") return;
     ["alt", "aria-label", "placeholder", "title", "content"].forEach((attribute) => {
       const original = element.getAttribute(attribute);
       if (original === null) return;
-      const translated = translations[normalise(original)];
-      if (translated !== undefined) attributeRecords.push({ element, attribute, original, translated });
+      const key = normalise(original);
+      const ar = translations[key] !== undefined ? key : reverse.get(key);
+      if (ar !== undefined) attributeRecords.push({ element, attribute, ar, en: translations[ar] });
     });
   });
 
   const toggle = document.getElementById("language-toggle");
   const readmeLinks = Array.from(document.querySelectorAll("a[data-readme-switch]"));
   const directionalArrows = Array.from(document.querySelectorAll(".dir-arrow"));
-  let language = "ar";
+  let language = "en";
 
   function text(value, requestedLanguage = language) {
     const key = normalise(value);
@@ -414,12 +429,10 @@
       if (!record.node.isConnected) return;
       const leading = record.original.match(/^\s*/)[0];
       const trailing = record.original.match(/\s*$/)[0];
-      record.node.nodeValue = language === "ar"
-        ? record.original
-        : leading + record.translated + trailing;
+      record.node.nodeValue = leading + record[language] + trailing;
     });
     attributeRecords.forEach((record) => record.element.setAttribute(
-      record.attribute, language === "ar" ? record.original : record.translated,
+      record.attribute, record[language],
     ));
     readmeLinks.forEach((link) => { link.href = language === "ar" ? "README_AR.md" : "README.md"; });
     directionalArrows.forEach((arrow) => {
@@ -436,7 +449,7 @@
     if (updateAddress) {
       try {
         const address = new URL(window.location.href);
-        if (language === "en") address.searchParams.set("lang", "en");
+        if (language === "ar") address.searchParams.set("lang", "ar");
         else address.searchParams.delete("lang");
         window.history.replaceState(null, "", address);
       } catch { /* Language switch remains functional if URL rewriting is unavailable. */ }
@@ -446,6 +459,6 @@
 
   window.SGI = Object.freeze({ get language() { return language; }, text });
   toggle?.addEventListener("click", () => setLanguage(language === "ar" ? "en" : "ar", true));
-  const initial = new URLSearchParams(window.location.search).get("lang") === "en" ? "en" : "ar";
+  const initial = new URLSearchParams(window.location.search).get("lang") === "ar" ? "ar" : "en";
   setLanguage(initial);
 })();

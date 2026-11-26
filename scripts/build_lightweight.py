@@ -7,11 +7,12 @@ import sys
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-TOP_LEVEL = ("SKILL.md", "CHANGELOG.md", "DEVELOPMENT.md", "reports/SOURCE_CHANGELOG.md")
-TEXT_DIRECTORIES = ("references", "scripts", "tests", "web")
+TOP_LEVEL = ("SKILL.md", "CHANGELOG.md", "DEVELOPMENT.md", "reports/SOURCE_CHANGELOG.md",
+             "SGI-Plugins/README.md")
+TEXT_DIRECTORIES = ("references", "scripts", "tests", "web", "plugin-system")
 TEXT_EXTENSIONS = {".md", ".json", ".yaml", ".py", ".js", ".css"}
-PARTIAL_NOTICE = "بعض صور المعرض غير متاحة في هذه الحزمة. يمكنك تصفّح أوصاف الأعمال."
-LIGHTWEIGHT_NOTICE = "هذه حزمة خفيفة تعرض أوصاف الأعمال. صور المعرض متاحة في الحزمة الكاملة."
+PARTIAL_NOTICE = "Some gallery images are unavailable in this package. You can browse the work descriptions."
+LIGHTWEIGHT_NOTICE = "This lightweight package contains work descriptions. Gallery images are available in the full package."
 
 
 def text_only_gallery(html):

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "scientific-geomorphology-illustration",
+  "version": "0.8.0",
+  "description": "Create and review scientific landform illustrations using causal relationships, a drawing atlas, protected-map workflows and terrain sections.",
+  "author": {
+    "name": "Ahmad Ibrahim",
+    "url": "https://github.com/ahmadibrahim4geo"
+  },
+  "homepage": "https://github.com/ahmadibrahim4geo/SGI",
+  "repository": "https://github.com/ahmadibrahim4geo/SGI",
+  "keywords": ["geomorphology", "scientific illustration", "terrain", "cartography"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Scientific Geomorphology Illustration",
+        "shortDescription": "Draw landforms with scientific guidance",
+        "longDescription": "Compose a scene, edit selected content, or reframe the same scene. Review drainage, dune orientation, terrain sections and river evolution using the bundled atlas and local guides.",
+        "developerName": "Ahmad Ibrahim",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://github.com/ahmadibrahim4geo/SGI",
+        "composerIcon": "./assets/sgi-icon-256.png",
+        "logo": "./assets/sgi-logo-384.png",
+        "brandColor": "#0A6E7D",
+        "defaultPrompt": [
+          "Illustrate a dry wadi, alluvial fan and road crossing.",
+          "Compare barchan and parabolic dunes under the same wind.",
+          "Create a valley plan and cross-section from my local DEM."
+        ]
+      }
+    }
+  }
+}

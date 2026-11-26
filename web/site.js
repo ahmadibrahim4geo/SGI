@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const i18n = window.SGI || { language: "ar", text: (value) => value };
+  const i18n = window.SGI || { language: "en", text: (value) => value };
   const isEnglish = () => i18n.language === "en";
 
   const normalise = (value) => value
@@ -122,7 +122,8 @@
       work.title = work.card.querySelector("h3")?.textContent.trim() || "";
       work.description = work.card.querySelector(".card-body p")?.textContent.trim() || "";
       work.categoryTitle = work.card.querySelector(".card-category")?.textContent.trim() || "";
-      const fields = [work.title, work.description, work.categoryTitle];
+      work.generator = work.card.querySelector(".generator-credit")?.textContent.trim() || "";
+      const fields = [work.title, work.description, work.categoryTitle, work.generator];
       work.searchText = normalise(fields.flatMap((value) => [
         i18n.text(value, "ar"), i18n.text(value, "en"),
       ]).join(" ") + " " + (work.card.dataset.keywords || ""));
@@ -179,6 +180,7 @@
   const dialogImage = document.getElementById("dialog-image");
   const dialogTitle = document.getElementById("dialog-title");
   const dialogDescription = document.getElementById("dialog-description");
+  const dialogGenerator = document.getElementById("dialog-generator");
   const dialogCategory = document.getElementById("dialog-category");
   const dialogPosition = document.getElementById("dialog-position");
   const dialogOriginal = document.getElementById("dialog-original");
@@ -250,6 +252,7 @@
       const work = sequence[currentIndex];
       dialogTitle.textContent = work.title;
       dialogDescription.textContent = work.description;
+      if (dialogGenerator) dialogGenerator.textContent = work.generator;
       dialogCategory.textContent = work.categoryTitle;
       dialogPosition.textContent = `${currentIndex + 1} / ${sequence.length}`;
       dialogImage.alt = work.image?.alt || work.title;
