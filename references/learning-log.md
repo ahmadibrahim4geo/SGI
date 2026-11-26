@@ -1,5 +1,11 @@
 # Learning log
 
+## 0.7.1 · Dune orientation and finished atlas plates
+
+The user selected the dune and wadi results as teaching examples. With north at the top and wind from the north, the initial barchan opened south correctly. The parabolic dune opened south as well. Vegetation on its arms made that error easy to miss. Specifying a southern nose and two northern arm tips corrected it. A new south-wind drawing with the panel order reversed retained the opposite openings. Compare the [failed detail](atlas/dune-error.webp), [corrected pair](atlas/dunes-north.webp) and [south-wind transfer](atlas/dunes-south.webp).
+
+For the wadi example, trace the dry channel on both sides of the road opening. For a plan and section, compare the channel footprint on the cut with the profile low. For a cutoff sequence, inspect the neck in each frame and both plugs in the final frame. The [atlas](atlas/README.md) pairs the finished drawings with the construction evidence.
+
 ## v0.7.1-draft — SGI-SCI-02 causal & semi-realistic style trial (2026-11-25)
 - **USER-OBSERVED VISUAL BENCHMARK**: Compared `reports/visual-evidence/meander-cutoff/meander-cutoff-candidate-01.jpg` through `candidate-04.jpg` against bundled Environments examples (`mountain-environment.webp`, `forest-environment.webp`, `savanna-grasslands-lakes-and-wetlands.webp`).
 - **STYLE DISTINCTION LEARNED**: Calling the house style merely "clean cartoon" without explicit anti-comic constraints led initial renders (`01`–`03`) toward flat muted fills or heavy black cel-shaded ink borders. Directly studying and anchoring to the gallery's painted, volumetrically shaded style (`04`: sunlit rock strata, multi-toned foliage canopies, translucent depth gradients in water, soft volumetric clouds without thick black ink outlines, atmospheric distance haze) achieved the intended **semi-realistic yet stylized** Environments standard. Updated `references/visual-style.md` to record this distinction without promoting unapproved trial images into `assets/style-examples/`.

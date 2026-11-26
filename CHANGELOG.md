@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1 — 2026-11-26
+- Recorded the dune orientation correction and the south-wind transfer in the skill. Added the illustrated valley section and the same-reach cutoff sequence alongside their construction guides.
+- Published the finished teaching plates and the dry-wadi crossing detail in both READMEs and the bilingual showcase. The teaching plates also ship in the lightweight package.
+
 ## 0.7.0 — 2026-11-22
 - Added an illustrated atlas for wind-relative dune geometry, registered terrain sections and the stages of an oxbow. Compact plates ship in both packages.
 - Added parabolic-dune and meander-cutoff cards, a real-DEM section helper, an optional MeanderPy construction example and a focused terrain/hydrology handoff.

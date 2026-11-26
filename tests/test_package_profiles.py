@@ -39,6 +39,13 @@ class PackageProfileTests(unittest.TestCase):
                         re.search(r'(?:href="|src="|\]\()assets/(?:style-examples|gallery)/', content)
                     )
             self.assertEqual(validate_skill.profile_asset_problems(root, "lightweight"), [])
+            for page_name in ("README.md", "README_AR.md", "index.html"):
+                content = (root / page_name).read_text(encoding="utf-8")
+                for plate in ("dunes-north", "wadi-crossing-detail", "valley-illustrated", "oxbow-illustrated"):
+                    path = f"references/atlas/{plate}.webp"
+                    with self.subTest(page=page_name, plate=plate):
+                        self.assertRegex(content, rf'(?:src="|!\[[^\]]*\]\(){re.escape(path)}[")]')
+                        self.assertTrue((root / path).is_file())
             atlas = root / "references/atlas"
             for link in re.findall(r'\]\(([^)]+)\)', (atlas / "README.md").read_text(encoding="utf-8")):
                 if "://" not in link:

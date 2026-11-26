@@ -3,7 +3,7 @@ name: scientific-geomorphology-illustration
 description: Create, edit and change the viewpoint of clean scientific-cartoon geography and geomorphology illustrations from an existing map, optional GIS/DEM guides, an area boundary, or a freely described scene. Resolve missing drawing requirements and size before rendering; preserve scene relationships, geographic limits and supplied-sheet locks.
 ---
 
-# Scientific Geomorphology Illustration — v0.7.0
+# Scientific Geomorphology Illustration — v0.7.1
 
 ## North star
 **STYLE FIRST.** Produce clean, colorful, deliberately illustrated scientific geography, with readable relationships and flat or modeled forms according to the chosen 2D or 3D-looking presentation. Data guides the drawing; the requested result remains an illustration rather than an unstyled GIS layer view, raw hillshade, photograph or generic realistic 3D render.
@@ -73,6 +73,7 @@ Check the actual candidate against the five quality gates, repair a diagnosed fa
 
 ## Shared drawing rules
 - For similar-looking landforms, matched plan/section views or a process through time, consult `references/atlas/README.md`. Choose the visible feature that distinguishes the requested case. Locate it in the scene, project it into the requested view, then inspect it on the finished image. For time sequences keep the same landmarks and check which physical connections change at each stage.
+- On a barchan/parabolic comparison, place the two free tips of each dune relative to its joined body in the actual wind frame. Check both silhouettes after rendering. The north-wind trial reversed the parabolic arms even with correct vegetation. See the corrected and transferred examples in the atlas.
 - **Line, light and color:** use the scene's materials and state to choose a palette. Choose how much contour and tonal modeling carry the forms, then tune saturation by material and focal priority. Follow `references/visual-style.md` when creating or recoloring a scene. Inherit established colors for camera-only and protected areas.
 - **Existing-sheet priority:** supplied projection/view, canvas and all unrequested details remain fixed. A style example or DEM never authorizes changing the sheet. Follow marked edit bounds and remove user markup from the clean result.
 - **Words:** no new labels, arrows, title panels or legends by default. Preserve existing text/symbols unless the request changes them; explicit requests for text/arrows take priority.

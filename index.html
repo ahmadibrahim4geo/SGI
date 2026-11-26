@@ -12,15 +12,15 @@
       }
     } catch {}
   </script>
-  <meta name="description" content="مهارة الرسم الجيومورفولوجي العلمي التوضيحي (v0.7.0): إنشاء مشاهد جديدة، تعديل الخرائط المحمية، تغيير الكاميرا للمشهد نفسه، مع أطلس رسوم ومنطق سببي وفحص جودة بخمسة أبواب.">
+  <meta name="description" content="مهارة الرسم الجيومورفولوجي العلمي التوضيحي (v0.7.1): إنشاء مشاهد جديدة، تعديل الخرائط المحمية، تغيير الكاميرا للمشهد نفسه، مع أطلس رسوم ومنطق سببي وفحص جودة بخمسة أبواب.">
   <meta name="theme-color" content="#082730">
   <title>الرسم الجيومورفولوجي العلمي التوضيحي | Scientific Geomorphology Illustration</title>
   <link rel="icon" href="assets/branding/sgi-icon.ico" sizes="any">
   <link rel="icon" type="image/png" href="assets/branding/sgi-icon-64.png" sizes="64x64">
   <link rel="apple-touch-icon" href="assets/branding/sgi-icon-256.png">
-  <link rel="stylesheet" href="web/site.css?v=0.7.0-4">
-  <script src="web/i18n.js?v=0.7.0-4" defer></script>
-  <script src="web/site.js?v=0.7.0-4" defer></script>
+  <link rel="stylesheet" href="web/site.css?v=0.7.1">
+  <script src="web/i18n.js?v=0.7.1" defer></script>
+  <script src="web/site.js?v=0.7.1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
@@ -29,7 +29,7 @@
       <a class="brand" href="#top" aria-label="الرسم الجيومورفولوجي العلمي التوضيحي — البداية">
         <img src="assets/branding/sgi-logo-384.png" srcset="assets/branding/sgi-logo-384.png 1x, assets/branding/sgi-logo.png 2x" width="72" height="48" alt="">
         <span class="brand-text">
-          <strong><span>الرسم الجيومورفولوجي العلمي</span> <span class="brand-gold">التوضيحي</span> <span class="version-pill" dir="ltr">v0.7.0</span></strong>
+          <strong><span>الرسم الجيومورفولوجي العلمي</span> <span class="brand-gold">التوضيحي</span> <span class="version-pill" dir="ltr">v0.7.1</span></strong>
           <small>تطوير أحمد إبراهيم</small>
         </span>
       </a>
@@ -60,7 +60,7 @@
     <section class="hero section-contours" id="top" aria-labelledby="hero-title">
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span> الإصدار 0.7.0 · حيث يلتقي العلم بالرسم</p>
+          <p class="eyebrow"><span></span> الإصدار 0.7.1 · حيث يلتقي العلم بالرسم</p>
           <h1 id="hero-title">فكرتك،<br>في صورة <em>علمية.</em></h1>
           <p class="hero-intro">أنشئ مشهدًا جديدًا، أو عدّل خريطة قائمة مع حماية عناصرها، أو غيّر الكاميرا لترى المشهد نفسه من زاوية أخرى—بدعم من المنطق السببي وأطلس الظواهر وفحص المقاسات قبل التوليد.</p>
           <div class="hero-actions">
@@ -258,16 +258,16 @@
       <div class="shell">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">جديد الإصدار 0.7.0 <span class="section-number">05 /</span></p>
+            <p class="eyebrow">جديد الإصدار 0.7.1 <span class="section-number">05 /</span></p>
             <h2 id="atlas-title">أطلس الرسم<br><em>وهندسة التضاريس.</em></h2>
           </div>
           <p class="section-summary">ألواح تعليمية مدمجة في الحزمتين الكاملة والخفيفة لضبط اتجاه الرياح في الكثبان، ومطابقة القطاع للمسقط، وتتبع تحول المنعطف النهري.</p>
         </div>
         <div class="atlas-grid">
           <article class="atlas-card">
-            <figure class="atlas-plate">
-              <img src="references/atlas/dune-pair.svg" width="660" height="300" loading="lazy" decoding="async" alt="مقارنة بين الكثيب الهلالي البرخان وقرونه مع اتجاه الريح والكثيب المكافئ وأذرعه المثبتة عكس الريح">
-            </figure>
+            <a class="atlas-plate" href="references/atlas/dunes-north.webp">
+              <img src="references/atlas/dunes-north.webp" width="1280" height="640" loading="lazy" decoding="async" alt="رياح من الشمال؛ قرنا البرخان لأسفل وذراعا الكثيب المكافئ لأعلى">
+            </a>
             <div class="atlas-body">
               <span class="atlas-tag" lang="en" dir="ltr">AEOLIAN GEOMETRY</span>
               <h3>هندسة الكثبان حسب اتجاه الرياح</h3>
@@ -276,25 +276,35 @@
             </div>
           </article>
           <article class="atlas-card">
-            <figure class="atlas-plate">
-              <img src="references/atlas/terrain-section.svg" width="648" height="274" loading="lazy" decoding="async" alt="مسقط أفقي لوادٍ وخط قطاع A إلى B متطابق مع القطاع الطبوغرافي المقابل">
-            </figure>
+            <a class="atlas-plate" href="references/atlas/valley-illustrated.webp">
+              <img src="references/atlas/valley-illustrated.webp" width="1200" height="800" loading="lazy" decoding="async" alt="مسقط وادٍ جاف يقطعه خط متقطع وتحته قطاع يوضّح موضع القاع">
+            </a>
             <div class="atlas-body">
               <span class="atlas-tag" lang="en" dir="ltr">REGISTERED TRANSECT · DEM</span>
-              <h3>مسقط وقطاع متطابقان عبر A–B</h3>
-              <p>ربط موقع القمم والأودية على المسقط بموقعها الدقيق على القطاع العرضي، مع سكربت لاشتقاق القطاع من نموذج ارتفاع GeoTIFF محلي أو عرض شبكي مائل.</p>
-              <a href="scripts/draw_terrain_section.py">سكربت قطاع التضاريس <span aria-hidden="true">↗</span></a>
+              <h3>قاع الوادي في المسقط والقطاع</h3>
+              <p>اتبع الخط المتقطع من اليسار حتى يقطع المجرى الجاف، ثم قارن مكان العبور بأدنى نقطة في القطاع أسفله.</p>
+              <a href="references/atlas/valley-mesh.webp">شاهد القطاع المحسوب من نموذج الارتفاع <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="atlas-card">
-            <figure class="atlas-plate">
-              <img src="references/atlas/oxbow-sequence.svg" width="930" height="265" loading="lazy" decoding="async" alt="ثلاث مراحل لتكوّن البحيرة الهلالية: تضيق العنق ثم القطع ثم انفصال البحيرة الهلالية عن المجرى">
-            </figure>
+            <a class="atlas-plate" href="references/atlas/oxbow-illustrated.webp">
+              <img src="references/atlas/oxbow-illustrated.webp" width="1800" height="601" loading="lazy" decoding="async" alt="من اليسار إلى اليمين يظهر عنق يابس، ثم مسار مائي قصير، ثم بحيرة منفصلة عن النهر عند طرفيها">
+            </a>
             <div class="atlas-body">
               <span class="atlas-tag" lang="en" dir="ltr">FLUVIAL EVOLUTION</span>
               <h3>مراحل قطع المنعطف والبحيرة الهلالية</h3>
-              <p>تثبيت معالم السهل الفيضي ومدخل النهر ومخرجه عبر المراحل الثلاث، مع مثال محسوب اختياري باستخدام MeanderPy لتوجيه الرسم العلمي.</p>
-              <a href="scripts/model_cutoff_guide.py">سكربت مثال المنعطف <span aria-hidden="true">↗</span></a>
+              <p>اقرأ اللوحات من اليسار إلى اليمين. تظل الصخرة في مكانها بينما ينفتح العنق ثم تنفصل البحيرة عن المجرى النشط عند طرفيها.</p>
+              <a href="references/atlas/meanderpy-cutoff.webp">شاهد مسارات المنعطف المحسوبة <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="atlas-card">
+            <a class="atlas-plate" href="references/atlas/wadi-crossing-detail.webp">
+              <img src="references/atlas/wadi-crossing-detail.webp" width="800" height="485" loading="lazy" decoding="async" alt="تفصيل لمخرج الوادي والمروحة والمجرى الجاف المستمر عبر فتحة الكوبري">
+            </a>
+            <div class="atlas-body">
+              <h3>الوادي الجاف عند الكوبري</h3>
+              <p>ابدأ من رأس المروحة عند مخرج الوادي. يتجه المجرى نحو فتحة الكوبري ويظهر ثانيةً بعد عبور الطريق.</p>
+              <a href="#experiment">شاهد مراحل تعديل مشهد الوادي <span aria-hidden="true">↓</span></a>
             </div>
           </article>
         </div>
@@ -898,7 +908,7 @@
         <img src="assets/branding/sgi-logo-384.png" width="48" height="32" loading="lazy" alt="">
         <span>العلم أوضح حين نراه.</span>
       </a>
-      <span lang="en" dir="ltr">SCIENTIFIC GEOMORPHOLOGY ILLUSTRATION · v0.7.0</span>
+      <span lang="en" dir="ltr">SCIENTIFIC GEOMORPHOLOGY ILLUSTRATION · v0.7.1</span>
       <a href="#top">إلى البداية <span aria-hidden="true">↑</span></a>
     </div>
   </footer>

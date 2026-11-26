@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <kbd>v0.7.0+</kbd> &nbsp;
+  <kbd>v0.7.1</kbd> &nbsp;
   <kbd>OpenAI · Claude · Gemini</kbd> &nbsp;
   <kbd>English · العربية</kbd> &nbsp;
   <kbd>2D &amp; Visual 3D</kbd> &nbsp;
@@ -115,14 +115,17 @@ Every route works independently of **2D drawing** (plan, elevation, profile, cro
 | **5-Gate QA & Pixel-Mask Lock** | Task-scaled acceptance (`Lite` / `Standard` / `Deep`) across Style, Preservation, Causal Logic, Science, and Delivery (`verify_map_preservation.py` against inspected masks). | [references/execution-protocol.md](references/execution-protocol.md) · [references/quality-checklist.md](references/quality-checklist.md) |
 | **Bilingual Interactive Showcase** | Static web app (`index.html`, Arabic RTL default + instant `English ⇄`, Light/Dark switch, 28 filterable/searchable works, top-layer lightbox, starter prompt copier). | [index.html](index.html) |
 
-### 4. Drawing Atlas Preview (`v0.7.0`)
+### 4. Reading the finished illustrations
 
-Both full and lightweight packages ship with the teaching plates and construction helpers:
+| Barchan and parabolic dunes | Dry wadi and road crossing |
+|:---:|:---:|
+| [![North wind, bare barchan horns point down the page and vegetated parabolic arms point up](references/atlas/dunes-north.webp)](references/atlas/dunes-north.webp) | [![Dry channel continues from the fan apex through the opening beneath the road](references/atlas/wadi-crossing-detail.webp)](references/atlas/wadi-crossing-detail.webp) |
+| With wind from the north, the barchan horns point south. The first drawing reversed the parabolic arms. Compare the [failed detail](references/atlas/dune-error.webp) with the corrected plate above. | Trace the dry bed from the valley mouth to the bridge, then pick it up again on the downstream side. |
 
-| Wind-Relative Dunes | Registered Plan & A–B Section | Meander Cutoff → Oxbow Lake |
-|:---:|:---:|:---:|
-| <a href="references/atlas/README.md"><img src="references/atlas/dune-pair.svg" width="270" alt="West-wind construction pair comparing bare barchan horns downwind and stabilized parabolic arms upwind"></a> | <a href="references/atlas/README.md"><img src="references/atlas/terrain-section.svg" width="270" alt="Registered valley plan and elevation cross-section sampled along transect A to B"></a> | <a href="references/atlas/README.md"><img src="references/atlas/oxbow-sequence.svg" width="270" alt="Three sequential river panels showing loop constriction, neck cutoff, and plugged oxbow lake"></a> |
-| `dune-pair.svg` + `dunes-*.webp` | `draw_terrain_section.py` (DEM + optional PyVista slice) | `oxbow-sequence.svg` + `model_cutoff_guide.py` (MeanderPy) |
+| Valley plan and transverse profile | A river bend through time |
+|:---:|:---:|
+| [![Valley floor in a plan and cross-section](references/atlas/valley-illustrated.webp)](references/atlas/valley-illustrated.webp) | [![One floodplain before, during and after a neck cutoff](references/atlas/oxbow-illustrated.webp)](references/atlas/oxbow-illustrated.webp) |
+| Follow the dashed transect across the dry bed and locate the low point below. The [sampled profile](references/atlas/terrain-section.svg) gives distances along the synthetic terrain. | Read left to right. Land separates the limbs, a shortcut opens, then two plugs isolate the old bend. Compare the [computed centerlines](references/atlas/meanderpy-cutoff.webp). |
 
 ---
 
@@ -200,11 +203,11 @@ git diff --check
 
 | Resource | Purpose |
 |---|---|
-| [SKILL.md](SKILL.md) | Core agent router, operation/route rules, and pre-render gates (`v0.7.0`) |
+| [SKILL.md](SKILL.md) | Core agent router, operation/route rules, and pre-render gates (`v0.7.1`) |
 | [README_AR.md](README_AR.md) | Complete Arabic usage guide (`الدليل العربي`) aligned with English README |
 | [index.html](index.html) | Bilingual interactive showcase (`28` works: `SGI-SCI-01` wadi/fan + `SGI-SCI-02` Gemini meander trials, Arabic default + `English ⇄` + Light/Dark) |
 | [DEVELOPMENT.md](DEVELOPMENT.md) | Local preview server, validation suite, lightweight ZIP builder, and Git LFS guide |
-| [CHANGELOG.md](CHANGELOG.md) | Full chronological release notes (`v0.1.0` → `v0.7.0+`) |
+| [CHANGELOG.md](CHANGELOG.md) | Full chronological release notes (`v0.1.0` → `v0.7.1`) |
 | [references/agent-handoff.md](references/agent-handoff.md) | Safe contributor/agent extension architecture and invariants |
 
 > **Honest Scope Notice:** This repository provides structured instructions, scientific references, drawing atlas guides, and offline validation/preservation helpers. Producing actual artwork requires an image tool in your active **OpenAI**, **Claude**, or **Gemini** environment. Visual depth (`3D-looking`) delivers a still 2D picture unless an editable 3D mesh is explicitly requested and supported. File/hash checks never substitute for visual and scientific inspection of rendered outputs.

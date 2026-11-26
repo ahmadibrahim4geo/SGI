@@ -21,6 +21,12 @@ The plate is north-up. In wind from the west the left barchan opens east and the
 
 Sources and variants are in the [barchan card](../phenomena/barchan-dune.yaml) and [parabolic card](../phenomena/parabolic-dune.yaml).
 
+## الوادي الجاف · Follow the crossing
+
+![Dry wadi, fan apex and bridge opening](wadi-crossing-detail.webp)
+
+تتبّع المجرى الجاف من مخرج الوادي إلى فتحة الكوبري، ثم ابحث عن امتداده على الجانب الآخر من الطريق. This detail comes from the project's corrected wadi illustration. The dry bed remains visible on both sides of the bridge.
+
 ## القطاع · Locate the cut on the plan
 
 اختر بداية خط القطاع ونهايته على المسقط. قِس المسافة من البداية إلى المجرى، ثم ضع قاع الوادي عند المسافة نفسها على القطاع. في المثال يقع القاع أقرب إلى B. عند عكس اتجاه القراءة ينتقل القاع إلى الجزء المقابل من اللوحة. الخط الداكن في المنظور يبيّن موضع القطع، والمبالغة الرأسية هنا لتوضيح التضاريس.
@@ -28,6 +34,10 @@ Sources and variants are in the [barchan card](../phenomena/barchan-dune.yaml) a
 Choose A and B in the scene and fix the reading order. Mark each intersection with a ridge, channel or shoreline by its distance from A. Sample elevations on that line; a channel can lie to one side of the midpoint. Place each crossing at the same along-line distance on the section. Distinguish vertical exaggeration and data gaps in the accompanying note. For an oblique illustration use the same surface and landmark positions. Supply independent evidence for geology below the surface.
 
 ![Synthetic valley plan and section sampled along A–B](terrain-section.svg)
+
+![Illustrated dry valley and its transverse profile](valley-illustrated.webp)
+
+في اللوحة المرسومة يقع أدنى موضع في القطاع تحت بطن الوادي عند خط القطع، على مسافة تقارب سبعة أعشار عرض اللوحة من اليسار. في المحاولة الأولى وقع القاع خارج الضفة اليسرى عند إسقاطه على المسقط. بعد تصحيح الرسم دخل ضمن عرض المجرى. The finished plate preserves the off-centre crossing. Use the sampled profile above when reading an elevation or distance.
 
 Both views use a single synthetic valley surface with a bend. The low point sits closer to B. The axes use independent display scales. With a projected local DEM, use band 1, the two endpoints in its CRS, and a new output filename. The helper samples the original grid using nearest cells, shows a reduced overview and leaves masked samples as gaps. The example requires Rasterio, NumPy and Matplotlib; the prebuilt guide works offline.
 
@@ -46,6 +56,10 @@ With PyVista installed, add `--oblique` to either command to cut an overview mes
 اقرأ اللوحات من اليسار إلى اليمين. تتقارب ضفتا العنق في الأولى، وينفتح مسار أقصر في الثانية، ثم تنفصل نهايتا المنعطف القديم عن المجرى النشط في الثالثة. ثبّت معالم السهل ومكان دخول النهر وخروجه، ثم تتبّع مجراه في اللوحات الثلاث. يوضح [المثال المحسوب باستخدام MeanderPy](meanderpy-cutoff.webp) كيف يرتبط المسار الجديد ببقية النهر.
 
 ![Neck cutoff in three stages](oxbow-sequence.svg)
+
+![Illustrated neck, shortcut and isolated oxbow on the same floodplain](oxbow-illustrated.webp)
+
+تظل الصخرة أعلى يسار كل لوحة مرجعًا للمكان. في المرحلة الأولى يظهر اليابس بين ضفتي العنق. في الثانية يتصل المسار القصير بالمجرى. وفي الثالثة يمكن تتبّع البحيرة حتى السدادة الرسوبية عند كل طرف. The three panels depict a conceptual reach. The computed example below supplies the geometry used for the illustration.
 
 Read the panels left to right. First trace the active loop between the two panel edges. In the second panel find the new shortcut and the residual loop. In the last panel follow the shorter active stem, then find both plugs separating the oxbow from it. Keep the same inlet, outlet, loop footprint, floodplain landmarks, orientation and scale between stages. Colors express the illustrated water state. For a named place, select dated scenes of the same reach and check change against the observations.
 

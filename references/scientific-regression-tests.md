@@ -36,6 +36,8 @@ Exercise these cases as short scene briefs offline. Evaluate the expected direct
 
 ## Additional cases
 
+For the illustrated valley, compare the horizontal position of the profile minimum with the bed between the banks at the dashed transect. For the illustrated cutoff, inspect the crossing at the neck in all three panels. Water is continuous around the original loop in the first, connected across the neck in the second, and separated at both ends of the abandoned bend in the third. See the [finished atlas plates](atlas/README.md).
+
 Three illustrated cases are in the [drawing atlas](atlas/README.md). For the dune comparison, run a fresh north-up request with a different wind and review the free tips of **both** forms. For a section, reverse A and B and verify that a known low reverses its distance from the start. For a cutoff, trace both endpoints of the old bend in the last panel, with the floodplain landmarks in register. Record each failure and any corrected candidate separately.
 
 | Brief | Evidence-based check |
