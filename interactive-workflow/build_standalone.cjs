@@ -3,7 +3,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const crypto=require('node:crypto');
 const dir=__dirname;
-const sources=['scene-request.mjs','camera-model.mjs','island-world.mjs','terrain.mjs','palette.mjs','island-detail.mjs','reference-valley.mjs','representation.mjs','scene.mjs'];
+const sources=['scene-constraints.mjs','scene-request.mjs','camera-model.mjs','island-world.mjs','terrain.mjs','palette.mjs','island-detail.mjs','reference-valley.mjs','representation.mjs','scene.mjs'];
 const chunks=sources.map(name=>fs.readFileSync(path.join(dir,name),'utf8')
   .replace(/\r\n/g,'\n')
   .replace(/^import\s+.+;\s*$/gm,'')

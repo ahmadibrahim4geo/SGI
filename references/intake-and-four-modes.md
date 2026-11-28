@@ -117,3 +117,5 @@ DELIVERABLE: [illustrated picture, format/path; extra outputs only if requested]
 ```
 
 Share a short drawing plan once the requirements are clear. The user's already specific request can establish agreement; do not create repeated permission gates for routine authorized work.
+
+Choose the operation and authorized change scopes using the [drawing dialogue](../agents/drawing-dialogue.md). The four routes describe asset inputs. A protected sheet is a target role within a map route. A later authorized style, content, camera or output change carries the same scene and retains all unrelated constraints.

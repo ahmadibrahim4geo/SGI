@@ -25,12 +25,55 @@ SUPPORTED_MODES = {"1", "L", "LA", "P", "RGB", "RGBA"}
 DPI_TOLERANCE = 0.02
 
 
+def mask_pixel_counts(mask: Image.Image) -> tuple[int, int]:
+    if mask.mode not in {"1", "L"}:
+        raise ValueError("authorization mask must be 1-bit or 8-bit grayscale")
+    histogram = mask.convert("L").histogram()
+    if sum(histogram[1:255]):
+        raise ValueError("authorization mask must contain only 0 and 255")
+    protected, editable = histogram[0], histogram[255]
+    if not protected or not editable:
+        raise ValueError("mask must contain both protected and editable pixels")
+    return protected, editable
+
+
 def sha256(path: Path) -> str:
     result = hashlib.sha256()
     with path.open("rb") as stream:
         for chunk in iter(lambda: stream.read(1024 * 1024), b""):
             result.update(chunk)
     return result.hexdigest()
+
+
+def raster_grid(path):
+    from osgeo import gdal
+
+    with gdal.ExceptionMgr(), gdal.Open(str(path)) as raster:
+        crs = raster.GetSpatialRef()
+        transform = raster.GetGeoTransform(can_return_null=True)
+        if crs is None or transform is None:
+            raise ValueError("The raster needs an affine grid and CRS.")
+        return {
+            "crs": crs,
+            "transform": list(transform),
+            "pixel_reference": raster.GetMetadataItem("AREA_OR_POINT"),
+            "files": {str(Path(file).resolve()): sha256(Path(file)) for file in raster.GetFileList()},
+        }
+
+
+def verify_grid(source, edited):
+    original, delivered = raster_grid(source), raster_grid(edited)
+    crs, delivered_crs = original.pop("crs"), delivered.pop("crs")
+    same_crs = bool(delivered_crs.IsSame(crs))
+    same_grid = original["transform"] == delivered["transform"]
+    same_reference = original["pixel_reference"] == delivered["pixel_reference"]
+    authority = delivered_crs.GetAuthorityName(None), delivered_crs.GetAuthorityCode(None)
+    return {
+        "status": "passed" if same_crs and same_grid and same_reference else "failed",
+        "checks": {"crs": same_crs, "transform": same_grid, "pixel_reference": same_reference},
+        "source": original,
+        "delivered": {**delivered, "crs": ":".join(authority) if all(authority) else delivered_crs.ExportToWkt()},
+    }
 
 
 def _positive_int(value: str) -> int:
@@ -124,8 +167,6 @@ def verify(
                     raise ValueError("EXIF orientation must be normalized in an agreed baseline")
             if source.mode not in SUPPORTED_MODES or output.mode not in SUPPORTED_MODES:
                 raise ValueError("establish an 8-bit RGB/RGBA/grayscale/palette baseline first")
-            if authorized.mode not in {"1", "L"}:
-                raise ValueError("authorization mask must be 1-bit or 8-bit grayscale")
             checks["orientation_is_baseline"] = True
             checks["icc_profile_unchanged"] = (
                 source.info.get("icc_profile", b"") == output.info.get("icc_profile", b"")
@@ -145,12 +186,7 @@ def verify(
             if not checks["dimensions_match"]:
                 return report
 
-            histogram = authorized.convert("L").histogram()
-            if sum(histogram[1:255]):
-                raise ValueError("authorization mask must contain only 0 and 255")
-            protected, editable = histogram[0], histogram[255]
-            if not protected or not editable:
-                raise ValueError("mask must contain both protected and editable pixels")
+            protected, editable = mask_pixel_counts(authorized)
 
             changed_total = changed_protected = changed_editable = 0
             protected_bbox = None
@@ -209,6 +245,8 @@ def verify(
             if expected_dpi is not None:
                 required.append("requested_dpi_matches")
             report["status"] = "passed" if all(checks[key] is True for key in required) else "failed"
+            if hashes != dict(zip(("source", "edited", "mask"), map(sha256, paths))):
+                raise ValueError("image bytes changed during verification")
             return report
     finally:
         Image.MAX_IMAGE_PIXELS = previous_limit
@@ -223,6 +261,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--expected-source-sha256")
     parser.add_argument("--expected-dpi", type=_positive_float)
     parser.add_argument("--max-pixels", type=_positive_int, help="bounded per-image pixel allowance")
+    parser.add_argument("--georeferenced", action="store_true", help="verify the source and delivered CRS, affine grid and sidecar identities with GDAL")
     args = parser.parse_args(argv)
     if args.report is not None and args.report.exists():
         parser.error("report already exists; choose a new report path")
@@ -233,6 +272,11 @@ def main(argv: list[str] | None = None) -> int:
             expected_dpi=args.expected_dpi,
             max_pixels=args.max_pixels,
         )
+        if args.georeferenced:
+            try:
+                result["georeferencing"] = verify_grid(args.original, args.edited)
+            except (ImportError, ValueError, OSError, RuntimeError) as error:
+                result["georeferencing"] = {"status": "blocked", "reason": str(error)}
         payload = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
         if args.report is not None:
             with args.report.open("x", encoding="utf-8", newline="\n") as stream:
@@ -240,7 +284,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f'{result["status"].upper()}: report saved to {args.report}')
         else:
             print(payload, end="")
-        return 0 if result["status"] == "passed" else 1
+        return 0 if result["status"] == "passed" and result.get("georeferencing", {"status": "passed"})["status"] == "passed" else 1
     except (ValueError, OSError, Image.DecompressionBombError, Image.DecompressionBombWarning) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 2

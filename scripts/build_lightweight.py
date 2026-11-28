@@ -13,10 +13,10 @@ TOP_LEVEL = ("SKILL.md", "CHANGELOG.md", "DEVELOPMENT.md", "reports/SOURCE_CHANG
              "SGI-Plugins/README.md", "requirements.txt", "requirements-terrain.txt", "package.json", "package-lock.json")
 TEXT_DIRECTORIES = ("references", "scripts", "tests", "web", "plugin-system", "agents", "interactive-workflow")
 TEXT_EXTENSIONS = {".md", ".json", ".yaml", ".py", ".js", ".css", ".mjs", ".cjs", ".html"}
-PARTIAL_NOTICE = "Some gallery images are unavailable in this package. You can browse the work descriptions."
-LIGHTWEIGHT_NOTICE = "This lightweight package contains work descriptions. Gallery images are available in the full package."
+PARTIAL_NOTICE = "بعض صور المعرض غير متاحة في هذه الحزمة. يمكنك تصفّح أوصاف الأعمال."
+LIGHTWEIGHT_NOTICE = "هذه حزمة خفيفة تعرض أوصاف الأعمال. صور المعرض متاحة في الحزمة الكاملة."
 BROWSER_SOURCES = tuple(f"interactive-workflow/{name}" for name in
-                        ("scene-request.mjs", "camera-model.mjs", "island-world.mjs", "terrain.mjs", "palette.mjs", "island-detail.mjs", "reference-valley.mjs", "representation.mjs", "scene.mjs")) + ("references/valley-viewpoint-anchors.json", "references/styles/registry.json")
+                        ("scene-constraints.mjs", "scene-request.mjs", "camera-model.mjs", "island-world.mjs", "terrain.mjs", "palette.mjs", "island-detail.mjs", "reference-valley.mjs", "representation.mjs", "scene.mjs")) + ("references/valley-viewpoint-anchors.json", "references/styles/registry.json")
 
 
 def source_hash(root, files, binary=()):

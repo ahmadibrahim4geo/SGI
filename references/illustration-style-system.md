@@ -54,3 +54,5 @@ See [the environment style audit](styles/environment-style-audit.md) for observa
 ## Extend the system
 
 Add a new profile with a unique ID, aliases, traits, optional level support and honest example/review metadata in the registry. Do not change existing IDs or reinterpret an explicit percentage. Produce and inspect an actual example before describing the new style as visually tested. Use the same scientific gates for every style.
+
+The chosen profile guides visual treatment within the user contract and scientific requirements. Keep representation, camera, palette, detail density and realism independent. Compare profiles with the scene, camera, content, conditions and output held fixed. Record visible differences and any unmeasured differences.

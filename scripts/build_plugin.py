@@ -99,6 +99,8 @@ def validate_payload(files):
                  "references/adaptive-drawing-dialogue.md", "agents/openai.yaml",
                  "agents/drawing-dialogue.md", "interactive-workflow/index.html",
                  "interactive-workflow/chat-preview.html", "interactive-workflow/scene.bundle.js",
+                 "interactive-workflow/scene-constraints.mjs", "interactive-workflow/scene-execution.mjs",
+                 "interactive-workflow/scene.schema.json",
                  "interactive-workflow/representation.mjs", "interactive-workflow/reference-valley.mjs",
                  "references/valley-viewpoint-anchors.json",
                  "scripts/import_scene_gis.py",

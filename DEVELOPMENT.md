@@ -2,7 +2,7 @@
 
 [English README](README.md) · [Arabic usage guide](GUIDE_AR.md)
 
-The showcase and camera guide are static. Open [the showcase](index.html) or [the visual guide](interactive-workflow/index.html) in a browser. The showcase opens in English. Both pages have a language toggle. Use the visual guide to explain the options and handle the actual drawing and GIS inputs in the agent conversation.
+The showcase and camera guide are static. Open [the showcase](index.html) or [the visual guide](interactive-workflow/index.html) in a browser. The showcase opens in Arabic with right-to-left layout and an English option at `index.html?lang=en`. The repository README is in English. Both HTML pages have a language toggle. Use the visual guide to explain the options and handle the actual drawing and GIS inputs in the agent conversation.
 
 ## Requirements
 
@@ -23,6 +23,10 @@ python -m venv .venv
 ```
 
 On Windows use `.venv\Scripts\python.exe` for the install command. Activate the environment before running the remaining Python examples. For the full original artwork after cloning, install Git LFS and run `git lfs pull`. The full-resolution world map uses LFS and requires the actual image for the full asset checks.
+
+## Contract and execution tests
+
+The scene contract is versioned separately from the plugin. The v2 schema and runtime modules live in `interactive-workflow/`. Keep request options, invariant checks and portable text guidance aligned with the [conversation contract](references/interactive-workflow.md#conversation-contract). The deterministic Node tests exercise scoped revisions, simulated tool dispatch and actual Pillow measurements. For Node integration tests on Windows, set `SGI_PYTHON` to a working Python executable with the existing requirements installed if the Python alias points to the Store. Run GIS cases with a GDAL-enabled Python when available.
 
 ## Local preview and checks
 

@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const i18n = window.SGI || { language: "en", text: (value) => value };
+  const i18n = window.SGI || { language: document.documentElement.lang, text: (value) => value };
   const isEnglish = () => i18n.language === "en";
 
   const normalise = (value) => value
@@ -342,9 +342,17 @@
       ar: "استخدم الصورة أو الخريطة المرفقة أصلًا للتحرير. عدّل [المحتوى المطلوب] داخل [نطاق التعديل]. احتفظ ببقية العناصر والكاميرا والمنظور والمقاس والهوامش والنصوص والأسلوب، ولا تضف تغييرات أو مسميات غير مطلوبة.",
       en: "Use the attached image or map as the edit target. Change [requested content] within [edit scope]. Preserve the remaining entities, camera, projection, canvas dimensions, margins, labels, and style. Do not add unrelated changes or unrequested labels.",
     },
+    style: {
+      ar: "طبّق أسلوب [الأسلوب المطلوب] على الصورة المرفقة. احتفظ بالمحتوى والهندسة والكاميرا والتأطير والمقاس.",
+      en: "Apply [requested style] to the attached image. Preserve the content, geometry, camera, framing, and canvas size.",
+    },
     camera: {
       ar: "استخدم الصورة المرفقة أصلًا للتحرير. أريد تغيير الكاميرا فقط إلى [الموضع والارتفاع والزاوية]. احتفظ بنفس المشهد والعناصر ومواقعها وعلاقاتها والمقاس والأسلوب، واسمح بالحجب الطبيعي. أحتاج ظهور [الجزء المطلوب، إن وُجد]. ناقش معي فقط تفاصيل الكاميرا غير المحسومة.",
       en: "Use the attached image as the edit target. Change the camera only to [position, height, and angle]. Preserve the same scene, entity locations and relationships, canvas, and style; allow natural occlusion. I need [required visible part, if any] to be shown. Ask only about unresolved camera details.",
+    },
+    compound: {
+      ar: "استخدم الصورة المرفقة أصلًا للتحرير. غيّر فقط [التعديلات المطلوبة]، واحتفظ ببقية قيود المشهد والتصدير. تحقّق من قدرة الأداة ثم افحص الصورة الناتجة.",
+      en: "Use the attached image as the edit target. Apply only [requested changes] and retain the other scene and output constraints. Check the tool's capabilities and inspect the resulting image.",
     },
     atlas: {
       ar: "استخدم مهارة scientific-geomorphology-illustration وأداة scripts/draw_terrain_section.py مع نموذج الارتفاع المحلي [local.tif] بين النقطتين A وB لإعداد مسقط وقطاع متطابقين، ثم حوّلهما إلى رسم علمي ثنائي الأبعاد نظيف دون مسميات غير مطلوبة.",

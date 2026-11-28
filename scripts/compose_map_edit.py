@@ -8,9 +8,9 @@ from tempfile import TemporaryDirectory
 from PIL import Image
 
 try:
-    from .verify_map_preservation import SUPPORTED_MODES, sha256, verify
+    from .verify_map_preservation import SUPPORTED_MODES, mask_pixel_counts, sha256, verify, verify_grid
 except ImportError:
-    from verify_map_preservation import SUPPORTED_MODES, sha256, verify
+    from verify_map_preservation import SUPPORTED_MODES, mask_pixel_counts, sha256, verify, verify_grid
 
 
 def preserve_grid(source, staged):
@@ -29,11 +29,8 @@ def preserve_grid(source, staged):
             raster.SetSpatialRef(crs)
             if pixel_reference:
                 raster.SetMetadataItem("AREA_OR_POINT", pixel_reference)
-        with gdal.Open(str(staged)) as restored:
-            restored_crs = restored.GetSpatialRef()
-            if (restored.GetGeoTransform() != transform or restored_crs is None or not restored_crs.IsSame(crs)
-                    or restored.GetMetadataItem("AREA_OR_POINT") != pixel_reference):
-                raise ValueError("Export readback changed the original map grid.")
+    if verify_grid(source, staged)["status"] != "passed":
+        raise ValueError("Export readback changed the original map grid.")
     return staged.with_name(staged.name + ".aux.xml").read_bytes()
 
 
@@ -51,9 +48,7 @@ def compose(source, candidate, mask, output, source_digest=None, georeferenced=F
         if any(getattr(image, "n_frames", 1) != 1 or image.getexif().get(274, 1) != 1 for image in (base, paint, allowed)):
             raise ValueError("The source, candidate and mask must have the same normalized orientation.")
         mask_gray = allowed.convert("L")
-        histogram = mask_gray.histogram()
-        if sum(histogram[1:255]) or not histogram[0] or not histogram[255]:
-            raise ValueError("The mask must contain both protected black and editable white pixels only.")
+        mask_pixel_counts(allowed)
         options = {key: base.info[key] for key in ("dpi", "icc_profile") if key in base.info}
         encoded = BytesIO()
         Image.composite(paint.convert("RGBA"), base.convert("RGBA"), mask_gray).save(encoded, format="PNG", **options)

@@ -115,3 +115,9 @@ Research is **selective**: user-supplied concept and common landforms often need
 - Natural Resources Canada, *Geomorphic Considerations in Flood Mapping*: https://natural-resources.canada.ca/science-data/science-research/natural-hazards/geomorphic-considerations-flood-mapping
 
 Do not claim a generic diagram is derived from these as measured geometry. New site-specific references must be checked on demand.
+
+## Lightweight scene graph
+
+For a scene with interacting phenomena or revisions, use the optional `science` graph in the scene contract. A short inventory and source–process–path–recipient checklist are enough for a simple drawing. Assign stable element IDs, record primary, supporting, optional or forbidden roles and tag certainty as observed, supported, inferred, conceptual or unknown. Use directed relations such as `flows-to`, `attached-to`, `deposits-on`, `requires` or `occluded-by`. Record the condition, phase, direction, required visibility and source basis. Treat a geometric visibility finding as evidence against a conflicting visibility demand. A naturally hidden optional feature can remain in the scene.
+
+Use scientific review of the actual illustration after validating the graph. A connected triple does not establish accurate spatial geometry. For an oxbow sequence retain the same river reaches and landmarks while connections change with the stage. For an alluvial fan connect the apex to the outlet. For a dry wadi make transient flow or vegetation conditional on the documented state and setting.

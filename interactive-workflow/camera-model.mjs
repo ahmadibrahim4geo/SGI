@@ -1,4 +1,4 @@
-import {HYBRID_STYLE, makeRequest, sameView, validateRequest} from './scene-request.mjs';
+import {HYBRID_STYLE, SCENE_VERSION, isProtected, makeRequest, migrateRequest, sameView, validateRequest} from './scene-request.mjs';
 
 export const LIMIT = 8500;
 export const ISLAND_REVISION = 5;
@@ -8,9 +8,9 @@ export const SCENE_STAGES = ['scene', 'style', 'review'];
 export const REPRESENTATIONS = ['scientific-2d','panorama','plan-view','block-diagram','cutaway','process-sequence','shaded-relief','annotated-panorama'];
 export const usesCamera=type=>['panorama','annotated-panorama','scientific-2d'].includes(type);
 export const CAMERA_PREFERENCE_FIELDS=['azimuth_deg','horizontal_distance_m','height_agl_m','pitch_mode','pitch_down_deg',
-  'left_offset_deg','right_offset_deg','view_range_m','anchor_mode'];
+  'left_offset_deg','right_offset_deg','view_range_m','anchor_mode','fov_mode','east_m','north_m','locked_aim'];
 export const DEFAULT = Object.freeze({
-  schema_version: '1.0.0', project_id: 'synthetic-island-demo',
+  schema_version: SCENE_VERSION, project_id: 'synthetic-island-demo',
   scene_type: 'synthetic', terrain_seed: 73182, terrain_revision: ISLAND_REVISION,
   dialogue: {mode: 'guided', stage: 'scene', revision: 1},
   target: {id: 'river-valley', east_m: 500, north_m: -300},
@@ -42,7 +42,7 @@ export const clone = value => JSON.parse(JSON.stringify(value));
 export function freshScene(projectId) {
   const state = clone(DEFAULT);
   state.project_id = projectId;
-  state.request = makeRequest();
+  state.request = {...makeRequest(),input_route:'free-scene'};
   state.target = {id:'custom',east_m:0,north_m:0};
   state.camera = {...state.camera, azimuth_deg:0, left_offset_deg:30, right_offset_deg:30,
     horizontal_distance_m:1000, view_range_m:2500, height_agl_m:350, pitch_down_deg:20};
@@ -52,7 +52,7 @@ export const viewRange = state => state.camera.view_range_m ??
   (state.terrain?Math.round(state.terrain.span_m*.21):(state.terrain_revision??1)<4?3570:DEFAULT.camera.view_range_m);
 
 export function validate(state) {
-  if (!state || state.schema_version !== '1.0.0' || !['synthetic','data-guided'].includes(state.scene_type)) throw Error('Unsupported scene specification');
+  if (!state || state.schema_version !== SCENE_VERSION || !['synthetic','data-guided'].includes(state.scene_type)) throw Error('Unsupported scene specification');
   if (state.scene_type==='synthetic' && state.terrain_seed!==73182) throw Error('Unknown synthetic terrain');
   if (state.reference_model!==undefined && (state.reference_model!=='reference-valley'||state.scene_type!=='synthetic'||sameView(state))) throw Error('Invalid illustrative reference model');
   if (state.terrain_revision!==undefined && ![1,2,3,4,ISLAND_REVISION].includes(state.terrain_revision)) throw Error('Unknown terrain revision');
@@ -89,8 +89,8 @@ export function validate(state) {
   }
   if (!(approval?.status === 'draft' && approval.revision === null) &&
       !(approval?.status === 'approved' && approval.revision === dialogue.revision)) throw Error('Invalid approval revision');
-  if (brief && (typeof brief.subject !== 'string' || brief.subject.length > 160 || typeof brief.purpose !== 'string' || brief.purpose.length > 500 ||
-      ![brief.width_px, brief.height_px].every(n => n === null || (Number.isInteger(n) && n >= 1 && n <= 32768)) ||
+  if (brief && (typeof brief.subject !== 'string' || typeof brief.purpose !== 'string' ||
+      ![brief.width_px, brief.height_px].every(n => n === null || (Number.isSafeInteger(n) && n >= 1)) ||
       !['png', 'jpeg', 'webp'].includes(brief.format))) throw Error('Invalid illustration brief');
   return validateRequest(state);
 }
@@ -181,19 +181,28 @@ export function setAngle(state, handle, angle) {
 export function mutate(state, fn) {
   const next = clone(state); fn(next);
   next.dialogue.revision = (state.dialogue?.revision || 0) + 1;
+  next.dialogue.parent_revision=state.dialogue.revision;
+  if(state.dialogue.delta&&next.dialogue.delta!==undefined) {
+    next.dialogue.history=[...(state.dialogue.history??[]),{revision:state.dialogue.revision,...state.dialogue.delta}];
+    if(JSON.stringify(state.dialogue.delta)===JSON.stringify(next.dialogue.delta)) delete next.dialogue.delta;
+  }
   next.approval = {status: 'draft', revision: null};
   return validate(next);
 }
 
-export function reopenDrawing(state) {
-  if (!state.request?.art) throw Error('No saved drawing to reopen');
-  if (state.request.operation==='protected-map') throw Error('The protected sheet retains its existing view');
+export function reopenDrawing(state, useLegacy=false) {
+  const rendition=state.request?.art??(useLegacy?state.request?.legacy_art:null);
+  if (!rendition) throw Error('No accepted drawing to reopen. Legacy drawings require an explicit selection.');
+  if (isProtected(state)) throw Error('The protected sheet retains its existing view');
   if (!['panorama','annotated-panorama','scientific-2d'].includes(state.representation.type) && state.request.operation!=='style-only')
     throw Error('The saved representation must support viewpoint changes');
-  const output=state.request.assets.find(asset=>asset.id===state.request.art.asset_id);
+  const output=state.request.assets.find(asset=>asset.id===rendition.asset_id);
   return mutate(state,next=>{
     next.request.operation='camera-only';
+    next.request.edit_scopes=['camera'];
+    next.request.candidate=null;
     next.request.target_asset_id=output.id;
+    next.request.original_asset_id??=output.id;
     next.brief.width_px=output.width_px;
     next.brief.height_px=output.height_px;
   });
@@ -201,6 +210,9 @@ export function reopenDrawing(state) {
 
 export function readScene(source, catalog) {
   const state = clone(source);
+  if (!state) throw Error('Missing scene');
+  const legacyVersion=state.schema_version==='1.0.0';
+  if(legacyVersion) state.schema_version=SCENE_VERSION;
   // Earlier exports included staleable derived fields and separate camera/layer steps.
   delete state.derived_camera;
   delete state.studio_base_revision;
@@ -216,6 +228,7 @@ export function readScene(source, catalog) {
   if(state.representation.companion==='cross-section')state.representation.companion=null;
   state.layers={...DEFAULT.layers,...state.layers};
   if (state.camera) state.camera.view_range_m ??= viewRange(state);
+  migrateRequest(state,legacyVersion);
   validate(state);
   if(state.scene_type==='data-guided') validateTerrain(state.terrain);
   else delete state.terrain;

@@ -1,32 +1,25 @@
 # Draw and revise the user's scene
 
-Apply this flow to a new drawing, an image conversion, a map illustration or a viewpoint change. Keep the same scene ID and saved source bindings throughout a request. The user can resolve all choices and receive the result in conversation.
+Determine whether the user wants a drawing, research, critique or skill development. In the drawing path, recover the source, the original wording, the binding and flexible choices, delegations, exclusions and previous accepted revision. Use the user's language and record semantic fields consistently across languages.
 
-| User intent | Set the operation and source |
-|---|---|
-| Draw a described environment or process | Use `new-scene`. Capture the subject and details already settled. For a whole environment, consult `phenomenon-research.md` and verify the landforms and processes that materially affect the view. |
-| Draw on an existing map | Use `protected-map`, the original map as `protected-map`, and a bounded scope. Inspect projection, extent, dimensions, scale and furniture. Review an edit mask against the base. Apply GIS guides within the permitted area and use the registered mask to compose and verify the result. Keep the original grid and CRS for georeferenced outputs. |
-| Restyle a photograph, drawing or Google Earth screenshot | Use `style-only` with the actual `edit-image` target. Keep its view, framing, spatial relationships and dimensions. Apply the named style immediately when other material choices are settled. When style is open, offer options from the registry. |
-| Change the viewpoint of the current drawing | Use `camera-only` with the current saved rendition. Preserve content, style and representation. Adjust observer position, aim, distance, height, tilt or field of view as requested. Use a registered elevation grid when one exists. For a single image, explain that newly revealed surfaces are estimated. For a protected sheet, confirm any scope change before creating a separate view. |
+| Operation | Authorized change |
+| --- | --- |
+| `new-scene` | Compose the requested scene. Pictures can be style or geometry guides with an explicit role. |
+| `content-edit` | Change the designated content in the selected image. Keep the camera, dimensions and untouched content. For a map, use its protected source and authorized registered mask. |
+| `style-only` | Apply the specified style, palette or detail change to the selected source. Keep camera, geometry, content and framing. |
+| `camera-only` | Change specified camera fields while keeping scene identity, relations, style, representation and the selected source. |
+| `compound-edit` | Apply the specified content, style, camera or output scopes and exact paths. An output-only request uses this operation with the output scope. |
 
-Record the subject, purpose, spatial scope, requested labels, canvas and source roles from the conversation. Ask only about unsettled choices that affect the drawing. Offer 2D drawing, panorama, plan, block, cutaway, process sequence, shaded relief and annotated panorama separately from style. Default to SGI Hybrid Illustration. When the user asks for a realistic style, honor the requested 10–100% level or use the balanced 60% level. Resolve screen presets to pixels and perform the existing renderer-size preflight.
+Choose the input route using [the four routes](../references/intake-and-four-modes.md). Keep the edit target, map, mask, AOI, vectors, elevation and style references in their own roles. A map edit locks canvas, original view, projection, frame, scale, legend and unauthorized pixels. A separate derived view requires its own authority. Use a prior accepted rendition as the default next edit target where appropriate. A failed or legacy unverified candidate needs explicit selection as an input.
 
-Use the user's original chat attachments. Accept GeoTIFF, GeoJSON, zipped Shapefiles and GeoPackage when available. If the original is absent from the conversation, ask for that attachment only when necessary.
+- **Quick.** Use applicable defaults and delegated decisions, including SGI Hybrid for open style. Disclose choices that materially affect the image. Conceptual drawing does not need GIS or DEM.
+- **Guided.** Ask one grouped question about choices that materially change the result. Use the [visual guide](../references/interactive-workflow.md) or explain the alternatives directly.
+- **Expert.** Capture the user's stated values and units. Check for physical and tool conflicts. Carry settled answers into the updated revision and ask only for missing or incompatible values.
 
-On a local agent such as Codex, inspect the project path, file or GIS folder the user designated. Keep original files and their sidecars together. Read a File Geodatabase as a `.gdb` directory and enumerate its feature classes. Read GeoPackage layers by their actual names. Use `scripts/import_scene_gis.py` with GDAL to inspect the authorized input and prepare small previews. Mark a GeoTIFF as the elevation guide only when its role is established and confirm missing units before using its heights. Keep boundaries, vector guides, elevation, artistic references and drawing targets in their distinct roles.
+Use eight representation choices independently of style. Unspecified adjustable realism uses 60%. For a process sequence establish the actual process and stage continuity. For the specifically chosen reference valley, use its plate and shared landmarks. Match other scenes to their own subject and condition.
 
-## Explain choices in the conversation
+For a request from the southwest, record observer bearing 225° and the usual gaze toward the target of 45°. An instruction to look west sets gaze 270°. Clarify whether an ambiguous rotation changes observer, gaze or image-plane orientation only if the choice matters. Preserve horizontal distance, AGL height, pitch, FOV (including unequal sides) and forward coverage independently. Keep an AOI fixed when coverage changes and distinguish actual visibility from intended coverage. Use source geometry where appropriate and mark hidden surfaces inferred from a single image.
 
-Keep intake, file handling and rendering in the conversation. Use [the guide](../references/interactive-workflow.md) when the user benefits from seeing an example. The HTML and the embeddable fragment illustrate the choices. The island compass, plan and approximate perspective teach the camera values. The examples are available as images or concise explanations when the host has no inline guide.
+Check accepted asset formats and inspect only user-authorized files or project folders. Read File Geodatabase directories and GeoPackage layers by their actual names, and resolve the CRS, raster role, units and NoData before using measured heights. Original files and sidecars remain together. Read-only inspection or research can continue while a blocking question is pending.
 
-Ask about viewpoint when it affects the requested result. Interpret the observer’s side, gaze direction, horizontal distance to the aim, height above ground, tilt, field of view and forward range independently. State the interpretation in the user’s terms. Translate confirmed values into `camera_intent` in the shared scene brief. Island terrain, coordinates and demonstration values are teaching examples. The agent applies the user's confirmed preferences to the actual subject and its available geometry.
-
-When the user explicitly chooses the reference valley, use that plate and its shared landmarks. Otherwise choose imagery suited to the requested scene. For a sequence, ask about the actual process and its stages when unclear. The oxbow plate is a teaching example for meander cutoff.
-
-## Render and return to the scene
-
-Resolve the render brief. Use the original bound image or map as the edit target, relevant guide data or a geometry preview as the composition guide, and the selected registry example and scene-appropriate SGI art as style references. Keep the reference's unrelated landforms out of the requested drawing. For a section, use the selected A–B line and the area's elevation or mark a conceptual plate as such. For an artistic preview, render the actual selected scene. The quick geometry view and catalog thumbnails serve as guides.
-
-For a viewpoint change, apply [the visible viewpoint checks](../references/viewpoint-reframing.md). Study the actual source first. Recover the scene inventory, upstream-to-downstream order, bank attachments and required coverage, then project that layout from the new observer position. Recheck each connection and account for each landmark in the output before recording the rendition. A river spanning the frame can satisfy the camera direction while failing scene continuity if the upstream gorge disappears or outcrops become isolated blocks.
-
-Run the dimensions, science, scene fidelity and applicable protected-map checks. Return the drawing in the conversation and record the measured rendition against its scene revision. Keep the full-resolution asset available for later edits. To change the view of a result, reopen that rendition as the current target in the agent’s scene.
+Use the [execution protocol](../references/execution-protocol.md) for preflight, actual tool input, candidate review and bounded repair. Return the drawing with any material limits. For hosts with no drawing surface, report that drawing is blocked and attach the supported result only if relevant to the request.

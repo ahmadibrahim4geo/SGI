@@ -4,7 +4,7 @@ import {DEFAULT, clone, cameraGeometry, readScene, usesCamera, viewpointDirectio
 import {targetsFor, heightAt, metricHeight} from './terrain.mjs';
 import {worldAimHeight, worldCameraGround} from './island-world.mjs';
 import {processFor, transect} from './representation.mjs';
-import {drawingRequest, sameView} from './scene-request.mjs';
+import {drawingRequest, plannedOutput, sameView} from './scene-request.mjs';
 import {VALLEY_MODEL,VALLEY_LIMIT,VALLEY_LANDMARKS,VALLEY_WATERWAYS,VALLEY_PLATE_SOURCE,valleyHeight} from './reference-valley.mjs';
 
 const SCOPES=['new-subject','protected-sheet','style-only','demo-reproduction'];
@@ -29,34 +29,48 @@ export function buildBrief(source, catalog, scope='new-subject') {
     const line=section?transect(scene,scene.terrain?scene.terrain.span_m/2:valley?VALLEY_LIMIT:8500,sample??(()=>null)):null;
     const pose=!fixed&&(usesCamera(representation.type)||request.operation==='camera-only') ?
       cameraGeometry(scene,sample??(()=>null)) : null;
-    const cameraIntent=!fixed&&scene.camera_choices?.length?{
-      reference:sample?'use the scene source to place the chosen view':'describe the view relative to the user’s subject',
-      ...Object.fromEntries(scene.camera_choices.map(key=>[key,camera[key]])),
-      ...(scene.camera_choices.includes('azimuth_deg')?viewpointDirections(camera.azimuth_deg):{}),
-      ...(scene.camera_choices.includes('left_offset_deg')&&scene.camera_choices.includes('right_offset_deg')?
-        {horizontal_fov_deg:camera.left_offset_deg+camera.right_offset_deg}:{}),
+    const cameraTerms=request.constraints.filter(c=>c.path.startsWith('camera.')&&c.resolution==='active'&&
+      c.operator==='eq'&&c.origin!=='demo-only'&&c.strength!=='default')
+      .sort((a,b)=>Number(a.strength==='hard')-Number(b.strength==='hard'));
+    const requestedCamera=Object.fromEntries(cameraTerms.map(c=>[c.path.slice(7),c.value]));
+    const reference=requestedCamera.north_reference??(scene.terrain?'grid':'conceptual');
+    const directions=Number.isFinite(requestedCamera.azimuth_deg)?viewpointDirections(requestedCamera.azimuth_deg):{};
+    if(!Object.hasOwn(requestedCamera,'observer_bearing_from_aim_deg')) delete directions.observer_bearing_from_aim_deg;
+    const cameraIntent=!fixed&&Object.keys(requestedCamera).length?{
+      ...directions,...requestedCamera,north_reference:reference,
+      ...(Number.isFinite(requestedCamera.left_offset_deg)&&Number.isFinite(requestedCamera.right_offset_deg)?
+        {horizontal_fov_deg:requestedCamera.horizontal_fov_deg??requestedCamera.left_offset_deg+requestedCamera.right_offset_deg}:{}),
     }:null;
-    const missing=[];
-    if(!brief.subject && !request.target) missing.push('drawing subject');
-    if(!brief.width_px || !brief.height_px) missing.push('final pixel dimensions');
-    if(request.requires_reviewed_mask && !request.assets.some(asset=>asset.role==='edit-mask')) missing.push('reviewed map edit mask');
+    const missing=request.readiness.reasons.map(item=>item.reason);
+    const previewCamera=pose?{...camera,...pose,reference:scene.terrain?'local metric grid':valley?
+      'illustrative reference valley':'conceptual preview',unrepresented:scene.preview_limits??[]}:null;
+    const executableRepresentation=fixed?null:{type:representation.type,
+      ...Object.fromEntries(request.constraints.filter(c=>c.path.startsWith('representation.')&&c.path!=='representation.type'&&
+        c.resolution==='active'&&c.operator==='eq'&&c.origin!=='demo-only').map(c=>[c.path.slice(15),c.value])),
+      ...(line&&sample?{transect:{start:line.points[0],end:line.points.at(-1),length_m:line.length}}:{})};
     return {
       ...request,
       subject:brief.subject||request.target?.name||null,
       purpose:brief.purpose||null,
       approval,
       style:valley?{...resolvedStyle,example:null}:resolvedStyle,
-      representation:fixed?null:{...representation,transect:line?{start:line.points[0],end:line.points.at(-1),length_m:sample?line.length:null}:null},
-      camera:pose?{...camera,...pose,reference:scene.terrain?'local metric grid, clockwise from grid north':valley?
-        'conceptual local metric grid reconstructed from the valley illustration':'conceptual camera preferences; no measured source coordinates'}:null,
-      viewpoint:pose?viewpointDirections(camera.azimuth_deg):null,
+      representation:executableRepresentation,
+      preview_representation:line?{transect:{start:line.points[0],end:line.points.at(-1),length_m:sample?line.length:null}}:null,
+      camera:cameraIntent,
+      requested_camera:cameraIntent,
+      resolved_camera:cameraIntent?{...cameraIntent,assurance:'prompt-based'}:null,
+      preview_camera:previewCamera,
+      sent_camera:null,
+      observed_camera:null,
+      viewpoint:cameraIntent&&Number.isFinite(cameraIntent.azimuth_deg)?directions:null,
       camera_intent:cameraIntent,
       ...(request.operation==='camera-only'?{viewpoint_review_required:[
         'Inventory the selected source landmarks, visible footprints, channel order, confluences and fixed relations before drawing.',
         'Reproject the shared layout. Show the requested ground extent and account for each important landmark or natural occlusion.',
         'Reject disconnected geography, unexplained gaps, relocated landforms, freestanding geologic props and results that only look stylistically similar.'
       ]}:{}),
-      elevation_guide:scene.terrain?{source:scene.terrain.source,crs:scene.terrain.crs,origin_m:scene.terrain.origin_m,span_m:scene.terrain.span_m}:null,
+      elevation_guide:scene.terrain?{source:scene.terrain.source,crs:scene.terrain.crs,origin_m:scene.terrain.origin_m,
+        span_m:scene.terrain.span_m,vertical_reference:scene.terrain.vertical_reference??null}:null,
       ...(valley?{reference_model:{id:VALLEY_MODEL,anchors:'references/valley-viewpoint-anchors.json',
         source_plate:VALLEY_PLATE_SOURCE,
         representation_source:'Use this original plate and the traced landmarks for every valley representation.',
@@ -66,7 +80,7 @@ export function buildBrief(source, catalog, scope='new-subject') {
         channel_control_points:VALLEY_WATERWAYS[0].filter((_,i)=>i%10===0),
         ...(representation.type==='process-sequence'?{process:'Illustrate erosion on the outer bank and point-bar deposition on the inner bank at B2 in the same valley.'}:{})
       }}:{}),
-      output:{width_px:brief.width_px,height_px:brief.height_px,format:brief.format},
+      output:plannedOutput(scene),
       resolve_if_missing:missing,
     };
   }

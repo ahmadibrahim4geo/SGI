@@ -88,6 +88,7 @@ class SceneGIS(unittest.TestCase):
 
     def test_protected_png_roundtrips_original_affine_grid_and_crs(self):
         from PIL import Image
+        from scripts.verify_map_preservation import verify_grid
 
         with tempfile.TemporaryDirectory() as directory:
             folder = Path(directory)
@@ -116,7 +117,18 @@ class SceneGIS(unittest.TestCase):
             self.assertEqual(report["pixels"]["changed_protected"], 0)
             self.assertEqual(report["pixels"]["changed_editable"], 1080)
             self.assertEqual(source.read_bytes(), before)
-            self.assertTrue(output.with_name(output.name + ".aux.xml").is_file())
+            sidecar = output.with_name(output.name + ".aux.xml")
+            self.assertTrue(sidecar.is_file())
+            verified = verify_grid(source, output)
+            self.assertEqual(verified["status"], "passed")
+            self.assertIn(str(sidecar.resolve()), verified["delivered"]["files"])
+            with gdal.Open(str(output)) as edited:
+                edited.SetGeoTransform((500020.0, *transform[1:]))
+            failed = verify_grid(source, output)
+            self.assertEqual(failed["status"], "failed")
+            self.assertFalse(failed["checks"]["transform"])
+            self.assertNotEqual(verified["delivered"]["files"][str(sidecar.resolve())],
+                                failed["delivered"]["files"][str(sidecar.resolve())])
 
     def test_prepare_metric_window_keeps_mask_and_scale(self):
         gdal.UseExceptions()

@@ -1,9 +1,23 @@
 (() => {
   "use strict";
 
-  // The source HTML is English. Local translations also accept either language
+  // The showcase HTML is Arabic. Local translations also accept either language
   // so descriptions added by the gallery keep working when the user switches.
   const translations = {
+  "٥": "5",
+  "٢٣ نموذجًا للأساليب": "23 style models",
+  "أنشئ رسومات علمية للتضاريس أو عدّلها. تحافظ المهارة على اختياراتك وممنوعاتك عبر التعديلات، وتحمي الخريطة الأصلية وتفحص الصورة الناتجة قبل اعتمادها.": "Create or revise scientific landform illustrations. SGI carries your choices and exclusions across edits, protects the map source and checks the actual image before acceptance.",
+  "انتقل إلى عمليات الرسم": "Go to the drawing operations",
+  "خمس عمليات للرسم": "Five drawing operations",
+  "حدد ما تريد تغييره، ثم اختر الملفات والمراجع المناسبة. تحافظ التعديلات اللاحقة على كل المتطلبات خارج النطاق المطلوب.": "Choose what you want to change, then specify which files and references to use. Later edits retain all requirements outside the requested scope.",
+  "غيّر أسلوب الرسم فقط": "Change the style only",
+  "طبّق أسلوبًا أو لوحة ألوان أو مستوى تفاصيل مختلفًا على الصورة المختارة.": "Apply a different style, palette or level of detail to the selected image.",
+  "محتوى المشهد وهندسته وتأطيره ومقاسه": "Scene content, geometry, framing and canvas",
+  "اجمع تعديلات محددة": "Combine specific edits",
+  "حدد ما تريد تغييره في المحتوى أو الأسلوب أو الكاميرا أو التصدير في تعديل واحد.": "Specify the content, style, camera or output changes you want to make in one revision.",
+  "التفاصيل التي تسمح بتغييرها فقط": "Only the details you authorize",
+  "ملف README على GitHub بالإنجليزية. يبدأ هذا المعرض بالعربية، ويمكنك التبديل إلى الإنجليزية.": "The GitHub README is in English. This showcase opens in Arabic and has an English option.",
+  "استدعِ المهارة وحدد ما تريد رسمه أو تغييره.": "Invoke the skill and specify what to create or change.",
   "مختبر الجزيرة": "Island lab",
   "استكشف مختبر الجزيرة": "Explore the island lab",
   "استكشف الوادي المرجعي": "Explore the reference valley",
@@ -522,7 +536,7 @@
 
   const toggle = document.getElementById("language-toggle");
   const directionalArrows = Array.from(document.querySelectorAll(".dir-arrow"));
-  let language = "en";
+  let language = "ar";
 
   function text(value, requestedLanguage = language) {
     const key = normalise(value);
@@ -557,7 +571,7 @@
     if (updateAddress) {
       try {
         const address = new URL(window.location.href);
-        if (language === "ar") address.searchParams.set("lang", "ar");
+        if (language === "en") address.searchParams.set("lang", "en");
         else address.searchParams.delete("lang");
         window.history.replaceState(null, "", address);
       } catch { /* Language switch remains functional if URL rewriting is unavailable. */ }
@@ -567,6 +581,6 @@
 
   window.SGI = Object.freeze({ get language() { return language; }, text });
   toggle?.addEventListener("click", () => setLanguage(language === "ar" ? "en" : "ar", true));
-  const initial = new URLSearchParams(window.location.search).get("lang") === "ar" ? "ar" : "en";
+  const initial = new URLSearchParams(window.location.search).get("lang") === "en" ? "en" : "ar";
   setLanguage(initial);
 })();

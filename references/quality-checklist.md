@@ -2,7 +2,7 @@
 
 Use `execution-protocol.md` to select observable criteria before rendering and record evidence for the actual delivered artifact. Apply all relevant checks below; a small edit can use a brief record. A checked box represents an observed check, never just a prompt instruction. Mark a failed check FAILED, a partly supported one PARTIAL, an unavailable check BLOCKED, and an unperformed one NOT RUN. Only VERIFIED criteria support full acceptance.
 
-## A. Selected illustration profile (highest visual priority)
+## A. Selected illustration profile
 - [ ] Matches the selected scientific illustration profile, with the panoramic family as the house foundation. Simplification, contours and shadows follow the chosen profile. Scientific accuracy remains independent of realism; 100% remains deliberately illustrated unless photography was explicitly requested.
 - [ ] New image: the requested 2D drawing or 3D-looking scene is followed; missing mode was resolved before rendering. Camera/view, relevant angle and framing were resolved with the user or explicitly delegated; no silent ~45°/distant default. Uploaded map: source projection/view and panel arrangement retained.
 - [ ] Crisply drawn, clean contour lines and a controlled palette without gritty/noisy textures; flat/diagrammatic forms for 2D or smooth modeled volume for the selected 3D-looking scene.
@@ -15,7 +15,7 @@ Use `execution-protocol.md` to select observable criteria before rendering and r
 - [ ] For a style comparison, scene/camera/state remained fixed and adjacent results were visually reviewed. Availability of ten profiles was not treated as proof of evenly increasing realism. Upper-level ambiguity and exact-geometry limits remain explicit.
 
 ## B. User scope / preservation
-- [ ] Operation was identified before input routing: NEW SCENE composes within its brief; CONTENT EDIT retains the existing view unless changed; CAMERA ONLY uses the selected existing image as the actual edit target and keeps the same scene. An upload/reference or full-frame generative method did not silently authorize a fresh composition.
+- [ ] Operation was identified before input routing: new scene composes within its brief, content edit retains the existing view, style-only follows the chosen treatment, camera-only retains the scene, and a compound edit changes only the authorized paths. An upload/reference or full-frame generative method did not silently authorize a fresh composition.
 - [ ] Missing subject/place/phenomenon questions were discussed before rendering. Relevant local data availability was asked only when not already known; no unnecessary download replaced a supplied file.
 - [ ] New canvas: user-selected screen, print or custom format and exact pixel target recorded, with orientation and density for print. An example sets the size only by explicit request. Existing sheet: measured source dimensions and page furniture retained within the agreed scope.
 - [ ] Active renderer/interface and size controls checked before generation; supported dimensions or verified limits disclosed if the request could not be used as stated. Any alternative matched the user's choice.

@@ -50,3 +50,9 @@ Include every binding request and lock, grouping related checks if useful. Rows 
 - Final acceptance status and any actual reviewer/user approval (do not invent or require an extra approval round):
 
 Promote only user-approved / independently grounded reusable rules into reference docs. Keep annotations out of final unlabelled assets.
+
+## Revision and artifact evidence
+
+Capture the full request or a local reference, current and parent revisions, exact authorized paths, changed paths, inherited IDs and explicit replacements. Keep original source, active edit target, current candidate and last accepted rendition separately identifiable. Distinguish requested, resolved, sent and observed camera and output. Mark unavailable observations explicitly.
+
+For each required check record its constraint ID, quality gate, method, expected value, actual observation, status, project and revision, candidate ID and measured hash where available. Include reviewer, location and source comparison for visual findings. Record a mask's registration review before applying it and record the final pixel check separately. A recorded candidate can be partial, rejected or blocked. Reopen an accepted rendition by default and preserve failed attempts as evidence.

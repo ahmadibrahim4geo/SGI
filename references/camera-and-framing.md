@@ -60,3 +60,9 @@ Technical references checked 2026-11-08: [Three.js camera guide](https://threejs
 
 ## Carry the contract into drawing and review
 Record the selected presentation, view, angle when applicable, framing, boundary and any delegated choices in the compact drawing brief. Feed these into the rendering/edit prompt. Check the resulting view, coverage, protected outside areas and feature scale; requesting a numeric angle in a prompt is not proof of a calibrated camera.
+
+## Intent, preview and assurance
+
+Keep user settings in the request independently of preview limits. The island guide uses AGL 0–5000 m, distance and coverage 10–12000 m, tilt −45° to 90°, FOV sides 5° to 75° and terrain up to 17 km. If the request exceeds those bounds, retain it and identify the unrepresented guide fields. A prompt-based image uses approximate visual framing. Geometry-guided work can preserve an established block-in or DEM camera setup and still needs final comparison. Geometry-controlled work can substantiate measured projection within documented data and model limits. Keep camera-site ground height, AGL, absolute elevation and vertical datum distinct.
+
+An observer southwest of the aim normally looks northeast, while an instruction to look southwest directly sets gaze. Keep a manually set vertical tilt distinct from a target's position within the image. A requested exact centered aim must be mathematically consistent with distance, height and tilt. Forward coverage measures intended framing. Terrain occlusion requires its own check.

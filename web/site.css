@@ -685,10 +685,11 @@
   /* Operations & Camera */
   .operation-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 1.35rem;
   }
   .operation-card {
+    grid-column: span 2;
     display: flex;
     flex-direction: column;
     padding: 1.85rem;
@@ -697,6 +698,7 @@
     border-radius: 0.35rem;
     background: var(--paper-card);
   }
+  .operation-card:nth-child(n+4) { grid-column: span 3; }
   .operation-tag {
     color: var(--amber);
     font-size: 0.8125rem;
@@ -1783,13 +1785,13 @@
     .choices-grid,
     .start-grid { grid-template-columns: 1fr; gap: 2rem; }
     .section-heading { flex-direction: column; align-items: start; gap: 1.15rem; }
-    .operation-grid,
     .atlas-grid,
     .experiment-compare,
     .experiment-passes,
     .principle-grid,
     .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .operation-grid { grid-template-columns: 1fr; }
+    .operation-card:nth-child(n) { grid-column: auto; }
     .experiment-passes article:last-child { grid-column: 1 / -1; max-inline-size: 36rem; margin-inline: auto; width: 100%; }
     .gallery-card-panorama { grid-column: auto; }
     .gallery-card-panorama .gallery-image { aspect-ratio: 1.385; }

@@ -17,6 +17,7 @@ REQUIRED = [
     "interactive-workflow/build_standalone.cjs",
     "interactive-workflow/scene.bundle.js", "interactive-workflow/scene-brief.mjs",
     "interactive-workflow/scene-request.mjs", "interactive-workflow/scene-session.mjs",
+    "interactive-workflow/scene-constraints.mjs", "interactive-workflow/scene-execution.mjs",
     "interactive-workflow/representation.mjs", "interactive-workflow/chat-preview.html", "agents/drawing-dialogue.md",
     "interactive-workflow/scene.schema.json", "interactive-workflow/chat.css",
     "scripts/build_interactive_chat.py", "scripts/inspect_scene_gis.py", "scripts/prepare_scene_dem.py",
@@ -323,10 +324,10 @@ def main():
         ):
             if reference not in body:
                 problems.append(f"Critical module not routed: {reference}")
-        if "REQUIRED" not in body or "STYLE FIRST" not in body:
-            problems.append("Missing mandatory reasoning or style-first instruction")
-        # \x60 is a Markdown inline-code backtick.
-        for reference in re.findall(r"\x60((?:references|assets)/[^\x60]+\.md)\x60", body):
+        for reference in ("agents/drawing-dialogue.md", "references/quality-checklist.md"):
+            if reference not in body:
+                problems.append(f"Critical module not routed: {reference}")
+        for reference in re.findall(r"(?:\x60|\]\()((?:references|assets|agents)/[^\x60)\s]+\.md)(?:#[^\s)]*)?", body):
             if args.assets == "lightweight" and reference in EXAMPLE_METADATA:
                 continue
             if not (root / reference).is_file():

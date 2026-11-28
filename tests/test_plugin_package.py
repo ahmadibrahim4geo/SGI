@@ -32,6 +32,9 @@ class PluginPackageTests(unittest.TestCase):
             with ZipFile(standalone) as archive:
                 self.assertIn("SKILL.md", archive.namelist())
                 self.assertIn("references/atlas/valley-illustrated.webp", archive.namelist())
+                for member in ("scene-constraints.mjs", "scene-execution.mjs", "scene.schema.json"):
+                    name = f"interactive-workflow/{member}"
+                    self.assertEqual(archive.read(name), (ROOT / name).read_bytes())
 
     def test_rebuild_preserves_an_edited_generated_file(self):
         with tempfile.TemporaryDirectory() as folder:

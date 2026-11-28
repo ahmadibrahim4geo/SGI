@@ -634,7 +634,8 @@
       "source_png_sha256": "9e1de339df7c05086500b90d10bbd21e8774fcc0ad9009b5f41a4b94a95aa358",
       "width": 1536,
       "height": 1024,
-      "sha256": "52774bb23bcb24fe1061523dae9d06d2dffaa6ae37bebea53f18ba1cabcfca09"
+      "sha256": "52774bb23bcb24fe1061523dae9d06d2dffaa6ae37bebea53f18ba1cabcfca09",
+      "description_ar": "ألوان أطلس غنية وأوجه مرسومة واضحة وخامات طبيعية مقروءة."
     },
     {
       "id": "sgi-hybrid-illustration",
@@ -654,7 +655,8 @@
       "source_png_sha256": "834b870bd1d2ff39b57951c6188c3237c9cfce72cf0b0bb1a43f6e05f7535aed",
       "width": 1536,
       "height": 1024,
-      "sha256": "2b67f8d7e80896c3c6f47c1e7692f598bb01e2368673cba721b20e40f88920cf"
+      "sha256": "2b67f8d7e80896c3c6f47c1e7692f598bb01e2368673cba721b20e40f88920cf",
+      "description_ar": "هوية بانورامية مع تفاصيل طبيعية انتقائية للصخر والماء والنبات."
     },
     {
       "id": "classic-cartoon",
@@ -674,7 +676,8 @@
       "thumbnail": "references/styles/thumbs/classic-cartoon.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "429a71e9bb32820c3f333f696845758dd79dd29f8727c89f67974d5d2287d576"
+      "sha256": "429a71e9bb32820c3f333f696845758dd79dd29f8727c89f67974d5d2287d576",
+      "description_ar": "حدود واضحة وأشكال مبسطة وظلال مختصرة."
     },
     {
       "id": "japanese-anime",
@@ -694,7 +697,8 @@
       "thumbnail": "references/styles/thumbs/japanese-anime.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "322a50ec7f1f6168d6347b01574cdb91f71889c378ecf939148df3722096567f"
+      "sha256": "322a50ec7f1f6168d6347b01574cdb91f71889c378ecf939148df3722096567f",
+      "description_ar": "كتل لونية وعمق مرسوم للبيئة، مع فارق أسلوبي محدود في التجربة الأولى."
     },
     {
       "id": "cartoon-3d",
@@ -732,7 +736,8 @@
       "thumbnail": "references/styles/thumbs/realism-10.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "3cb27395fb347e4ed0294329d5aacdac638c6d4a0ba8da9ff56b318997d5fb08"
+      "sha256": "3cb27395fb347e4ed0294329d5aacdac638c6d4a0ba8da9ff56b318997d5fb08",
+      "description_ar": "رسم علمي توضيحي مع أحزمة طبقية مسطحة."
     },
     {
       "id": "realism-20",
@@ -752,7 +757,8 @@
       "thumbnail": "references/styles/thumbs/realism-20.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "9b713e50f40734f2b42cf72c93fa97fd12484353b39c45d3e0d85cdac3392c0d"
+      "sha256": "9b713e50f40734f2b42cf72c93fa97fd12484353b39c45d3e0d85cdac3392c0d",
+      "description_ar": "رسم علمي توضيحي مع تقسيمات كبيرة للمواد."
     },
     {
       "id": "realism-30",
@@ -772,7 +778,8 @@
       "thumbnail": "references/styles/thumbs/realism-30.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "1cd6c010d6e1ea332303ddc3ce50768b8c86a2d8e39d664e917f3c7af6868887"
+      "sha256": "1cd6c010d6e1ea332303ddc3ce50768b8c86a2d8e39d664e917f3c7af6868887",
+      "description_ar": "رسم علمي توضيحي مع أوجه كبيرة وفواصل قليلة."
     },
     {
       "id": "realism-40",
@@ -792,7 +799,8 @@
       "thumbnail": "references/styles/thumbs/realism-40.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "30d336ee0c4081a3338d9b4404c3a9aa80ce77bf019ca8c6e38308f925a70503"
+      "sha256": "30d336ee0c4081a3338d9b4404c3a9aa80ce77bf019ca8c6e38308f925a70503",
+      "description_ar": "رسم علمي توضيحي مع فواصل مقروءة وتفاوت في الطبقات."
     },
     {
       "id": "realism-50",
@@ -812,7 +820,8 @@
       "thumbnail": "references/styles/thumbs/realism-50.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "79ec8723b5d789d3004aa621133e968d5ad69a52bdffce59187ac7768ccc3b0b"
+      "sha256": "79ec8723b5d789d3004aa621133e968d5ad69a52bdffce59187ac7768ccc3b0b",
+      "description_ar": "رسم علمي توضيحي مع تجوية وتشققات انتقائية."
     },
     {
       "id": "realism-60",
@@ -832,7 +841,8 @@
       "thumbnail": "references/styles/thumbs/realism-60.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "11cdb7fe3ca272ddfd3639590f719e82f362de601cf6da9d05ba81f509245717"
+      "sha256": "11cdb7fe3ca272ddfd3639590f719e82f362de601cf6da9d05ba81f509245717",
+      "description_ar": "رسم علمي توضيحي مع تجوية داخل أشكال الانكشافات المثبتة."
     },
     {
       "id": "realism-70",
@@ -852,7 +862,8 @@
       "thumbnail": "references/styles/thumbs/realism-70.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "4e35891c1caf7b978f2d62e7e8f6cbb61ee2414dd71f07541abb04b7a3ef25ca"
+      "sha256": "4e35891c1caf7b978f2d62e7e8f6cbb61ee2414dd71f07541abb04b7a3ef25ca",
+      "description_ar": "رسم علمي توضيحي مع شقوق وخشونة دقيقة."
     },
     {
       "id": "realism-80",
@@ -872,7 +883,8 @@
       "thumbnail": "references/styles/thumbs/realism-80.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "42bba66664da2f5fb048b7c205545358d8c098cf1407dd590fe30a0bc04062ca"
+      "sha256": "42bba66664da2f5fb048b7c205545358d8c098cf1407dd590fe30a0bc04062ca",
+      "description_ar": "رسم علمي توضيحي مع تفاوت تفصيلي في التجوية."
     },
     {
       "id": "realism-90",
@@ -892,7 +904,8 @@
       "thumbnail": "references/styles/thumbs/realism-90.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "6fcf0462d5f230c2549868e4db002edbc914e55e5ceb181181285b9f83637e54"
+      "sha256": "6fcf0462d5f230c2549868e4db002edbc914e55e5ceb181181285b9f83637e54",
+      "description_ar": "رسم علمي توضيحي مع تجوية غنية غير منتظمة."
     },
     {
       "id": "realism-100",
@@ -912,7 +925,8 @@
       "thumbnail": "references/styles/thumbs/realism-100.webp",
       "width": 1536,
       "height": 1024,
-      "sha256": "3f0a76ae4d3dbdf4a2dec5db35be556c6bd69dd09fc2cb2b151ed84a33514ce1"
+      "sha256": "3f0a76ae4d3dbdf4a2dec5db35be556c6bd69dd09fc2cb2b151ed84a33514ce1",
+      "description_ar": "رسم علمي توضيحي مع خامة جيولوجية دقيقة مرسومة."
     },
     {
       "id": "flat-vector",

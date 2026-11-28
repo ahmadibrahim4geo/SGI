@@ -59,3 +59,7 @@ Use `intake-and-four-modes.md` for raster-only, raster + data guides, AOI/GIS-to
 
 ## Ask only for necessary user input
 Do not ask for DEM when standard illustrative depiction can proceed. Ask only if an exact user-provided file or area-of-interest is essential and not already accessible, or if a real map needs location accuracy beyond generic sources. Do not fabricate environment-variable locations or claim access to unavailable connected apps.
+
+## Scene contract continuity
+
+Use the v2 request and its revision history as the recorded intent. Recover the original asset, current edit target, latest candidate, last accepted result and their evidence separately. A saved v1 rendition remains selectable as a legacy input with explicit authorization. The [conversation contract](interactive-workflow.md#conversation-contract) documents migration, revision operations and host capability limits.

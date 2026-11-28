@@ -23,7 +23,7 @@ Choose effort from the actual preservation and verification needs. CAMERA ONLY s
 ## Render, inspect, repair, recheck
 
 - Inspect the actual output at whole-image scale and at the detail needed for the critical relationships, text, boundaries and locks. A source named in a prompt is not proof that it was supplied as the edit target; record what was actually sent when the tool exposes it.
-- Apply the five gates in `quality-checklist.md`. Style remains the highest visual priority, and every applicable gate must pass. Do not trade preservation or scientific logic for a prettier candidate.
+- Apply the five gates in `quality-checklist.md`. The chosen style guides treatment within the user contract and scientific limits. Every applicable gate must pass. Do not trade preservation or scientific logic for a prettier candidate.
 - For a failed check, record the observed defect, one suspected cause and a small probe/comparison that could distinguish it. Change the smallest authorized part or rendering instruction that addresses that cause. Preserve the base and last acceptable checkpoint; verify a replacement by reading it back.
 - After repair, repeat the failed check and the checks the repair could disturb. A full-frame rerender can affect the whole scene, so prior candidate results do not automatically apply to it. Recheck the artifact actually delivered, including each format for which preservation is claimed.
 - If the same technique fails the same criterion twice, reassess the method, tool limits and evidence before another attempt. Changing adjectives alone is not a new method. Continue only with an evidence-based adjustment within the chosen budget. At a hard tool limit or an exhausted budget, report the failed criterion and useful options; retain the candidate as unaccepted where appropriate. Do not silently switch source, redesign the scene, relax locks or start an unbounded retry loop.
@@ -43,6 +43,7 @@ Use the acceptance table in `session-capture-template.md` for longer work. Each 
 | FAILED | An actual check contradicted the criterion |
 | BLOCKED | A required check cannot proceed with available inputs/capabilities; name the blocker |
 | NOT RUN | The check has not been performed |
+| NOT APPLICABLE | A documented reason makes this check irrelevant to this contract |
 
 Keep evidence types distinct:
 
@@ -54,6 +55,16 @@ Keep evidence types distinct:
 ### Hypothetical camera-only application — not an executed test
 
 For a request to view the same coast from the sea toward land while keeping a harbor entrance readable, check source identity and actual edit-target use, scene relationships and natural occlusion, the requested direction against the established scene frame, entrance readability, style and measured output size. A new attractive coastline fails the same-scene criterion. An entrance hidden by terrain needs a scoped resolution under the camera guide, not a silently relocated harbor. These are planned checks; no result is VERIFIED merely because this example describes it.
+
+## Runtime and host evidence
+
+The five gates use these identifiers in artifact records: A `visual` (style and composition), B `execution` (scope, actual inputs, and source preservation), C `spatial` (causal and functional placement, geometry), D `science` (morphology, process and state), E `delivery` (dimensions, output identity and final recheck). The contract adds a check for every binding constraint to the applicable gate. An approved exception updates the affected constraint and revision. Prior check results remain attached to their original artifact.
+
+Use `candidate → reviewed → accepted` when the checks pass. Retain a rejected, partial or blocked rendition with its measurement and evidence when useful. The last accepted rendition remains available as the next source. A persisted report is a record of a prior check. Read back the actual file and compare its digest when reusing the evidence.
+
+For visual inspection, record the normalized region (left, top, right, bottom), what you observed, the comparison with the selected source when relevant, and the scientific basis when relevant. Whole-image exclusions require an inventory derived from inspecting the whole artifact. A numeric camera value in the prompt or in a reviewer field is a requested setting. Geometry evidence is needed for measured camera claims. For geographic exports check CRS and pixel-to-world transform with an appropriate checker such as GDAL. Hash the source, authorized mask and final map, and keep mask presence, registration review, pixel-check execution and pixel-check result as distinct evidence.
+
+On a host without local tools, retain the attachment/artifact identity, inspect it when visible and link observations to the current revision. State which measurements or protection checks could not run. Send a partial result only when within the request and identify the unresolved criterion.
 
 ## Deliver and retain useful learning
 

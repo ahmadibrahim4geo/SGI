@@ -63,3 +63,22 @@ python -B scripts/import_scene_gis.py "path/to/project/gis" --dem elevation.tif 
 ```
 
 Pass the inventory to the intake as `gis_inventory`. Use `gis_roles` to select layer roles such as `{"boundary.geojson":"study-area"}`. Keep source CRS, layer names, coverage and NoData. Use `--confirm-meters` only when elevation units are known and absent from the metadata.
+
+## Conversation contract
+
+The Node helpers accept structured choices extracted by the drawing agent. The user can give an ordinary request in any supported conversation language. Keep the exact request in `user_request` and record each directive or prohibition as its own constraint. Preserve unusual directives under a meaningful path and use `user_reference` for their original wording. The [scene schema](../interactive-workflow/scene.schema.json) describes the v2 session. The helpers read v1 sessions and retain previously saved artwork as legacy records until explicitly selected or verified.
+
+| Command | Purpose |
+| --- | --- |
+| `prepare intake.json` | Bind task, operation, input route, assets, full request, science graph and constraints. |
+| `brief scene.json` | Inspect contract readiness, requested and resolved intent, and the separately identified preview. |
+| `delta scene.json change.json` | Apply exact `allowed_paths`, a matching `base_revision`, an operation and any explicitly replaced constraint IDs. |
+| `merge scene.json studio.json` | Apply approved guide choices from the matching revision, including camera provenance. |
+| `preflight scene.json capability.json` | Compare with an active tool and its exact size result. |
+| `review-mask scene.json reviewed-mask.json` | Bind inspected source and mask files to the current revision using the recorded authorization and registration. |
+| `record scene.json rendition.json` | Measure a local candidate when given `file` and retain its evidence, including optional `source_file` and `mask_file`. |
+| `reopen scene.json [--legacy]` | Use an accepted output or explicitly select the previously saved legacy artwork. |
+
+Use `node interactive-workflow/scene-session.mjs` followed by a command. The optional `SGI_PYTHON` variable points to a Python executable with Pillow. A host adapter invokes `executeDrawing` with the real tool, passes its existing size-check output, and keeps the dispatch result for `recordRendition`. The CLI records candidates and file checks. For final programmatic acceptance, pass the live dispatch record or a trusted host checker for tool and geometry evidence. Visual and scientific verdicts still depend on inspection of the artwork by the specified reviewer. A host with neither local tools nor a programmatic adapter can follow the same [execution protocol](execution-protocol.md) in conversation.
+
+For example, a prior ban on arrows can be revised with the same `text.arrows` path and `replaces` set to the earlier constraint ID. Set `operator` to `eq` and `value` to a single permitted arrow in a representation that also records total arrow count and contents. A separate rule excluding labels keeps its original strength and source.

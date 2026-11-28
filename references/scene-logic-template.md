@@ -64,3 +64,7 @@ VISUAL CHECK: chosen 2D/profile view or agreed 3D-looking camera; clean landform
 A particular scene can choose a **different** plausible flow destination, landscape age or human activity. The point is to check dependencies, not impose the above plot.
 
 For complex scenes or durable handoff, optional structured notes can hold `features` (stable IDs), `spatial_relations` (from/relation/to), `process_links` (input/process/receiver), `states` (by feature), `protected_regions` (scope and lock), `style_reference` (role and identity), `source_evidence` (claim/support/limits) and `uncertainty`. The short worksheet above is sufficient for ordinary work.
+
+## Structured entries for a scene that needs continuity
+
+Use `entities` and `relations` in the scene contract. For each entity record `id`, `kind`, `role`, `certainty`, stage, seasonal state, location or relative placement, visibility priority and relevant scientific source. For each directed relation record `from`, `to`, `type`, `visibility` (required, optional or forbidden) and the condition, direction and visible diagnostic where applicable. Set `method` and `validity` only with a source review or geometry basis. Retain the same IDs when changing a camera or illustrating another stage. A contradicted relation is a preflight conflict.

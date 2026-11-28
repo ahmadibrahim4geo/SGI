@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Made Arabic the default for the HTML showcase and refreshed its five operations and starter prompts. The GitHub README remains in English.
+
+- Added the v2 drawing contract with five operations, explicit constraints and prohibitions, versioned scoped revisions and migration from prior sessions.
+- Bound tool preflight and artifact acceptance to the selected source and exact candidate. File checks read actual dimensions, format, SHA-256, DPI and ICC metadata. Protected-map acceptance checks the registered mask against the saved result.
+- Preserved explicit camera requests independently of the visual guide, and added an optional scientific scene graph plus deterministic regression cases.
+
 ## 0.14.0 — 2026-11-28
 
 - Made conversation the drawing workflow. The HTML and conversation fragment are visual guides with an illustrative island camera.

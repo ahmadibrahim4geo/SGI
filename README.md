@@ -113,15 +113,19 @@ The portable skill and plugin include all 23 compact style examples and the draw
 
 ## Core Architecture & Features (`v0.14.0`)
 
-### 1. Three Strictly Separated Operations (Resolved Before Inputs)
+### 1. Operations and source roles
 
-Supplying an image never decides the operation automatically—preventing reference images from turning into edit locks and camera shifts from turning into silent redraws.
+The drawing operation sets the authorized changes. Input routes and attachment roles identify which data and images guide the result.
 
 | Operation | Starting Point | Preservation & Scope Contract |
 |---|---|---|
 | **01 · New Scene** | Verbal brief + optional data or style refs | Compose a fresh **2D** or **3D-looking** illustration inside the agreed geographic scope and resolved canvas size. |
 | **02 · Content Edit** | Selected existing image or map sheet | Edit only the authorized content/mask while locking dimensions, projection/camera, margins, labels, and unrelated geography. |
-| **03 · Camera Only** | Uploaded or previously generated scene | View **the exact same scene** from a new position, height, gaze, or framing—keeping entity coordinates, relationships, state, and style while allowing natural terrain occlusion (`references/viewpoint-reframing.md`). |
+| **03 · Style Only** | Selected existing image | Apply the specified treatment and preserve the scene, framing and dimensions. |
+| **04 · Camera Only** | Uploaded or previously generated scene | View **the exact same scene** from a new position, height, gaze, or framing—keeping entity coordinates, relationships, state, and style while allowing natural terrain occlusion (`references/viewpoint-reframing.md`). |
+| **05 · Compound Edit** | Selected image and explicit edit scopes | Apply only the specified content, style, camera or output changes. |
+
+A complete request goes directly to capability preflight. Clarifications address material gaps or conflicts. Later edits preserve inherited choices and exclusions. The five quality gates apply to the actual candidate, and the last accepted rendition remains available for future edits. [Conversation contract](references/interactive-workflow.md#conversation-contract)
 
 ### 2. Four Input Routes × Independent Presentation
 
@@ -144,7 +148,7 @@ Every route works independently of **2D drawing** (plan, elevation, profile, cro
 | **Semi-Realistic Volumetric Style** | Updated from trial benchmarks (`visual-style.md`): rich sunlit/shadowed strata, multi-toned foliage crowns, luminous water depth gradients, and soft clouds **without thick black comic outlines** or unrequested labels. | [references/visual-style.md](references/visual-style.md) · [references/learning-log.md](references/learning-log.md) |
 | **Multi-Renderer Canvas Preflight** | Resolves screen presets (`FHD`, `QHD`, `4K UHD`, DCI) and print (`A5–A0` @ PPI) via `resolve_canvas_size.py`, verifies renderer limits before generation (`check_image_model_size.py`), and checks actual output pixels (`check_dimensions.py`). | [references/canvas-formats.md](references/canvas-formats.md) · [references/image-models-and-sizing.md](references/image-models-and-sizing.md) |
 | **5-Gate QA & Pixel-Mask Lock** | Task-scaled acceptance (`Lite` / `Standard` / `Deep`) across Style, Preservation, Causal Logic, Science, and Delivery (`verify_map_preservation.py` against inspected masks). | [references/execution-protocol.md](references/execution-protocol.md) · [references/quality-checklist.md](references/quality-checklist.md) |
-| **English-First Interactive Showcase** | Static web app (`index.html`, English LTR default + Arabic toggle, Light/Dark switch, 28 filterable/searchable works, top-layer lightbox, starter prompt copier). | [index.html](index.html) |
+| **Bilingual Interactive Showcase** | Arabic opens by default in the HTML showcase. Switch to English in the page. Includes light and dark themes, 28 searchable works, a lightbox and starter prompts. | [Open the showcase](index.html) |
 
 ### 4. Reading the finished ChatGPT illustrations
 
@@ -241,7 +245,7 @@ git diff --check
 |---|---|
 | [SKILL.md](SKILL.md) | Core agent router, operation/route rules, and pre-render gates (`v0.14.0`) |
 | [GUIDE_AR.md](GUIDE_AR.md) | Arabic usage guide |
-| [index.html](index.html) | Bilingual interactive showcase (`28` works: `SGI-SCI-01` wadi/fan + `SGI-SCI-02` Gemini meander trials, English default + Arabic toggle + Light/Dark) |
+| [index.html](index.html) | Interactive showcase with 28 works, including the `SGI-SCI-01` wadi/fan and `SGI-SCI-02` meander trials. Arabic is the default. English and light/dark options are available. |
 | [DEVELOPMENT.md](DEVELOPMENT.md) | Local preview server, validation suite, lightweight ZIP builder, and Git LFS guide |
 | [CHANGELOG.md](CHANGELOG.md) | Full chronological release notes (`v0.1.0` → `v0.14.0`) |
 | [references/agent-handoff.md](references/agent-handoff.md) | Safe contributor/agent extension architecture and invariants |
