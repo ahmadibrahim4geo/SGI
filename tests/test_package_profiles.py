@@ -32,14 +32,14 @@ class PackageProfileTests(unittest.TestCase):
             self.assertEqual(page.count("data-category="), 28)
             self.assertIn(build_lightweight.LIGHTWEIGHT_NOTICE, page)
             self.assertNotIn('id="gallery-media-note" role="status" hidden', page)
-            for file in ("README.md", "README_AR.md", "index.html"):
+            for file in ("README.md", "GUIDE_AR.md", "index.html"):
                 content = (root / file).read_text(encoding="utf-8")
                 with self.subTest(file=file):
                     self.assertIsNone(
                         re.search(r'(?:href="|src="|\]\()assets/(?:style-examples|gallery)/', content)
                     )
             self.assertEqual(validate_skill.profile_asset_problems(root, "lightweight"), [])
-            for page_name in ("README.md", "README_AR.md", "index.html"):
+            for page_name in ("README.md", "GUIDE_AR.md", "index.html"):
                 content = (root / page_name).read_text(encoding="utf-8")
                 for plate in ("dunes-north", "wadi-crossing-detail", "valley-illustrated", "oxbow-illustrated"):
                     path = f"references/atlas/{plate}.webp"

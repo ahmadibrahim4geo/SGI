@@ -12,8 +12,7 @@
 </p>
 
 <p align="center">
-  <strong>English (Default)</strong> &nbsp;·&nbsp;
-  <a href="README_AR.md"><strong>العربية (الدليل العربي)</strong></a> &nbsp;·&nbsp;
+  <a href="GUIDE_AR.md"><strong>Arabic usage guide</strong></a> &nbsp;·&nbsp;
   <a href="index.html"><strong>Interactive Showcase</strong></a> &nbsp;·&nbsp;
   <a href="SKILL.md"><strong>Skill Entrypoint</strong></a> &nbsp;·&nbsp;
   <a href="references/atlas/README.md"><strong>Drawing Atlas</strong></a> &nbsp;·&nbsp;
@@ -22,9 +21,9 @@
 </p>
 
 <p align="center">
-  <kbd>v0.8.0</kbd> &nbsp;
+  <kbd>v0.14.0</kbd> &nbsp;
   <kbd>OpenAI · Claude · Gemini</kbd> &nbsp;
-  <kbd>English · العربية</kbd> &nbsp;
+  <kbd>English and Arabic interface</kbd> &nbsp;
   <kbd>2D &amp; Visual 3D</kbd> &nbsp;
   <kbd>12 Phenomenon Cards · 62 Sources</kbd> &nbsp;
   <kbd>Drawing Atlas</kbd> &nbsp;
@@ -48,6 +47,38 @@ The **28-work gallery contains 25 ChatGPT images and three Gemini images**. The 
 The atlas's dune comparisons, illustrated valley section and three-stage oxbow sequence were generated with ChatGPT. Their SVG, DEM and MeanderPy guides were drawn or computed in code. Platform credits appear beside each gallery image and in the image viewer. The [provenance registry](references/artwork-provenance.json) records the supplied attribution. Exact image-model version IDs are recorded only when available.
 
 ---
+
+## Illustration styles and adaptive drawing
+
+The [main style showcase](index.html#styles) presents 23 illustrated examples of the same valley and camera, with 3D Cartoon immediately after Japanese Anime. The 23 examples include ten Adjustable Realism levels.
+
+Use the [visual guide](interactive-workflow/index.html) to see what camera, style and representation choices mean. The island has a north-up plan with the observer, aim and view cone beside an approximate 3D preview. Eight picture cards illustrate distinct scientific representations.
+
+Open the HTML guides from a local copy of this repository. The checkout includes the images, stylesheets, and scripts they need.
+
+Describe your actual scene and confirm your choices in the [conversation](agents/drawing-dialogue.md). Attach GIS data in chat or give a local agent the authorized project path. The GDAL workflow reads GeoTIFF, GeoJSON, zipped Shapefile, GeoPackage and File Geodatabase data. See [GIS inputs](references/interactive-workflow.md#gis-inputs-for-chat-and-local-agents).
+
+| Direction | Use |
+|---|---|
+| **SGI Panoramic Atlas** | The house foundation learned from our panoramic environments: rich material colors, drawn volume, fine edges and readable small forms. |
+| **SGI Hybrid Illustration** | Panoramic identity with selective naturalistic rock, water and vegetation detail. |
+| **Classic Cartoon** | Correct simplified landforms, clear contours and economical shadows. |
+| **Japanese Anime** | Painted environmental backgrounds, grouped colors and controlled shadows. |
+| **Adjustable Realism · 10–100%** | Descriptive profiles for progressive material and lighting detail. **A request for “realistic” without a percentage starts at 60%.** Explicit levels take priority. Even 100% remains scientific illustration unless photography is requested. |
+
+[![Panoramic atlas, realism 60% and hybrid on the same valley](references/styles/hybrid-comparison.webp)](index.html#styles)
+
+The agent clarifies missing **phenomenon/environment, dimensions, view, palette, style and detail priorities**, reusing choices already supplied. A large panorama gets a detail hierarchy suited to its final viewing size. Whole-environment requests trigger relevant research and coherent feature selection. Adding a neighboring phenomenon includes checking its effects on water/sediment paths, geology, vegetation and infrastructure as relevant. Maps retain their separate GIS, projection, extent and preservation requirements.
+
+The 60% starting point is an editorial balance of naturalistic detail and scientific readability, not a measured optimum. The visual trial found close upper levels, modest anime separation and partial exact-geometry retention. The hybrid has been demonstrated on one valley. See the [trial findings](references/styles/trial-review.md), [style instructions](references/illustration-style-system.md), [per-level properties and bilingual aliases](references/styles/registry.json), and [adaptive dialogue](references/adaptive-drawing-dialogue.md).
+
+```sh
+python -B scripts/resolve_illustration_style.py realistic
+python -B scripts/resolve_illustration_style.py "realistic 80%"
+python -B scripts/resolve_illustration_style.py hybrid
+```
+
+The portable skill and plugin include all 23 compact style examples and the drawing instructions. The original style study is in `experiments/style-realism-2026-11-26`. Rebuild with `python -B scripts/build_plugin.py` after changes.
 
 <!-- gallery-preview:start -->
 ## Visual Showcase & Documented Proof Trials
@@ -80,7 +111,7 @@ The atlas's dune comparisons, illustrated valley section and three-stage oxbow s
 ---
 <!-- gallery-preview:end -->
 
-## Core Architecture & Features (`v0.8.0`)
+## Core Architecture & Features (`v0.14.0`)
 
 ### 1. Three Strictly Separated Operations (Resolved Before Inputs)
 
@@ -140,12 +171,15 @@ Every route works independently of **2D drawing** (plan, elevation, profile, cro
 Build the packages from the canonical repository files.
 
 ```sh
+python -m pip install -r requirements.txt
 python -B scripts/build_plugin.py
 ```
 
 Open [SGI-Plugins](SGI-Plugins/README.md) for installation steps. The generated folder includes a portable plugin manifest, Codex and Claude compatibility manifests, a Gemini CLI extension manifest, the current SGI logo, and the complete self-contained skill with its teaching plates. The builder also produces plugin and standalone-skill ZIP archives. Rebuild after developing the skill to include the changes in both archives.
 
 The repository marketplace points to the generated local plugin folder. Codex can discover it after building. Claude Code can load the folder with `--plugin-dir`, and Gemini CLI can link it as an extension. Host installation and rendering require a target-host session. The build report records package checks separately from host installation.
+
+See [requirements](DEVELOPMENT.md#requirements) for the core, browser, and optional terrain tools. Successful [GitHub Actions runs](https://github.com/ahmadibrahim4geo/SGI/actions/workflows/verify.yml) provide the plugin and standalone skill ZIPs as build artifacts.
 
 ### Quick-Start Prompts (Works on OpenAI, Claude, or Gemini)
 
@@ -184,7 +218,7 @@ Pull requests and issue reports across **OpenAI**, **Claude**, and **Gemini** wo
 1. **Cross-Model Renderers & Sizing Adapters:** Add newly released **OpenAI**, **Claude-connected MCP**, or **Gemini** model size schemas in [references/image-model-capabilities.json](references/image-model-capabilities.json) (with official doc source URLs and `check_image_model_size.py` unit tests in `tests/test_image_model_sizes.py`).
 2. **Geomorphology Cards & Verified Sources:** Add YAML landform cards under `references/phenomena/` backed by authoritative `USGS`, `NOAA`, `NASA`, `NSIDC`, `BGS`, or academic references in `references/source-registry.json` and log source updates in `reports/SOURCE_CHANGELOG.md`.
 3. **Visual Benchmark Trials (`OpenAI · Claude · Gemini`):** Run regression cases (`SGI-SCI-01..03`, `VP-01..20`) across models, store candidate/before-after evidence cleanly under `reports/visual-evidence/`, record exact tool/model IDs and measured pixel sizes honestly, and update `references/learning-log.md`. *(Promote artifacts to `assets/style-examples/` only with explicit maintainer selection, curated catalog metadata, and WebP derivatives.)*
-4. **GIS/DEM Scripts & Bilingual Showcase:** Keep `SKILL.md` compact as a router. Keep the source HTML and default view in English, retain the Arabic toggle, and synchronize `README.md` and `README_AR.md`.
+4. **GIS/DEM Scripts & Bilingual Showcase:** Keep `SKILL.md` compact as a router. Write README files in English. Maintain the Arabic usage guide and interface translations alongside the English documentation.
 
 **Run all checks before opening a PR:**
 
@@ -192,8 +226,8 @@ Pull requests and issue reports across **OpenAI**, **Claude**, and **Gemini** wo
 python -B scripts/validate_skill.py
 python -B scripts/validate_scientific_registry.py
 python -B -m unittest discover -s tests -v
-node --check web/i18n.js
-node --check web/site.js
+npm test
+node interactive-workflow/build_standalone.cjs --check
 git diff --check
 ```
 
@@ -205,11 +239,11 @@ git diff --check
 
 | Resource | Purpose |
 |---|---|
-| [SKILL.md](SKILL.md) | Core agent router, operation/route rules, and pre-render gates (`v0.8.0`) |
-| [README_AR.md](README_AR.md) | Complete Arabic usage guide (`الدليل العربي`) aligned with English README |
+| [SKILL.md](SKILL.md) | Core agent router, operation/route rules, and pre-render gates (`v0.14.0`) |
+| [GUIDE_AR.md](GUIDE_AR.md) | Arabic usage guide |
 | [index.html](index.html) | Bilingual interactive showcase (`28` works: `SGI-SCI-01` wadi/fan + `SGI-SCI-02` Gemini meander trials, English default + Arabic toggle + Light/Dark) |
 | [DEVELOPMENT.md](DEVELOPMENT.md) | Local preview server, validation suite, lightweight ZIP builder, and Git LFS guide |
-| [CHANGELOG.md](CHANGELOG.md) | Full chronological release notes (`v0.1.0` → `v0.8.0`) |
+| [CHANGELOG.md](CHANGELOG.md) | Full chronological release notes (`v0.1.0` → `v0.14.0`) |
 | [references/agent-handoff.md](references/agent-handoff.md) | Safe contributor/agent extension architecture and invariants |
 
 > **Honest Scope Notice:** This repository provides structured instructions, scientific references, drawing atlas guides, and offline validation/preservation helpers. Producing actual artwork requires an image tool in your active **OpenAI**, **Claude**, or **Gemini** environment. Visual depth (`3D-looking`) delivers a still 2D picture unless an editable 3D mesh is explicitly requested and supported. File/hash checks never substitute for visual and scientific inspection of rendered outputs.

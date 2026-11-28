@@ -1,7 +1,41 @@
 /* SGI Brand System: archival field paper, deep ocean-teal, cyan & warm strata amber.
    All assets and typography are local; light & dark modes adapt automatically or via toggle. */
 
+.scene-lab-links { display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; padding: 0; list-style: none; }
+.scene-lab-links a { display: inline-block; padding-block: .5rem; text-underline-offset: .25em; }
+
 @layer reset, tokens, base, layout, components, utilities;
+
+@layer components {
+  .style-intro,.style-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin-block:2rem}
+  .style-intro p{margin-block:1rem;color:var(--ink-soft)}
+  .style-section h3{margin-block:1.2rem .75rem}
+  .style-board{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem}
+  .style-evidence{margin-block:1.5rem;padding:1.25rem;background:var(--paper-subtle);border:1px solid var(--line);border-radius:.5rem}
+  .style-evidence summary{cursor:pointer;font-weight:600;min-height:44px}
+  .style-evidence p{margin-block:.8rem}
+  .style-section select{display:block;font:inherit;color:var(--ink);background:var(--paper-card);border:1px solid var(--ui-border);border-radius:.4rem;min-height:44px;padding:.6rem;max-width:100%;margin-block:.5rem 1rem}
+  .style-section label{display:block;font-weight:600}
+  .style-comparison figure{min-width:0}
+  .style-comparison img{display:block;width:100%;height:auto;border-radius:.4rem}
+  .style-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-block:1.5rem}
+  .style-card{min-width:0;background:var(--paper-card);border:1px solid var(--line);border-radius:.6rem;overflow:hidden;box-shadow:var(--card-shadow)}
+  .style-card[hidden]{display:none}
+  .style-card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+  .style-card h3{margin-block:.5rem}
+  .style-card p{color:var(--ink-soft)}
+  .style-dialog{width:min(1200px,96vw);max-height:94vh;overflow:auto;padding:1.25rem;background:var(--paper-card);color:var(--ink);border:1px solid var(--line);border-radius:.6rem}
+  .style-dialog:modal{overscroll-behavior:contain}
+  .style-dialog::backdrop{background:var(--dialog-backdrop);overflow:hidden;overscroll-behavior:contain}
+  .style-dialog form{display:flex;justify-content:flex-end}
+  .style-dialog button{position:static;min-height:44px;padding:.6rem 1rem;font:inherit;color:var(--ink);background:var(--paper-subtle);border:1px solid var(--ui-border);border-radius:.4rem}
+  .style-dialog h2{margin-block:1rem}
+  .style-dialog img{width:100%;height:auto;display:block}
+  .style-dialog p{margin-block:.8rem}
+  :is(.style-section,.style-dialog) :is(a,select,button,summary):focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+  @media(max-width:900px){.style-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:600px){.style-grid,.style-intro,.style-comparison{grid-template-columns:minmax(0,1fr)}}
+}
 
 @layer reset {
   *, *::before, *::after { box-sizing: border-box; }

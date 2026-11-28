@@ -1,5 +1,7 @@
 # Intake, four input routes, drawing presentation and output size
 
+Read `adaptive-drawing-dialogue.md` to bundle unresolved subject, scope, dimensions, style, palette and detail questions. Read `illustration-style-system.md` for bilingual styles and the unqualified realistic default of 60%. Inherit explicit answers and existing-scene settings.
+
 Use for actual drawing/editing requests. The user's goal is a scientific-cartoon picture; GIS files are optional information that can save research, tracing and downloads. A product example does not restrict the subject.
 
 ## Identify the operation and image role first
@@ -95,6 +97,9 @@ ROUTE: existing raster / raster + guides / AOI-to-scene / free scene
 OPERATION / IMAGE ROLES: [new scene / content edit / camera only; selected target vs references]
 SUBJECT / PLACE: [supplied or inferred; uncertainty and scope]
 PHENOMENA / STORY: [user choices plus researched suggestions]
+STYLE / REALISM: [profile ID; explicit level or realistic default 60%; inherited style for edits]
+PALETTE / DETAIL: [material colors or user palette; density, focal priorities and final viewing scale]
+ENVIRONMENT COVERAGE: [primary/supporting/optional features; compatibility, alternatives and omissions]
 STATE: [dry / moist / seasonal / flood / geological time as relevant]
 BASE / LOCKS: [existing sheet and measured size, if any]
 NEW CANVAS: [chosen screen standard, paper format, or custom; width × height in px; print units/orientation/PPI when applicable]

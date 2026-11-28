@@ -1,14 +1,19 @@
 # Scientific Geomorphology Illustration plugin
 
-Build from the repository root with Python 3.10 or later.
+Build from the repository root with Python 3.12 or later and a Pillow build with WebP support.
 
 ```sh
+python -m pip install -r requirements.txt
 python -B scripts/build_plugin.py
 ```
 
 The output is `SGI-Plugins/scientific-geomorphology-illustration/`. It contains the portable Agent Plugins manifest, Codex and Claude compatibility manifests, a Gemini CLI extension manifest, the current SGI logo, and one self-contained skill under `skills/scientific-geomorphology-illustration/`. Its teaching plates are included. The product gallery retains the descriptions of the full repository's examples.
 
 ZIP archives are in `SGI-Plugins/artifacts/`. Use `sgi-plugin-<version>.zip` for a host that imports plugin packages. Use `sgi-skill-<version>.zip` for a host that imports standalone Agent Skills. Each archive has the appropriate manifest or SKILL.md at its root.
+
+Successful [GitHub Actions runs](https://github.com/ahmadibrahim4geo/SGI/actions/workflows/verify.yml) also provide both archives in the `sgi-build` artifact.
+
+In SGI 0.14.0, open `interactive-workflow/index.html` inside the packaged skill to see the island camera guide, eight illustrated scientific representations, and the valley style examples offline. Use the agent chat to describe the scene, confirm the drawing choices, and supply authorized GIS data or a protected source image.
 
 | Host | Load the built package |
 |---|---|
@@ -20,7 +25,16 @@ ZIP archives are in `SGI-Plugins/artifacts/`. Use `sgi-plugin-<version>.zip` for
 
 The image tool comes from the active host. Example credits identify where that artwork was created. The package includes local construction helpers for projected DEMs and optional MeanderPy and PyVista workflows.
 
-After editing the canonical SKILL.md, references, scripts, atlas, site or brand assets, run the builder again. It verifies the old generated tree against its recorded hashes before replacing it. Changes made inside the generated tree cause a conflict so they can be moved back to the source. `python -B scripts/build_plugin.py --check` detects stale outputs.
+After editing the canonical skill, run the builder again. The guide illustrates choices for the conversation. To update its artwork or browser views, run these commands from the source repository:
+
+```sh
+node interactive-workflow/build_standalone.cjs
+python -B scripts/build_representation_cards.py
+python -B scripts/build_interactive_chat.py interactive-workflow/chat-preview.html
+python -B scripts/build_plugin.py
+```
+
+The builder checks the sources of both browser views and the recorded hashes of the previously generated package. Edits inside the generated package cause a conflict so they can be moved back to the canonical source. `python -B scripts/build_plugin.py --check` checks the generated payload and archives.
 
 Package tests and archive readback establish the files and entry points. Installation and image generation in each target host need a host session. The report at `artifacts/build-report.json` records those outcomes.
 

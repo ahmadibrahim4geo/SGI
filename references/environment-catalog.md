@@ -1,5 +1,7 @@
 # Scene/phenomenon menus — SELECT, DO NOT DUMP
 
+For whole-environment requests, use `adaptive-drawing-dialogue.md` to research the relevant setting and select compatible primary, supporting and optional features. Check neighboring effects and distinguish time stages or incompatible alternatives. The existing panoramic environments supply visual technique through `illustration-style-system.md`; their pictured object lists and camera positions are not compulsory.
+
 These are optional brainstorming examples, not an exhaustive subject list or a required classification step. The user may request other subjects or combinations. If a product image helps illustrate a drawing attribute, consult `../assets/style-examples/manifest.md` and `learning-from-product-examples.md`; no matching image is required.
 
 For any topic, use `references/phenomenon-research.md` if morphology or adjacency is uncertain. Select phenomena fitting scene scale, climate and the user's brief. A wide image can show multiple zones, but never indiscriminately insert every item.

@@ -43,6 +43,7 @@ These are behavioral/image-evaluation cases. They are **NOT RUN** until an actua
 | VI-10 | Higher/lower camera on the same scene | Perspective and depth effects apply coherently to the scene as a whole; changes in visibility are plausible, not independent object rearrangements |
 | VI-11 | Sea foreground but no established scene frame | Does not pass camera origin/gaze merely because blue water occupies the bottom; resolves missing reference or records the claim as unverified |
 | VI-12 | Required submerged/internal feature | Uses an explicitly agreed explanatory treatment if needed; does not assume camera rotation removes water/rock occlusion |
+| VI-13 | North–south valley from its west flank, looking east | River runs across the frame with upstream left and downstream right. West bank in front and east-bank cliffs across the river provide the depth cue. A different crop of an upstream view fails. |
 
 ## Small initial evaluation
 

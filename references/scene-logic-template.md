@@ -18,7 +18,9 @@ VIEWPOINT EDIT, IF ANY: [selected base identity/measured size; operation; camera
                         frame/source; relative change vs target pose; requested vs sent settings]
 PRESERVE / VISIBILITY: [fixed scene entity IDs/links; only explicitly required visible parts;
                        expected blockers and actual visible/partly occluded/not visible/uncertain]
-VISUAL STYLE: [house style; selected 2D or modeled treatment]
+VISUAL STYLE: [profile ID; requested realism level or default 60%; selected 2D or modeled treatment]
+PALETTE / DETAIL BUDGET: [colors; primary diagnostics, supporting features and quiet context; final viewing scale]
+ENVIRONMENT SELECTION: [required, supporting, optional; incompatible alternatives and schematic transitions]
 EDIT CONTRACT: [ADD / DELETE / EDIT / LOCK / NO LABEL / SIZE]
 MAP INPUT, IF ANY: [base/style roles; panels; projection status; see map-edit-contract-template.md]
 CONTEXT / TIME: [climate, season, ordinary vs flood/disaster, schematic assumptions]
@@ -36,6 +38,7 @@ SPATIAL CHECK: [upstream/downstream; high/low; shore/shelf/slope; near/far;
 VISIBLE DIAGNOSTIC, IF NEEDED: [feature and location in the requested view;
   what stays in place across a section or sequence; observation on the finished image]
 NEIGHBOR INTERACTIONS: [deposition, erosion, merging, drainage, plants, risks]
+ADDITION EFFECTS: [new feature; affected upstream/downstream, material/ecology/infrastructure links; time/state; protected elements]
 HUMAN-SITING CHECK: [opportunity, infrastructure, access, constraints, hazard]
 CONNECTION CHECK: [all required endpoints and transitions visible]
 VISUAL CHECK: [feature scale, clean illustration, no photoreal, no text]

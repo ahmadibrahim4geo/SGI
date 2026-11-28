@@ -1,5 +1,53 @@
 # Changelog
 
+## 0.14.0 — 2026-11-28
+
+- Made conversation the drawing workflow. The HTML and conversation fragment are visual guides with an illustrative island camera.
+- Synchronized the plan map, camera cone and approximate perspective or cutaway preview and added a plain-language example for the agent.
+- Kept eight representations and gave each its own landform example. Retired the cross-section and exploded-view options.
+- Added verified development requirements and a GitHub workflow for the tests and downloadable plugin builds. README files use English and the Arabic usage guide has its own page.
+
+## 0.13.2 — 2026-11-28
+
+- Applied every reference-valley representation to the original source plate. The original panorama shows the plate artwork and the same colors, river and landmarks carry into the other modes.
+- Moved camera and output controls out of the gallery sidebar. The style and representation sections now use the full workspace width.
+
+## 0.13.1 — 2026-11-28
+
+- Added direct navigation to the compass and kept its settings accessible while comparing scientific representations.
+- Opened Scene Studio on a teaching reconstruction of the reference valley. The representation cards and preview share its terrain and landmarks, or use the current scene’s own elevation grid.
+- Matched the style and representation card grids and compacted the artistic preview panel.
+
+## 0.13.0 — 2026-11-28
+
+- Added ten illustrated representation cards to Scene Studio and the chat preview.
+- Added GeoJSON, zipped Shapefile, GeoPackage and GeoTIFF input in Studio, with a local GDAL reader for native previews.
+- Added project-folder and File Geodatabase intake for local agents. Source roles, layer names and preview metadata travel with the drawing request.
+
+## 0.12.0 — 2026-11-27
+
+- Replaced the demo's default terrain with an explorable miniature island. Twenty-six stops cover glacial, volcanic, karst, forest, dune, coastal, marine and weather features.
+- Added separate terrain-detail, wave and weather controls, a wider preview, named stops within map-cone range and an aerial overview.
+- Connected the same elevation surface to the nine scientific representations. Process examples now follow the target for six additional landform processes. Preserved older synthetic revisions and the user-elevation path.
+
+## 0.11.0 — 2026-11-27
+
+- Made source and edit locks the first decision in the agent flow. Lab settings remain preview preferences for another subject. Protected sheet and style-only handoffs preserve the supplied view and geometry.
+- Added nine style profiles with generation instructions and authored previews. Added exploded view, shaded relief and annotated panorama while retaining the existing modes and examples.
+- Improved the island seafloor, made the landscape layers observable in the previews, and aligned the map, preview and settings across viewport sizes.
+
+## 0.10.0 — 2026-11-27
+
+- Added an island lab from mountain peaks to bathymetry. Open six scientific representations from the main index, combine a supporting plan or section, and preview each with the current style family and realism setting.
+- Packaged the conversation controls and the required agent dialogue. Supported conversation hosts can return the approved scene to the agent. Local and guide-based paths remain available across other hosts.
+
+## 0.9.0 — 2026-11-26
+- Integrated five illustration directions with Arabic/English aliases, ten descriptive realism levels and a balanced 60% default for unqualified realistic requests.
+- Published fourteen additional ChatGPT style examples in the main bilingual showcase with filters, comparison selectors and accessible previews.
+- Established the existing panoramas as the drawing foundation and documented the naturalistic hybrid, its actual prompts and known trial limitations.
+- Extended adaptive intake for subject, dimensions, palette and detail priorities, whole-environment research and the effects of neighboring additions.
+- Added agent metadata and bundled all compact style examples and instructions in the skill/plugin packages.
+
 ## 0.8.0 — 2026-11-26
 - Made the HTML source and default showcase English while retaining the Arabic toggle and explicit Arabic URLs.
 - Recorded the author's platform attribution for 25 ChatGPT gallery examples and three Gemini meander trials, and added image credits in cards and the gallery viewer. The artwork registry also identifies the atlas's generated plates and code-based construction guides.

@@ -25,6 +25,8 @@ Distinguish:
 
 Before rendering a view change, apply the **scene reference → camera → coherent view and occlusion** procedure in `camera-and-framing.md`. Recover the existing layout, then resolve the camera in that layout; do not design a replacement layout. A generic "from the sea" instruction is insufficient if the relevant side or target remains materially ambiguous.
 
+For a directional change, record where the observer stands relative to the aim. A request to view a north–south valley from the west places the observer west of it with a 90° gaze toward the east and an unchanged aim. The north/upstream reach projects on the left, the south/downstream reach on the right, the west bank is near and the east bank is far. An explicit scene orientation given by the user can define this frame for an unreferenced drawing. Keep the frame conceptual if the source has no measured coordinates.
+
 Zooming out can make a bounded scene smaller within its canvas; it never expands the ground domain or overrides "no new features." In an open scene, surrounding context must still follow the user's content constraints. Do not invent geography to fill a frame.
 
 ## Preserve the scene's meaning
@@ -68,6 +70,10 @@ OBSERVED: [saved output identity/dimensions; visibility changes; checks; uncerta
 
 For a camera comparison, start each candidate from the same selected source and contract. Do not repeatedly transform an increasingly altered candidate. A deliberately selected later revision can become the source for a later task.
 
+Before a substantial move, inspect the actual source at readable size. Trace each critical connection in sequence and record visible anchors in source pixels. For a valley, trace the headwater notch → channel → individual bends → downstream reach. Identify the upstream mountain group, inner bars and outer banks, the hillside each outcrop belongs to and which bank contains the vegetation groups and boulder. Record requested upstream/downstream coverage and which source relationships are observed or inferred.
+
+Project that shared layout at the new pose using registered data when available. For a single image, reconstruct a conceptual plan or equivalent relational sketch from the source anchors before preparing the new image guide. Use landmark IDs in both views. Keep uphill relief at the headwaters and connect it to the channel origin. Model outcrops as exposures of their existing slope with bedding continuity; avoid isolated replacement blocks. Frame the full requested scene, including source and reaches that would otherwise fall outside a narrower transverse crop. Provide the new projection for composition and the actual source for scene identity and style. Revealed surfaces are inferred when one view leaves them hidden.
+
 Carry source identity, requested change, semantic preservation and scope into the edit prompt. A useful prompt structure is:
 
 ```text
@@ -82,6 +88,8 @@ Ensure [explicitly required visible parts] are shown; other entities follow the 
 ```
 
 Inspect the actual output with the five gates in `quality-checklist.md`: requested direction/framing, scene identities and connections, visibility, house style, domain/locks and saved dimensions. A final size mismatch is a delivery failure; use supported export operations or identify the result as a draft. No stretching, protected-feature crop or unrequested border can conceal it. Pixel equality can check registered locked regions; it cannot establish geometric preservation after a new viewpoint.
+
+Review the requested camera and the shared scene independently. A transverse river confirms framing only. Follow it from the actual upstream notch under the mountains through the same bends, bars and terrain into the downstream reach. Account for each landmark as visible or naturally occluded with a concrete blocker. Reject unexplained loss, unrelated rock shapes and changed positions or connections. Record the source inventory, spatial relationships and coverage before attaching a candidate as the current rendition. Keep failed or unresolved candidates separate. See the [valley anchors](valley-viewpoint-anchors.json) and run `python -B scripts/render_valley_viewpoint.py <output-folder>` with NumPy, Matplotlib and Pillow for a reproducible conceptual example.
 
 Preserve the source and keep candidates distinct. Report requested versus sent settings, observed changes and uncertainty as useful. If fidelity remains unsupported, do not describe the result as a faithful 3D rotation or claim that all hidden geometry survived.
 

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "classic-cartoon",
+    "label": "Classic Cartoon",
+    "realism_level": null,
+    "visual": "Clean classic educational cartoon. Strong smooth dark-brown outer contours, simple rounded rock and foliage masses, flat but natural ochre/green/teal material fills, one decisive shadow shape per object. Preserve the actual shape and process of every landform.",
+    "file": "models/classic-cartoon.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d84a54f05b4a696cfd850860940a78cc7df06b6ed05fd0e4166a634776836146"
+  },
+  {
+    "id": "japanese-anime",
+    "label": "Japanese Anime",
+    "realism_level": null,
+    "visual": "A hand-painted Japanese anime landscape background for an educational film. Delicate colored contour accents, luminous painted sky, clean two-to-three-step cel shading on rocks, clustered painted foliage, restrained highlights on water. Keep material colors, the direction of sunlight and all landforms inherited. No characters, fantastical terrain, speed lines or decorative sparkles.",
+    "file": "models/japanese-anime.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6250fb42f55c2e2c5770018a67cc8ac7d7d180ca720def73a446bd549c07a20b"
+  },
+  {
+    "id": "realism-10",
+    "label": "Adjustable Realism - 10%",
+    "realism_level": 10,
+    "visual": "Extreme diagrammatic simplification. Terrain uses broad untextured shapes, each material has one flat base tone, smooth water is solid muted teal, vegetation uses single canopy silhouettes. Continuous medium-weight colored outlines; almost no form shadow, only a simple plane separation. Keep all diagnostic terrain geometry.",
+    "file": "models/realism-10.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "2366fa2032f322edb2d47a7bf87ee8e8c5d4f7d11edf3a3b3de4d4bde52a1d04"
+  },
+  {
+    "id": "realism-20",
+    "label": "Adjustable Realism - 20%",
+    "realism_level": 20,
+    "visual": "Simple drawn geography. The same broad silhouettes gain a second flat tone per material and a single compact shadow wedge on each landform. Rivers have one narrow bank highlight, plants have two canopy lobes. Colored outlines are slightly thinner than a basic flat diagram. No fine texture.",
+    "file": "models/realism-20.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "47224eb080d4b9018b806d915aa8f1bc14490a21caa0faef35bb506091a90e2b"
+  },
+  {
+    "id": "realism-30",
+    "label": "Adjustable Realism - 30%",
+    "realism_level": 30,
+    "visual": "Simplified modeled illustration. Three distinct tones per material, rounded rock planes, first soft gradients on large slopes. Keep thin visible colored outlines. Add only large gravel groups on the same bars and three clearly separated masses within existing tree crowns. Water has a quiet tonal edge band, no new ripples or foam.",
+    "file": "models/realism-30.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "77d5d4aa65a69de82cf6fb6c3290826080d22df33bacdd3acec9980788b2498f"
+  },
+  {
+    "id": "realism-40",
+    "label": "Adjustable Realism - 40%",
+    "realism_level": 40,
+    "visual": "Moderately stylized educational painting. Four to five tonal steps become broad blended gradients on terrain, cast shadows are soft-edged but aligned with the same sun. Fine colored contours remain visible along rocks and plants. Existing strata gain sparse large joint marks, existing trees gain medium branch clusters, water gains a few broad reflected color streaks.",
+    "file": "models/realism-40.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1689b7a59da99c3d81ee9fc8fef3892b7248b6c38c1ae77d77330e54ebd495a5"
+  },
+  {
+    "id": "realism-50",
+    "label": "Adjustable Realism - 50%",
+    "realism_level": 50,
+    "visual": "Balanced stylized natural-history illustration, close to the current SGI semi-realistic style. Smooth continuous broad-slope shading, individually readable rock facets and bedding contacts, localized sand/gravel texture on existing bars, several leaf clusters on the existing canopies, subtle water depth gradients. Fine broken outlines instead of continuous outlines. Clearly painted surfaces.",
+    "file": "models/realism-50.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "247f2c27f65c3656bc7592c2c5894f468f12b853462e7ed9698cc19fb8a0a41a"
+  },
+  {
+    "id": "realism-60",
+    "label": "Adjustable Realism - 60%",
+    "realism_level": 60,
+    "visual": "Naturalistic but clean scientific painting. Finer rock facets and subordinate cracks within the existing formations, modest soil granulation and irregular grass clumps inside existing vegetation footprints, fine branch subdivisions, small controlled ripples on existing water. Mostly tonal edges, only occasional colored drawing accents. More detailed than the mid-level illustration, with painted texture still obvious.",
+    "file": "models/realism-60.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "febb699211a5c494ae9acc950c0e41d9d3f0a03e595136b798ada3536995c59a"
+  },
+  {
+    "id": "realism-70",
+    "label": "Adjustable Realism - 70%",
+    "realism_level": 70,
+    "visual": "Detailed natural-history plate. Show fine bedding-surface weathering on the same beds, smaller rock joints nested inside earlier facets, pebbles differentiated by size within the same sand bars, individual leaf groups and a few visible branches within the same trees. Water ripples and reflected sky have locally varied width. Thin drawing contours nearly disappear into tonal edges; all fine textures remain authored brushwork.",
+    "file": "models/realism-70.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3dea807d6899f6010da65e1c407b414b31eec9b36057ce952fcee4f65bcafe24"
+  },
+  {
+    "id": "realism-80",
+    "label": "Adjustable Realism - 80%",
+    "realism_level": 80,
+    "visual": "Highly naturalistic scientific illustration. Resolve layered mineral and weathering variation, edge-rounded gravel and finer soil transitions, individual tufts and small leaves within existing plant silhouettes. Use subtle reflected light and finer transitions on shaded rock planes, inherited shadow footprints and the same sun. Detailed water reflections of the same landscape without concealing the bank contacts. Almost entirely tonal boundaries. Still visibly painted, no camera artifacts.",
+    "file": "models/realism-80.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d855bc254dcdff6ba93dd1667daaffe0cc58f0a1bc7462584255f71330cf3096"
+  },
+  {
+    "id": "realism-90",
+    "label": "Adjustable Realism - 90%",
+    "realism_level": 90,
+    "visual": "Very highly resolved scientific painting. Add carefully selected very fine mineral flecks, grain/pebble differences, small erosion grooves inside already present rock surfaces, fine leaf/stem articulation, fine water ripple/reflection variation with believable wet/dry banks. Nuanced bounce light and smooth micro-shading inside fixed shadow boundaries, extremely sparse fine edge strokes. Avoid photographic grain, lens effects and new landform detail that changes scientific geometry.",
+    "file": "models/realism-90.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "72ab6b3bba9ded3844acb6dd26879be66709278ab89e5897386c67d914897c8a"
+  },
+  {
+    "id": "realism-100",
+    "label": "Adjustable Realism - 100%",
+    "realism_level": 100,
+    "visual": "Maximum naturalism in an authored scientific illustration. Fully resolved coherent rock material and lithologic microtexture, rounded sediment grains of varied size in existing deposits, precise visible leaf clusters and fine stems inside the same vegetation footprints, richly resolved water ripple and reflection painting. Continuous subtle light transitions and material response, no drawn perimeter outlines. Preserve a visible fine painted surface and clear explanatory bank/bedding boundaries. A painstaking natural-history painting, no photograph, photographic noise, bokeh or lens flare.",
+    "file": "models/realism-100.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "96774587ae00aecd1d5519370ec974513b99c93a17c43cc6724dbf65bb96ab5e"
+  }
+]

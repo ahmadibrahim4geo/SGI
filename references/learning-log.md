@@ -100,3 +100,11 @@ For the wadi example, trace the dry channel on both sides of the road opening. F
 - **REQUIRES TESTING**: future actual image editor's ability to preserve unmarked pixels and dimensions; tool quality may vary.
 
 Do not add a hard global rule merely because an exploratory generated example contained a specific volcano, storm, reef, pipeline or mountain.
+
+## v0.9.0 — panoramic foundation and style system (2026-11-26)
+
+- **AUTHOR APPROVAL:** integrate panoramic, hybrid, classic cartoon, Japanese anime and realism profiles, all fourteen selected style examples, adaptive intake and environment-neighbor research in the skill and main showcase.
+- **FOUNDATION:** existing panoramic environments supply material color, volume, fine edges and selective detail. World-map treatment remains governed by the separate map/GIS workflow.
+- **DEFAULT DECISION:** an unqualified realistic request starts at the balanced 60% profile. This is an editorial choice, not a calibrated optimum. Explicit levels take priority.
+- **OBSERVED / SELF_REVIEW:** lower realism steps were distinct; upper steps were close; revised 90% improved texture but 90→100 ordering remains uncertain. Anime separation was modest. Main river relationships remained visually coherent, while exact geometry preservation was partial.
+- **HYBRID:** one generated valley retained the panoramic identity with selective naturalistic materials. Generalization to another environment remains untested. The earlier experiment retains actual prompts and unsuccessful attempts.

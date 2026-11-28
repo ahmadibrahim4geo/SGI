@@ -1,0 +1,13 @@
+{
+  "id": "realism-30",
+  "label": "Adjustable Realism - 30%",
+  "source": "experiments/style-realism-2026-11-26/models/classic-cartoon.png",
+  "prompt_file": "prompts.json",
+  "tool": "image_gen",
+  "model_id": "not_exposed",
+  "generated_on": "2026-11-26",
+  "file": "models/realism-30.png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "77d5d4aa65a69de82cf6fb6c3290826080d22df33bacdd3acec9980788b2498f"
+}

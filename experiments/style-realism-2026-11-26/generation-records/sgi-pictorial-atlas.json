@@ -1,0 +1,18 @@
+{
+  "id": "sgi-pictorial-atlas",
+  "tool": "image_gen",
+  "interface": "ChatGPT image generation tool",
+  "model_id": "not_exposed",
+  "seed": "not_exposed",
+  "generated_on": "2026-11-26",
+  "file": "supplement/sgi-pictorial-atlas.png",
+  "prompt_file": "supplement/sgi-atlas-prompt.json",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "9e1de339df7c05086500b90d10bbd21e8774fcc0ad9009b5f41a4b94a95aa358",
+  "geometry_reference": "models/classic-cartoon.png",
+  "foundation_reference_original": "assets/gallery/mountain-environment.webp",
+  "foundation_reference_packaged": "reference-audit/mountain-style-reference.webp",
+  "review_mode": "SELF_REVIEW",
+  "approval": "pending"
+}

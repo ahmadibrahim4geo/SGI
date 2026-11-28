@@ -1,0 +1,116 @@
+{
+  "status": "VERIFIED",
+  "review_mode": "SELF_REVIEW",
+  "method": "Playwright controlling installed Chrome, local file viewer",
+  "checked_at": "2026-11-26T20:32:01.144Z",
+  "primary_cards": 12,
+  "decoded_images": [
+    {
+      "src": "comparison-preview.webp",
+      "width": 1600,
+      "height": 979
+    },
+    {
+      "src": "models/realism-10.png",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "src": "models/realism-100.png",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "src": "review/classic-cartoon.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/japanese-anime.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-10.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-20.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-30.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-40.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-50.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-60.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-70.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-80.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-90.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/realism-100.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "supplement/hybrid-comparison.webp",
+      "width": 1800,
+      "height": 491
+    },
+    {
+      "src": "review/sgi-pictorial-atlas.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "src": "review/sgi-hybrid-illustration.webp",
+      "width": 720,
+      "height": 480
+    }
+  ],
+  "local_links_checked": 25,
+  "compare_selection": "realism-40",
+  "keyboard_dialog_open_close_focus_return": "passed",
+  "close_button": "passed",
+  "responsive_layouts": [
+    {
+      "viewport": 1280,
+      "document": 1280,
+      "direction": "rtl"
+    },
+    {
+      "viewport": 390,
+      "document": 390,
+      "direction": "rtl"
+    }
+  ],
+  "page_errors": []
+}

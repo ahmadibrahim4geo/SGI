@@ -1,5 +1,11 @@
 # Continuation guide for the second development agent
 
+## v0.9.0 style and adaptive intake entry points
+
+Read `adaptive-drawing-dialogue.md`, `illustration-style-system.md` and `styles/registry.json` for the approved panoramic foundation, hybrid, classic cartoon, Japanese anime and realism profiles. Ask only unresolved consequential questions about the phenomenon/environment, dimensions, presentation/view, palette and detail priorities. The unqualified realistic default is 60%; explicit levels take priority. The existing panoramic family remains the house foundation. Whole-environment requests require evidence-based selection and neighbor-effect checks; maps retain their separate GIS/preservation contract.
+
+The main index presents fourteen additional ChatGPT style models beside the original 28-work environment/trial gallery. Compact style images are bundled in the skill/plugin. The earlier twelve-model trial has partial upper-level calibration, partial exact geometry and modest anime separation. The hybrid has been reviewed on one valley. Do not turn documentation integration into a claim that these scientific or visual limits were solved.
+
 ## Extension philosophy
 This skill is a **router + small focused scientific/visual references**, not a monolithic prompt and not a stand-alone generator. Keep `SKILL.md` compact and route to topic-specific references. External agents can add new phenomenon cards, automated tests, data-provider workflows, graphic pipelines and user-approved examples without rewriting style constraints.
 

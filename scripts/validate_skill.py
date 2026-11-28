@@ -10,7 +10,23 @@ import re
 import sys
 
 REQUIRED = [
-    "SKILL.md", "README_AR.md", "references/visual-style.md",
+    "interactive-workflow/index.html", "interactive-workflow/scene.mjs",
+    "interactive-workflow/camera-model.mjs", "interactive-workflow/terrain.mjs", "interactive-workflow/reference-valley.mjs",
+    "interactive-workflow/island-world.mjs", "interactive-workflow/island-detail.mjs", "interactive-workflow/palette.mjs",
+    "interactive-workflow/scene.css", "interactive-workflow/stage.css",
+    "interactive-workflow/build_standalone.cjs",
+    "interactive-workflow/scene.bundle.js", "interactive-workflow/scene-brief.mjs",
+    "interactive-workflow/scene-request.mjs", "interactive-workflow/scene-session.mjs",
+    "interactive-workflow/representation.mjs", "interactive-workflow/chat-preview.html", "agents/drawing-dialogue.md",
+    "interactive-workflow/scene.schema.json", "interactive-workflow/chat.css",
+    "scripts/build_interactive_chat.py", "scripts/inspect_scene_gis.py", "scripts/prepare_scene_dem.py",
+    "scripts/import_scene_gis.py",
+    "references/interactive-workflow.md",
+    "references/illustration-style-system.md", "references/adaptive-drawing-dialogue.md",
+    "references/styles/registry.json", "references/styles/trial-review.md", "references/styles/trial-prompts.json",
+    "scripts/resolve_illustration_style.py", "web/styles.js", "agents/openai.yaml",
+    "SKILL.md", "README.md", "GUIDE_AR.md", "requirements.txt", "requirements-terrain.txt",
+    "references/visual-style.md",
     "references/reference-library.md", "references/phenomenon-research.md",
     "references/data-and-terrain.md", "references/composition-and-scale.md",
     "references/causal-spatial-reasoning.md", "references/scene-logic-template.md",
@@ -235,6 +251,44 @@ def profile_asset_problems(root, profile):
     return problems
 
 
+def validate_styles(root):
+    """Read back every selected compact style image in full and portable packages."""
+    try:
+        from PIL import Image
+        registry = json.loads((root / "references/styles/registry.json").read_text(encoding="utf-8"))
+        examples = registry["examples"]
+        if len(registry["levels"]) != 10 or len(examples) != 23:
+            raise ValueError("Expected 23 valley style examples and ten realism profiles")
+        if registry["defaults"]["realism_level"] != 60:
+            raise ValueError("Realism default differs from the reviewed 60% profile")
+        profiles = [item["id"] for item in registry["profiles"]]
+        if set(profiles) != {item["style_id"] for item in examples}:
+            raise ValueError("Every style profile needs a valley example")
+        if profiles[profiles.index("japanese-anime") + 1] != "cartoon-3d":
+            raise ValueError("3D Cartoon must directly follow Japanese Anime")
+        if any("lab-previews/" in item["image"] for item in examples):
+            raise ValueError("Style selection uses valley images only")
+        seen = set()
+        for item in examples:
+            if item["id"] in seen:
+                raise ValueError("Duplicate style example ID")
+            seen.add(item["id"])
+            for field in ("image", "thumbnail"):
+                path = root / item[field]
+                if path.is_symlink() or not path.resolve().is_relative_to(root.resolve() / "references/styles"):
+                    raise ValueError("Unsafe style image path")
+                with Image.open(path) as picture:
+                    picture.verify()
+            if _sha256(root / item["image"]) != item["sha256"]:
+                raise ValueError(f"Style image hash mismatch: {item['id']}")
+        for name in ("comparison.webp", "hybrid-comparison.webp"):
+            with Image.open(root / "references/styles" / name) as picture:
+                picture.verify()
+    except (ImportError, OSError, ValueError, KeyError, TypeError) as exc:
+        return [f"Style system validation failed: {exc}"]
+    return []
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
@@ -243,6 +297,7 @@ def main():
     args = parser.parse_args()
     root = args.root.resolve()
     problems = [f"Missing required file: {file}" for file in REQUIRED if not (root / file).is_file()]
+    problems.extend(validate_styles(root))
     entry = root / "SKILL.md"
     if entry.is_file():
         body = entry.read_text(encoding="utf-8")

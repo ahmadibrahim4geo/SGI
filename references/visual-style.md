@@ -1,4 +1,7 @@
-# Signature visual language — prioritize this over GIS realism
+# Signature visual language and selectable illustration profiles
+
+## Profile selection
+Use `illustration-style-system.md` and `styles/registry.json` for the selected style. The existing panoramic environments establish the house foundation. The default direction below describes that panoramic family and its selective naturalistic hybrid. Classic Cartoon explicitly permits simplified contours and grouped shadows; Japanese Anime uses its own environmental painting treatment. Those profile choices override the default contour/shadow preferences below while preserving scientific and scene constraints. Adjustable Realism defaults to 60% when no level is given, and honors an explicit 10–100% level. All remain scientific illustration, including 100%, unless photography is explicitly requested.
 
 ## Desired style
 The target is **semi-realistic stylized scientific geographical illustration**: deliberately crafted, colorful, volumetrically modeled, precise and inviting—feeling **cartoon-clean yet tangible and lifelike rather than flat comic cel-shading**. It is **not** a thick-black-outline comic book, flat vector sticker, photograph, photomontage, screenshot or hyperreal 3D game render.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Geomorphology Illustration"
+  short_description: "Illustrate landforms with science and style control"
+  default_prompt: "Use $scientific-geomorphology-illustration in this conversation. Ask about the subject, useful camera choices, style and representation. Show the visual guide when helpful, then inspect my attachments or the local project data path I specify and carry the confirmed choices into my drawing."

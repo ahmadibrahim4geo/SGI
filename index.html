@@ -12,15 +12,16 @@
       }
     } catch {}
   </script>
-  <meta name="description" content="Scientific Geomorphology Illustration skill (v0.8.0): create new scenes, edit locked maps, or change the camera of the same scene, backed by an illustrated atlas, causal reasoning, and 5-gate QA.">
+  <meta name="description" content="Scientific Geomorphology Illustration skill (v0.14.0): explore the island camera and compare illustrated choices for the conversation.">
   <meta name="theme-color" content="#082730">
-  <title>Scientific Geomorphology Illustration | SGI v0.8.0</title>
+  <title>Scientific Geomorphology Illustration | SGI v0.14.0</title>
   <link rel="icon" href="assets/branding/sgi-icon.ico" sizes="any">
   <link rel="icon" type="image/png" href="assets/branding/sgi-icon-64.png" sizes="64x64">
   <link rel="apple-touch-icon" href="assets/branding/sgi-icon-256.png">
-  <link rel="stylesheet" href="web/site.css?v=0.8.0">
-  <script src="web/i18n.js?v=0.8.0" defer></script>
-  <script src="web/site.js?v=0.8.0" defer></script>
+  <link rel="stylesheet" href="web/site.css?v=0.11.0">
+  <script src="web/i18n.js?v=0.11.0" defer></script>
+  <script src="web/site.js?v=0.9.0" defer></script>
+  <script src="web/styles.js?v=0.9.0" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,15 +30,17 @@
       <a class="brand" href="#top" aria-label="Scientific Geomorphology Illustration — home">
         <img src="assets/branding/sgi-logo-384.png" srcset="assets/branding/sgi-logo-384.png 1x, assets/branding/sgi-logo.png 2x" width="72" height="48" alt="">
         <span class="brand-text">
-          <strong><span>Scientific Geomorphology</span> <span class="brand-gold">Illustration</span> <span class="version-pill" dir="ltr">v0.8.0</span></strong>
+          <strong><span>Scientific Geomorphology</span> <span class="brand-gold">Illustration</span> <span class="version-pill" dir="ltr">v0.14.0</span></strong>
           <small>By Ahmad Ibrahim</small>
         </span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#operations">Operations</a>
+        <a href="interactive-workflow/index.html">Visual guide</a>
         <a href="#atlas">Drawing Atlas</a>
         <a href="#experiment">Skill trials</a>
-        <a href="#gallery">Gallery</a>
+        <a href="#styles">Drawing styles</a>
+          <a href="#gallery">Gallery</a>
         <a href="#start" class="nav-action">Use the skill <span aria-hidden="true">↗</span></a>
         <div class="nav-controls">
           <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" hidden>
@@ -60,12 +63,12 @@
     <section class="hero section-contours" id="top" aria-labelledby="hero-title">
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span> Version 0.8.0 · Where science meets illustration</p>
+          <p class="eyebrow"><span></span> Version 0.14.0</p>
           <h1 id="hero-title">Your idea,<br>clearly <em>illustrated.</em></h1>
           <p class="hero-intro">Create a new scene, edit an existing map while protecting its elements, or change the camera to view the same scene from another angle—guided by causal geomorphology, an illustrated atlas, and renderer size preflight.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#operations">Choose your task <span class="dir-arrow" data-ar="↙" data-en="↘" aria-hidden="true">↘</span></a>
-            <a class="text-link" href="#atlas">Explore atlas &amp; gallery <span class="dir-arrow" data-ar="←" data-en="→" aria-hidden="true">→</span></a>
+            <a class="text-link" href="#scene-lab">Explore the drawing guide <span class="dir-arrow" data-ar="←" data-en="→" aria-hidden="true">→</span></a>
           </div>
           <div class="hero-facts" aria-label="The skill at a glance">
             <span><strong>3</strong> distinct operations</span>
@@ -143,6 +146,7 @@
           <h2 id="camera-title">The camera moves.<br><em>The place remains.</em></h2>
           <p>Plan the shot from the scene's spatial reference and camera position, then inspect the actual rendered output for coherent perspective and relationships.</p>
           <a class="text-link" href="references/viewpoint-reframing.md">Viewpoint workflow <span class="dir-arrow" data-ar="←" data-en="→" aria-hidden="true">→</span></a>
+          <p><a class="text-link" href="#scene-lab">Explore the island lab <span class="dir-arrow" data-ar="←" data-en="→" aria-hidden="true">→</span></a></p>
         </div>
         <div class="camera-steps">
           <article>
@@ -172,6 +176,24 @@
           <p>If your reference places the sea south of the land, a camera offshore south of the coast looks north toward land. Water at the bottom edge alone does not verify that view without checking occlusion and direction.</p>
         </div>
       </div>
+    </section>
+
+    <section class="shell section-space" id="scene-lab" aria-labelledby="scene-lab-title">
+      <div class="section-heading">
+        <h2 id="scene-lab-title">Camera and representation examples</h2>
+        <p>Try the camera on the island and compare eight forms illustrated by different landforms. Discuss your actual scene with the agent in chat.</p>
+        <a class="button button-primary" href="interactive-workflow/index.html">Open the visual guide <span class="dir-arrow" data-ar="←" data-en="→" aria-hidden="true">→</span></a>
+      </div>
+      <ul class="scene-lab-links" aria-label="Scientific representations">
+        <li><a href="interactive-workflow/index.html#example-scientific-2d">Standard scientific drawing (2D)</a></li>
+        <li><a href="interactive-workflow/index.html#example-panorama">Panorama</a></li>
+        <li><a href="interactive-workflow/index.html#example-plan-view">Plan view</a></li>
+        <li><a href="interactive-workflow/index.html#example-block-diagram">Block diagram</a></li>
+        <li><a href="interactive-workflow/index.html#example-cutaway">Cutaway</a></li>
+        <li><a href="interactive-workflow/index.html#example-process-sequence">Process sequence</a></li>
+        <li><a href="interactive-workflow/index.html#example-shaded-relief">Shaded relief</a></li>
+        <li><a href="interactive-workflow/index.html#example-annotated-panorama">Annotated panorama</a></li>
+      </ul>
     </section>
 
     <section class="paths-section section-space shell" id="paths" aria-labelledby="paths-title">
@@ -258,7 +280,7 @@
       <div class="shell">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">New in v0.8.0 <span class="section-number">05 /</span></p>
+            <p class="eyebrow">New in v0.9.0 <span class="section-number">05 /</span></p>
             <h2 id="atlas-title">Drawing Atlas<br><em>and terrain geometry.</em></h2>
           </div>
           <p class="section-summary">Prebuilt teaching plates included in both full and lightweight packages to anchor wind-relative dune geometry, plan-section registration, and meander cutoff stages.</p>
@@ -482,6 +504,89 @@
         </div>
       </div>
     </section>
+
+<!-- style-system:start -->
+    <section class="section-space style-section" id="styles" aria-labelledby="styles-title"><div class="shell">
+      <div class="section-heading"><div><p class="eyebrow">Illustration Style &amp; Realism Control System</p><h2 id="styles-title">One valley. <em>Every drawing style.</em></h2></div><p class="section-summary">Compare each drawing style on the same river valley and camera view.</p></div>
+      <div class="style-intro"><div><h3>Panoramic identity, refined natural materials</h3><p>The hybrid retains our drawn volume and rich material colors, adding selective detail to rock, water and foliage. Style references supply visual technique; the subject and camera follow your brief.</p><p><strong>Realistic default: 60%.</strong> A balanced starting profile for scientific readability. Explicit levels take priority; 100% remains an illustration.</p></div><div><h3>Build the environment around your purpose</h3><p>The agent clarifies the phenomenon, dimensions, view, palette and detail priorities. Whole environments are researched as connected systems; neighboring additions are checked for their natural effects.</p><p>Maps retain their own GIS, projection, extent and preservation requirements.</p></div></div>
+      <a href="references/styles/hybrid-comparison.webp"><img class="style-board" src="references/styles/hybrid-comparison.webp" width="1800" height="491" loading="lazy" alt="Panoramic atlas, realism 60% and hybrid compared on the same valley"></a>
+      <details class="style-evidence"><summary>What the visual trial established</summary><p>The original style study compared fourteen examples. Lower realism steps are distinct and upper levels are close. The nine added styles were also applied to the reference valley.</p><p>Percentages describe prompt profiles, not calibrated renderer settings. Scientific correctness is reviewed separately from visual realism.</p><a href="references/styles/trial-review.md">Read the trial findings and source record</a> · <a href="references/illustration-style-system.md">Style instructions</a></details>
+      <h3>Compare two treatments</h3><div class="style-comparison">
+        <figure><label for="style-left">First treatment</label><select id="style-left"><option value="sgi-pictorial-atlas">SGI Panoramic Atlas</option><option value="sgi-hybrid-illustration">SGI Hybrid Illustration</option><option value="classic-cartoon">Classic Cartoon</option><option value="japanese-anime">Japanese Anime</option><option value="cartoon-3d">3D Cartoon</option><option value="realism-10">Adjustable Realism - 10%</option><option value="realism-20">Adjustable Realism - 20%</option><option value="realism-30">Adjustable Realism - 30%</option><option value="realism-40">Adjustable Realism - 40%</option><option value="realism-50">Adjustable Realism - 50%</option><option value="realism-60">Adjustable Realism - 60%</option><option value="realism-70">Adjustable Realism - 70%</option><option value="realism-80">Adjustable Realism - 80%</option><option value="realism-90">Adjustable Realism - 90%</option><option value="realism-100">Adjustable Realism - 100%</option><option value="flat-vector">Flat Vector Illustration</option><option value="low-poly">Low Poly Style</option><option value="watercolor">Watercolor Style</option><option value="pen-and-ink">Pen and Ink Illustration</option><option value="colored-pencil">Colored Pencil Illustration</option><option value="clay-render">Clay Render Style</option><option value="paper-cut">Paper Cut Style</option><option value="physiographic">Physiographic Illustration</option></select><a id="style-left-link" href="references/styles/examples/sgi-pictorial-atlas.webp"><img id="style-left-image" src="references/styles/examples/sgi-pictorial-atlas.webp" width="1536" height="1024" loading="lazy" alt="SGI Panoramic Atlas"></a></figure>
+        <figure><label for="style-right">Second treatment</label><select id="style-right"><option value="sgi-pictorial-atlas">SGI Panoramic Atlas</option><option value="sgi-hybrid-illustration">SGI Hybrid Illustration</option><option value="classic-cartoon">Classic Cartoon</option><option value="japanese-anime">Japanese Anime</option><option value="cartoon-3d">3D Cartoon</option><option value="realism-10">Adjustable Realism - 10%</option><option value="realism-20">Adjustable Realism - 20%</option><option value="realism-30">Adjustable Realism - 30%</option><option value="realism-40">Adjustable Realism - 40%</option><option value="realism-50">Adjustable Realism - 50%</option><option value="realism-60">Adjustable Realism - 60%</option><option value="realism-70">Adjustable Realism - 70%</option><option value="realism-80">Adjustable Realism - 80%</option><option value="realism-90">Adjustable Realism - 90%</option><option value="realism-100">Adjustable Realism - 100%</option><option value="flat-vector">Flat Vector Illustration</option><option value="low-poly">Low Poly Style</option><option value="watercolor">Watercolor Style</option><option value="pen-and-ink">Pen and Ink Illustration</option><option value="colored-pencil">Colored Pencil Illustration</option><option value="clay-render">Clay Render Style</option><option value="paper-cut">Paper Cut Style</option><option value="physiographic">Physiographic Illustration</option></select><a id="style-right-link" href="references/styles/examples/sgi-hybrid-illustration.webp"><img id="style-right-image" src="references/styles/examples/sgi-hybrid-illustration.webp" width="1536" height="1024" loading="lazy" alt="SGI Hybrid Illustration"></a></figure></div>
+      <h3>Valley style examples</h3><label for="style-filter">Browse a drawing direction</label><select id="style-filter"><option value="all">All styles</option><option value="sgi-pictorial-atlas">SGI Panoramic Atlas</option><option value="sgi-hybrid-illustration">SGI Hybrid Illustration</option><option value="classic-cartoon">Classic Cartoon</option><option value="japanese-anime">Japanese Anime</option><option value="cartoon-3d">3D Cartoon</option><option value="adjustable-realism">Adjustable Realism</option><option value="flat-vector">Flat Vector Illustration</option><option value="low-poly">Low Poly Style</option><option value="watercolor">Watercolor Style</option><option value="pen-and-ink">Pen and Ink Illustration</option><option value="colored-pencil">Colored Pencil Illustration</option><option value="clay-render">Clay Render Style</option><option value="paper-cut">Paper Cut Style</option><option value="physiographic">Physiographic Illustration</option></select><p id="style-count" role="status">23 style models</p>
+      <div class="style-grid"><article class="style-card" data-style-id="sgi-pictorial-atlas" data-style-family="sgi-pictorial-atlas">
+          <a href="references/styles/examples/sgi-pictorial-atlas.webp" data-style-open aria-labelledby="style-title-sgi-pictorial-atlas"><img src="references/styles/thumbs/sgi-pictorial-atlas.webp" width="640" height="427" loading="lazy" decoding="async" alt="SGI Panoramic Atlas"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-sgi-pictorial-atlas">SGI Panoramic Atlas</h3><span class="generator-credit">Generated with ChatGPT</span><p>Rich atlas colors, crisp drawn facets and readable natural materials.</p></div></article>
+<article class="style-card" data-style-id="sgi-hybrid-illustration" data-style-family="sgi-hybrid-illustration">
+          <a href="references/styles/examples/sgi-hybrid-illustration.webp" data-style-open aria-labelledby="style-title-sgi-hybrid-illustration"><img src="references/styles/thumbs/sgi-hybrid-illustration.webp" width="640" height="427" loading="lazy" decoding="async" alt="SGI Hybrid Illustration"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-sgi-hybrid-illustration">SGI Hybrid Illustration</h3><span class="generator-credit">Generated with ChatGPT</span><p>Panoramic identity enriched with selective naturalistic rock, water and foliage detail.</p></div></article>
+<article class="style-card" data-style-id="classic-cartoon" data-style-family="classic-cartoon">
+          <a href="references/styles/examples/classic-cartoon.webp" data-style-open aria-labelledby="style-title-classic-cartoon"><img src="references/styles/thumbs/classic-cartoon.webp" width="640" height="427" loading="lazy" decoding="async" alt="Classic Cartoon"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-classic-cartoon">Classic Cartoon</h3><span class="generator-credit">Generated with ChatGPT</span><p>Clear contours, simplified forms and economical shadows.</p></div></article>
+<article class="style-card" data-style-id="japanese-anime" data-style-family="japanese-anime">
+          <a href="references/styles/examples/japanese-anime.webp" data-style-open aria-labelledby="style-title-japanese-anime"><img src="references/styles/thumbs/japanese-anime.webp" width="640" height="427" loading="lazy" decoding="async" alt="Japanese Anime"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-japanese-anime">Japanese Anime</h3><span class="generator-credit">Generated with ChatGPT</span><p>Grouped colors and painted environmental depth; the initial style difference is modest.</p></div></article>
+<article class="style-card" data-style-id="cartoon-3d" data-style-family="cartoon-3d">
+          <a href="references/styles/examples/cartoon-3d.webp" data-style-open aria-labelledby="style-title-cartoon-3d"><img src="references/styles/thumbs/cartoon-3d.webp" width="640" height="427" loading="lazy" decoding="async" alt="3D Cartoon"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-cartoon-3d">3D Cartoon</h3><span class="generator-credit">Generated with ChatGPT</span><p>Rounded illustrated volumes, modeled crowns and contact shadows.</p></div></article>
+<article class="style-card" data-style-id="realism-10" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-10.webp" data-style-open aria-labelledby="style-title-realism-10"><img src="references/styles/thumbs/realism-10.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 10%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-10">Adjustable Realism - 10%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with flat bedding bands.</p></div></article>
+<article class="style-card" data-style-id="realism-20" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-20.webp" data-style-open aria-labelledby="style-title-realism-20"><img src="references/styles/thumbs/realism-20.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 20%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-20">Adjustable Realism - 20%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with large material divisions.</p></div></article>
+<article class="style-card" data-style-id="realism-30" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-30.webp" data-style-open aria-labelledby="style-title-realism-30"><img src="references/styles/thumbs/realism-30.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 30%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-30">Adjustable Realism - 30%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with large facets and sparse joints.</p></div></article>
+<article class="style-card" data-style-id="realism-40" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-40.webp" data-style-open aria-labelledby="style-title-realism-40"><img src="references/styles/thumbs/realism-40.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 40%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-40">Adjustable Realism - 40%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with readable joints and bedding variation.</p></div></article>
+<article class="style-card" data-style-id="realism-50" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-50.webp" data-style-open aria-labelledby="style-title-realism-50"><img src="references/styles/thumbs/realism-50.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 50%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-50">Adjustable Realism - 50%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with selective weathering and fractures.</p></div></article>
+<article class="style-card" data-style-id="realism-60" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-60.webp" data-style-open aria-labelledby="style-title-realism-60"><img src="references/styles/thumbs/realism-60.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 60%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-60">Adjustable Realism - 60%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with weathering inside stable outcrop shapes.</p></div></article>
+<article class="style-card" data-style-id="realism-70" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-70.webp" data-style-open aria-labelledby="style-title-realism-70"><img src="references/styles/thumbs/realism-70.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 70%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-70">Adjustable Realism - 70%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with fine cracks and roughness.</p></div></article>
+<article class="style-card" data-style-id="realism-80" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-80.webp" data-style-open aria-labelledby="style-title-realism-80"><img src="references/styles/thumbs/realism-80.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 80%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-80">Adjustable Realism - 80%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with detailed weathering variation.</p></div></article>
+<article class="style-card" data-style-id="realism-90" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-90.webp" data-style-open aria-labelledby="style-title-realism-90"><img src="references/styles/thumbs/realism-90.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 90%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-90">Adjustable Realism - 90%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with rich irregular weathering.</p></div></article>
+<article class="style-card" data-style-id="realism-100" data-style-family="adjustable-realism">
+          <a href="references/styles/examples/realism-100.webp" data-style-open aria-labelledby="style-title-realism-100"><img src="references/styles/thumbs/realism-100.webp" width="640" height="427" loading="lazy" decoding="async" alt="Adjustable Realism - 100%"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-realism-100">Adjustable Realism - 100%</h3><span class="generator-credit">Generated with ChatGPT</span><p>Deliberate scientific illustration with finely authored geological texture.</p></div></article>
+<article class="style-card" data-style-id="flat-vector" data-style-family="flat-vector">
+          <a href="references/styles/examples/flat-vector.webp" data-style-open aria-labelledby="style-title-flat-vector"><img src="references/styles/thumbs/flat-vector.webp" width="640" height="427" loading="lazy" decoding="async" alt="Flat Vector Illustration"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-flat-vector">Flat Vector Illustration</h3><span class="generator-credit">Generated with ChatGPT</span><p>Closed paths, flat colors and crisp riverbank outlines.</p></div></article>
+<article class="style-card" data-style-id="low-poly" data-style-family="low-poly">
+          <a href="references/styles/examples/low-poly.webp" data-style-open aria-labelledby="style-title-low-poly"><img src="references/styles/thumbs/low-poly.webp" width="640" height="427" loading="lazy" decoding="async" alt="Low Poly Style"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-low-poly">Low Poly Style</h3><span class="generator-credit">Generated with ChatGPT</span><p>Large triangular relief facets with clearly separated lit and shaded planes.</p></div></article>
+<article class="style-card" data-style-id="watercolor" data-style-family="watercolor">
+          <a href="references/styles/examples/watercolor.webp" data-style-open aria-labelledby="style-title-watercolor"><img src="references/styles/thumbs/watercolor.webp" width="640" height="427" loading="lazy" decoding="async" alt="Watercolor Style"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-watercolor">Watercolor Style</h3><span class="generator-credit">Generated with ChatGPT</span><p>Layered pigment washes keep banks and bedding lines legible.</p></div></article>
+<article class="style-card" data-style-id="pen-and-ink" data-style-family="pen-and-ink">
+          <a href="references/styles/examples/pen-and-ink.webp" data-style-open aria-labelledby="style-title-pen-and-ink"><img src="references/styles/thumbs/pen-and-ink.webp" width="640" height="427" loading="lazy" decoding="async" alt="Pen and Ink Illustration"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-pen-and-ink">Pen and Ink Illustration</h3><span class="generator-credit">Generated with ChatGPT</span><p>Monochrome contours, directional hatching and stippled deposits.</p></div></article>
+<article class="style-card" data-style-id="colored-pencil" data-style-family="colored-pencil">
+          <a href="references/styles/examples/colored-pencil.webp" data-style-open aria-labelledby="style-title-colored-pencil"><img src="references/styles/thumbs/colored-pencil.webp" width="640" height="427" loading="lazy" decoding="async" alt="Colored Pencil Illustration"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-colored-pencil">Colored Pencil Illustration</h3><span class="generator-credit">Generated with ChatGPT</span><p>Visible strokes and layered colored-pencil shading.</p></div></article>
+<article class="style-card" data-style-id="clay-render" data-style-family="clay-render">
+          <a href="references/styles/examples/clay-render.webp" data-style-open aria-labelledby="style-title-clay-render"><img src="references/styles/thumbs/clay-render.webp" width="640" height="427" loading="lazy" decoding="async" alt="Clay Render Style"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-clay-render">Clay Render Style</h3><span class="generator-credit">Generated with ChatGPT</span><p>Matte sculpted surfaces and soft shadows over the same relief.</p></div></article>
+<article class="style-card" data-style-id="paper-cut" data-style-family="paper-cut">
+          <a href="references/styles/examples/paper-cut.webp" data-style-open aria-labelledby="style-title-paper-cut"><img src="references/styles/thumbs/paper-cut.webp" width="640" height="427" loading="lazy" decoding="async" alt="Paper Cut Style"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-paper-cut">Paper Cut Style</h3><span class="generator-credit">Generated with ChatGPT</span><p>Cut-paper surfaces with layered edges and shallow offset shadows.</p></div></article>
+<article class="style-card" data-style-id="physiographic" data-style-family="physiographic">
+          <a href="references/styles/examples/physiographic.webp" data-style-open aria-labelledby="style-title-physiographic"><img src="references/styles/thumbs/physiographic.webp" width="640" height="427" loading="lazy" decoding="async" alt="Physiographic Illustration"></a>
+          <div class="card-body"><span class="card-category">Illustration style study</span><h3 id="style-title-physiographic">Physiographic Illustration</h3><span class="generator-credit">Generated with ChatGPT</span><p>Relief hachures explain slopes, ridge breaks and drainage.</p></div></article></div><p><a href="references/styles/comparison.webp">Open the twelve-model comparison sheet</a> · <a href="references/adaptive-drawing-dialogue.md">How the agent understands your drawing</a> · <a href="references/styles/registry.json">Profiles and per-level visual properties</a></p>
+    </div></section>
+    <dialog id="style-dialog" class="style-dialog" aria-labelledby="style-dialog-title" aria-describedby="style-dialog-description"><form method="dialog"><button class="dialog-close" autofocus>Close preview</button></form><h2 id="style-dialog-title"></h2><img id="style-dialog-image" width="1536" height="1024" alt=""><p id="style-dialog-description"></p><p class="generator-credit">Generated with ChatGPT</p><a id="style-dialog-original">Open full image</a></dialog>
+    <!-- style-system:end -->
 
     <section class="gallery-section section-space" id="gallery" aria-labelledby="gallery-title">
       <div class="shell">
@@ -893,11 +998,11 @@
             <p class="eyebrow">The next idea could be yours <span class="section-number">10 /</span></p>
             <h2 id="start-title">Add the skill.<br><em>Start the conversation.</em></h2>
             <p>Keep the skill folder intact with its references, atlas plates, helper scripts, and branding in your agent environment's skills directory, then invoke it by name <code dir="ltr">scientific-geomorphology-illustration</code>.</p>
-            <a class="button button-light" href="https://github.com/ahmadibrahim4geo/Scientific-Geomorphology-Illustration">Repository on GitHub <span aria-hidden="true">↗</span></a>
-            <p class="repository-note">The repository's default README.md is in English; this interactive showcase starts in Arabic with instant English switching.</p>
+            <a class="button button-light" href="https://github.com/ahmadibrahim4geo/SGI">Repository on GitHub <span aria-hidden="true">↗</span></a>
+            <p class="repository-note">The README is in English. You can switch this showcase to Arabic.</p>
             <div class="doc-links">
               <a href="README.md">English README <span aria-hidden="true">↗</span></a>
-              <a href="README_AR.md">Arabic usage guide <span aria-hidden="true">↗</span></a>
+              <a href="GUIDE_AR.md">Arabic usage guide <span aria-hidden="true">↗</span></a>
               <a href="SKILL.md">Skill file (SKILL.md) <span aria-hidden="true">↗</span></a>
               <a href="DEVELOPMENT.md">Development &amp; checks <span aria-hidden="true">↗</span></a>
             </div>
@@ -911,7 +1016,7 @@
                 <li>Invoke the skill and state your operation: New Scene, Content Edit, or Camera Only.</li>
                 <li>Attach your map or source image for edits, and specify canvas dimensions or ask for presets.</li>
               </ol>
-              <a href="README_AR.md" class="getting-started-link" data-readme-switch>Read overview &amp; getting started <span aria-hidden="true">↗</span></a>
+              <a href="README.md" class="getting-started-link">Read overview &amp; getting started <span aria-hidden="true">↗</span></a>
             </article>
             <article class="prompt-panel">
               <div class="prompt-header">
@@ -961,7 +1066,7 @@
         <img src="assets/branding/sgi-logo-384.png" width="48" height="32" loading="lazy" alt="">
         <span>Science is clearer when we see it.</span>
       </a>
-      <span lang="en" dir="ltr">SCIENTIFIC GEOMORPHOLOGY ILLUSTRATION · v0.8.0</span>
+      <span lang="en" dir="ltr">SCIENTIFIC GEOMORPHOLOGY ILLUSTRATION · v0.14.0</span>
       <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>

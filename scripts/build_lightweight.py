@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build a local ZIP with the complete skill and text-only gallery."""
 import argparse
+import hashlib
+import json
 from pathlib import Path
 import re
 import sys
@@ -8,11 +10,44 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 TOP_LEVEL = ("SKILL.md", "CHANGELOG.md", "DEVELOPMENT.md", "reports/SOURCE_CHANGELOG.md",
-             "SGI-Plugins/README.md")
-TEXT_DIRECTORIES = ("references", "scripts", "tests", "web", "plugin-system")
-TEXT_EXTENSIONS = {".md", ".json", ".yaml", ".py", ".js", ".css"}
+             "SGI-Plugins/README.md", "requirements.txt", "requirements-terrain.txt", "package.json", "package-lock.json")
+TEXT_DIRECTORIES = ("references", "scripts", "tests", "web", "plugin-system", "agents", "interactive-workflow")
+TEXT_EXTENSIONS = {".md", ".json", ".yaml", ".py", ".js", ".css", ".mjs", ".cjs", ".html"}
 PARTIAL_NOTICE = "Some gallery images are unavailable in this package. You can browse the work descriptions."
 LIGHTWEIGHT_NOTICE = "This lightweight package contains work descriptions. Gallery images are available in the full package."
+BROWSER_SOURCES = tuple(f"interactive-workflow/{name}" for name in
+                        ("scene-request.mjs", "camera-model.mjs", "island-world.mjs", "terrain.mjs", "palette.mjs", "island-detail.mjs", "reference-valley.mjs", "representation.mjs", "scene.mjs")) + ("references/valley-viewpoint-anchors.json", "references/styles/registry.json")
+
+
+def source_hash(root, files, binary=()):
+    digest = hashlib.sha256()
+    for name in files:
+        digest.update((root / name).read_text(encoding="utf-8").encode("utf-8") + b"\0")
+    for name in binary:
+        digest.update((root / name).read_bytes() + b"\0")
+    return digest.hexdigest()
+
+
+def representation_images(root):
+    schema = json.loads((root / "interactive-workflow/scene.schema.json").read_text(encoding="utf-8"))
+    modes = schema["properties"]["representation"]["properties"]["type"]["enum"]
+    return {mode: f"references/representations/{mode}.webp" for mode in modes}
+
+
+def chat_source_hash(root):
+    registry = json.loads((root / BROWSER_SOURCES[-1]).read_text(encoding="utf-8"))
+    return source_hash(root, ("interactive-workflow/index.html", "interactive-workflow/scene.css", "interactive-workflow/stage.css",
+                              "interactive-workflow/chat.css", "interactive-workflow/scene.bundle.js", "scripts/build_interactive_chat.py"),
+                       [*(entry["thumbnail"] for entry in registry["examples"]), *representation_images(root).values()])
+
+
+def check_designer(root):
+    bundle = (root / "interactive-workflow/scene.bundle.js").read_text(encoding="utf-8")
+    if not bundle.startswith(f"/* SGI browser sources: {source_hash(root, BROWSER_SOURCES)} */"):
+        raise ValueError("Studio browser bundle is stale. Run node interactive-workflow/build_standalone.cjs.")
+    chat = (root / "interactive-workflow/chat-preview.html").read_text(encoding="utf-8")
+    if not chat.startswith(f"<!-- SGI conversation sources: {chat_source_hash(root)} -->"):
+        raise ValueError("Packaged conversation view is stale. Run scripts/build_interactive_chat.py interactive-workflow/chat-preview.html.")
 
 
 def text_only_gallery(html):
@@ -40,6 +75,7 @@ BRANDING_FILES = (
 
 
 def build(output):
+    check_designer(ROOT)
     html = text_only_gallery((ROOT / "index.html").read_text(encoding="utf-8"))
     members = [ROOT / name for name in TOP_LEVEL]
     members += [ROOT / "assets/branding" / file for file in BRANDING_FILES]
@@ -49,11 +85,14 @@ def build(output):
     # Teaching plates belong to the skill, including the deliberately failed review detail.
     members.extend(path for path in (ROOT / "references/atlas").iterdir()
                    if path.is_file() and path.suffix in {".svg", ".webp"})
+    # Style examples stay available in the portable skill, independent of the large gallery.
+    members.extend(path for path in (ROOT / "references/styles").rglob("*.webp") if path.is_file() and "lab-previews" not in path.parts)
+    members.extend(ROOT / image for image in representation_images(ROOT).values())
     if not all(path.is_file() and not path.is_symlink() for path in members):
         raise ValueError("An expected package resource is missing or symlinked.")
     with ZipFile(output, "x", compression=ZIP_DEFLATED) as archive:
         archive.writestr("index.html", html)
-        for file in ("README.md", "README_AR.md"):
+        for file in ("README.md", "GUIDE_AR.md"):
             readme = (ROOT / file).read_text(encoding="utf-8")
             readme = re.sub(
                 r"<!-- gallery-preview:start -->.*?<!-- gallery-preview:end -->\s*",
