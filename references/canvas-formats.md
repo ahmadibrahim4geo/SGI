@@ -14,7 +14,7 @@ Use exact width × height in pixels when given. Keep the specified order. When a
 | DCI 2K full container | 2048 × 1080 | 256:135 |
 | DCI 4K full container | 4096 × 2160 | 256:135 |
 
-For `2K` or `4K` alone, use the context if it unambiguously specifies a standard or a particular generator tier. Otherwise ask whether the user means a screen format, the cinema format, or the active model's tier. The brief can also specify custom pixels. Look up the model's actual pixel pair for its tier and aspect ratio, and communicate it when known. [ITU screen formats](https://www.itu.int/hub/2020/04/new-itu-reports-help-shape-next-tv-revolution-high-dynamic-range-hdr/) · [QHD dimensions](https://www.benq.com/en-us/knowledge-center/knowledge/what-is-hdr.html) · [DCI container dimensions](https://dcss.dcimovies.com/latest/dcss.html#decoder-specification)
+For general screen work in the Scene Studio, 2K means QHD (2560 × 1440) and 4K means UHD (3840 × 2160). Portrait swaps the axes. Use a named DCI standard or renderer tier when requested. The generic dimension helper takes a named standard or exact pixels. [ITU screen formats](https://www.itu.int/hub/2020/04/new-itu-reports-help-shape-next-tv-revolution-high-dynamic-range-hdr/) · [QHD dimensions](https://www.benq.com/en-us/knowledge-center/knowledge/what-is-hdr.html) · [DCI container dimensions](https://dcss.dcimovies.com/latest/dcss.html#decoder-specification)
 
 Offer shapes that suit how the image will be viewed. These are composition options. Confirm the size or tier if it is absent.
 

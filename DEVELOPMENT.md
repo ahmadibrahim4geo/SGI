@@ -1,88 +1,77 @@
-# التشغيل المحلي والفحوص · Local development
+# Local development
 
-[English README](README.md) · [الدليل العربي](README_AR.md)
+[English README](README.md) · [Arabic usage guide](GUIDE_AR.md)
 
-The showcase is a static site with local assets and no build step. English is the default in the HTML and README. Use the language toggle or `index.html?lang=ar` for Arabic. The theme switch follows the system or the selected light/dark setting.
+The showcase and camera guide are static. Open [the showcase](index.html) or [the visual guide](interactive-workflow/index.html) in a browser. The showcase opens in English. Both pages have a language toggle. Use the visual guide to explain the options and handle the actual drawing and GIS inputs in the agent conversation.
 
-## Plugin build
+## Requirements
+
+| Work | Requirements |
+|---|---|
+| View the HTML guides | A browser such as Chrome or Chromium. The guides can open from local files. |
+| Build and validate the portable packages | Python 3.12+ and [requirements.txt](requirements.txt). Use a Pillow build with WebP support. |
+| Run the JavaScript tests or use the internal scene brief CLI | Node.js 22.12+. |
+| Run browser tests | Node.js and npm. Run `npm ci` and `npx playwright install chromium`, or set `SGI_CHROME` to an installed Chrome executable. |
+| Regenerate optional terrain and scientific plots | [requirements-terrain.txt](requirements-terrain.txt). Add PyVista for the optional mesh or MeanderPy 0.2.0 and h5py for the optional cutoff guide. |
+| Read native GIS datasets | A GDAL-enabled Python with matching native libraries. A QGIS Python environment is one option on Windows. |
+
+Install the core dependencies in a virtual environment. The optional terrain file also installs the core dependencies.
 
 ```sh
-python -B scripts/build_plugin.py
-python -B scripts/build_plugin.py --check
+python -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
 ```
 
-The [plugin guide](SGI-Plugins/README.md) describes the generated folder, archives and host loading steps. Edit canonical sources and rebuild. The builder verifies the previous generated files before replacement and records archive hashes. The current SGI icon and logo are copied byte-for-byte into the plugin.
+On Windows use `.venv\Scripts\python.exe` for the install command. Activate the environment before running the remaining Python examples. For the full original artwork after cloning, install Git LFS and run `git lfs pull`. The full-resolution world map uses LFS and requires the actual image for the full asset checks.
 
-## المعاينة المحلية · Local preview
+## Local preview and checks
 
-من جذر مجلد المهارة / From the skill directory:
+For a local HTTP preview of the static pages, run this command from the checkout and open the loopback address.
 
 ```sh
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-افتح [المعاينة المحلية](http://127.0.0.1:8000). وجود الصفحة في المستودع لا يعني نشرها أو تفعيل GitHub Pages تلقائيًا.
-
-Open the local preview above. Keeping the page in a repository does not publish it or enable GitHub Pages.
-
-## الفحوص · Checks
-
-The [drawing atlas](references/atlas/README.md) contains both prebuilt plates and commands that can regenerate a terrain guide or a modeled river cutoff. Optional computational checks use Rasterio, Matplotlib and NumPy. The mesh check additionally uses PyVista. MeanderPy 0.2.0 additionally needs h5py at import. Static atlas plates ship with the lightweight ZIP.
-
-تحتاج فحوص الحزمة الكاملة إلى Python وPillow، ويحتاج فاحص البطاقات إلى PyYAML. / Full package checks use Python and Pillow. The card validator also uses PyYAML.
-
 ```sh
 python -B scripts/validate_skill.py
 python -B scripts/validate_scientific_registry.py
 python -B -m unittest discover -s tests -v
-node --check web/i18n.js
-node --check web/site.js
+node interactive-workflow/build_standalone.cjs --check
+npm test
+npm run test:browser
+npm run test:showcase
 ```
 
-هذه الفحوص تتحقق من الحزمة وأدواتها. تُراجع الترجمة والاتجاه والتفاعل والتجاوب في المتصفح؛ أما دقة الرسوم والعلاقات العلمية فتحتاج إلى فحص الناتج الفعلي.
+For the native GIS tests, run `python -B -m unittest discover -s tests -p test_scene_gis.py` from a GDAL-enabled environment. Inspect scientific and viewpoint accuracy on actual rendered artwork.
 
-These checks cover package integrity and helpers. Review languages, direction, interaction and responsive layouts in a browser. Scientific fidelity and camera accuracy require actual rendered-image assessment.
+## Rebuild the guide and packages
 
-## الحزمة الخفيفة · Lightweight package
-
-الوضع الافتراضي `full-assets` يفحص النسخ الأصلية والمعاينات وأصول المعرض. ينشئ الأمر التالي ملفًا محليًا جديدًا بمعرض نصي، ويضم مراجع المهارة وشعاراتها. بعد فك الضغط، اختر `lightweight` صراحةً عند الفحص.
-
-The default `full-assets` profile checks the example originals, previews and gallery derivatives. Build a new ZIP locally to keep the written resources, branding and a text-only gallery. Extract it and select `lightweight` explicitly when checking the extracted folder.
-
-أنشئ مجلد `dist/` إن لزم. الحزمة فيه للتوزيع الاختياري وتستثنيها قواعد Git. / Create `dist/` if needed. It keeps the optional distribution archive outside Git tracking.
+Edit the source files and rebuild the browser outputs before packaging. Rebuild the representation assets after changing their sources or generator.
 
 ```sh
-python -B scripts/build_lightweight.py dist/scientific-geomorphology-illustration-lightweight.zip
-python -B scripts/validate_skill.py --root path/to/extracted/package --assets lightweight
-python -B scripts/validate_scientific_registry.py --root path/to/extracted/package
+python -B scripts/build_representation_cards.py
+node interactive-workflow/build_standalone.cjs
+python -B scripts/build_interactive_chat.py interactive-workflow/chat-preview.html
+python -B scripts/build_plugin.py
+python -B scripts/build_plugin.py --check
 ```
 
-## مراجعة تحديث GitHub · Review a GitHub update
+The [plugin guide](SGI-Plugins/README.md) documents the hosts and generated artifacts. GitHub Actions runs the package and browser checks and stores both archives as an artifact.
 
-المستودع المحلي مرتبط بمستودع GitHub قائم. قبل الرفع، تحقّق من وجهة الفرع وراجِع التغييرات الجديدة، بما فيها الملفات غير المتتبعة. شغّل الفحوص أعلاه على ملفات التحديث المقصودة. راجع صور وتقارير التجارب قبل إدراجها، وأدرج `reports/SOURCE_CHANGELOG.md` مع تحديث مكتبة المصادر لأن الحزمة تعتمد عليه. [شرح GitHub الرسمي](https://github.blog/developer-skills/github/beginners-guide-to-github-uploading-files-and-folders-to-github/)
-
-This checkout already tracks a GitHub repository. Before pushing, confirm the destination branch, review the changes including untracked files, and run the checks above on the intended update. Review experimental images and reports before including them. Include `reports/SOURCE_CHANGELOG.md` with scientific library changes because the package depends on it. [GitHub's push guide](https://docs.github.com/en/get-started/using-git/pushing-commits-to-a-remote-repository)
+To build a standalone lightweight ZIP locally, create `dist/` and run:
 
 ```sh
-git status --short --branch
-git diff --check
-git diff --cached --name-status
-git lfs status
+python -B scripts/build_lightweight.py dist/sgi-lightweight.zip
+python -B scripts/validate_skill.py --root path/to/extracted/skill --assets lightweight
+python -B scripts/validate_scientific_registry.py --root path/to/extracted/skill
 ```
 
-## الترجمة · Translation
+The lightweight package keeps the local guide, compact illustrations, and teaching plates. The large gallery is text-only there. Its source variant uses the full asset profile.
 
-English lives in the HTML as a readable no-JavaScript default. The local dictionary in web/i18n.js contains the Arabic/English pairs for text and accessibility attributes. Keep both values in sync when editing copy. Dynamic requests and feedback are defined in both languages in web/site.js.
+## Contributing changes
 
-## الأصول الكبيرة · Large assets
+Keep README files in English and keep Arabic usage material in [GUIDE_AR.md](GUIDE_AR.md). Update both language variants in `web/i18n.js` when you change showcase copy. Record scientific source changes in `reports/SOURCE_CHANGELOG.md`.
 
-تُحفظ خريطة العالم الأصلية باستخدام Git LFS. بعد الاستنساخ / The full-resolution world map uses Git LFS. After cloning:
+Edit `references/styles/registry.json` for style descriptions and aliases. Run `python -B scripts/build_style_showcase.py` to rebuild the main style comparison and its compact images. The generator can use the selected trial PNGs or the existing compact files. See the [trial review](references/styles/trial-review.md) for limitations.
 
-```sh
-git lfs install
-git lfs pull
-```
-
-قد يختلف تضمين أصول LFS عند تنزيل ZIP. راجع [توثيق GitHub للملفات الكبيرة](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage).
-
-LFS asset inclusion in ZIP downloads can vary. Consult the linked GitHub documentation.
+Review the checked-out repository, intended changes and Git LFS state before publishing to [SGI](https://github.com/ahmadibrahim4geo/SGI).

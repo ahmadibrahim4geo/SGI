@@ -1,0 +1,284 @@
+{
+  "method": "Color-based proxy at half resolution, excluding upper 400px. Diagnostic only. Material reflections can change the mask. No geometry accuracy claim.",
+  "images": [
+    {
+      "id": "classic-cartoon",
+      "sampled_water_ranges_x_at_y": {
+        "490": [
+          456.0,
+          572.0
+        ],
+        "570": [
+          256.0,
+          358.0
+        ],
+        "680": [
+          892.0,
+          1084.0
+        ],
+        "800": [
+          804.0,
+          1076.0
+        ],
+        "940": [
+          448.0,
+          662.0
+        ]
+      },
+      "coarse_water_mask_iou": 1.0
+    },
+    {
+      "id": "japanese-anime",
+      "sampled_water_ranges_x_at_y": {
+        "490": [
+          456.0,
+          574.0
+        ],
+        "570": [
+          254.0,
+          358.0
+        ],
+        "680": [
+          880.0,
+          1080.0
+        ],
+        "800": [
+          804.0,
+          1076.0
+        ],
+        "940": [
+          448.0,
+          660.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.979
+    },
+    {
+      "id": "realism-10",
+      "sampled_water_ranges_x_at_y": {
+        "490": [
+          460.0,
+          566.0
+        ],
+        "570": [
+          256.0,
+          354.0
+        ],
+        "680": [
+          900.0,
+          1082.0
+        ],
+        "800": [
+          830.0,
+          1076.0
+        ],
+        "940": [
+          448.0,
+          662.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.9472
+    },
+    {
+      "id": "realism-100",
+      "sampled_water_ranges_x_at_y": {
+        "490": null,
+        "570": null,
+        "680": null,
+        "800": [
+          854.0,
+          1078.0
+        ],
+        "940": [
+          454.0,
+          648.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.5
+    },
+    {
+      "id": "realism-20",
+      "sampled_water_ranges_x_at_y": {
+        "490": [
+          462.0,
+          574.0
+        ],
+        "570": [
+          256.0,
+          358.0
+        ],
+        "680": [
+          870.0,
+          1082.0
+        ],
+        "800": [
+          812.0,
+          1078.0
+        ],
+        "940": [
+          446.0,
+          660.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.9576
+    },
+    {
+      "id": "realism-30",
+      "sampled_water_ranges_x_at_y": {
+        "490": [
+          458.0,
+          572.0
+        ],
+        "570": [
+          254.0,
+          356.0
+        ],
+        "680": [
+          864.0,
+          1082.0
+        ],
+        "800": [
+          812.0,
+          1076.0
+        ],
+        "940": [
+          446.0,
+          660.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.9669
+    },
+    {
+      "id": "realism-40",
+      "sampled_water_ranges_x_at_y": {
+        "490": null,
+        "570": null,
+        "680": [
+          888.0,
+          986.0
+        ],
+        "800": [
+          806.0,
+          1076.0
+        ],
+        "940": [
+          448.0,
+          660.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.5405
+    },
+    {
+      "id": "realism-50",
+      "sampled_water_ranges_x_at_y": {
+        "490": [
+          462.0,
+          564.0
+        ],
+        "570": [
+          254.0,
+          348.0
+        ],
+        "680": [
+          906.0,
+          1072.0
+        ],
+        "800": [
+          820.0,
+          1076.0
+        ],
+        "940": [
+          450.0,
+          632.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.8815
+    },
+    {
+      "id": "realism-60",
+      "sampled_water_ranges_x_at_y": {
+        "490": [
+          450.0,
+          574.0
+        ],
+        "570": [
+          252.0,
+          358.0
+        ],
+        "680": [
+          874.0,
+          1080.0
+        ],
+        "800": [
+          810.0,
+          1076.0
+        ],
+        "940": [
+          450.0,
+          660.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.9608
+    },
+    {
+      "id": "realism-70",
+      "sampled_water_ranges_x_at_y": {
+        "490": [
+          458.0,
+          572.0
+        ],
+        "570": [
+          254.0,
+          350.0
+        ],
+        "680": [
+          884.0,
+          1044.0
+        ],
+        "800": [
+          850.0,
+          1072.0
+        ],
+        "940": [
+          456.0,
+          660.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.8221
+    },
+    {
+      "id": "realism-80",
+      "sampled_water_ranges_x_at_y": {
+        "490": null,
+        "570": null,
+        "680": null,
+        "800": [
+          828.0,
+          1076.0
+        ],
+        "940": [
+          360.0,
+          616.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.402
+    },
+    {
+      "id": "realism-90",
+      "sampled_water_ranges_x_at_y": {
+        "490": null,
+        "570": null,
+        "680": null,
+        "800": [
+          876.0,
+          1080.0
+        ],
+        "940": [
+          472.0,
+          662.0
+        ]
+      },
+      "coarse_water_mask_iou": 0.465
+    }
+  ]
+}

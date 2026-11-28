@@ -1,0 +1,39 @@
+{
+  "status": "experimental_pending_user_approval",
+  "candidates": [
+    {
+      "id": "sgi_pictorial_atlas",
+      "name_ar": "أطلس SGI المرسوم",
+      "name_en": "SGI Pictorial Atlas",
+      "source_ids": [
+        "mountain-environment",
+        "forest-environment",
+        "coastal-environment"
+      ],
+      "traits": [
+        "rich natural-material color",
+        "luminous water",
+        "selective fine detail",
+        "modeled rock planes",
+        "fine colored edge accents"
+      ],
+      "realism_level": null
+    },
+    {
+      "id": "sgi_sculpted_relief",
+      "name_ar": "تضاريس بارزة ناعمة",
+      "name_en": "SGI Sculpted Relief",
+      "source_ids": [
+        "natural-environments-world-map"
+      ],
+      "traits": [
+        "smooth modeled volumes",
+        "clean surfaces",
+        "bright facing ridges",
+        "strong material colors",
+        "few fine-grain textures"
+      ],
+      "realism_level": null
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Phenomenon research — lightweight by default, deep when needed
 
+For a whole environment or “all its phenomena,” follow `adaptive-drawing-dialogue.md`: research the relevant setting through available tools, choose a coherent set, distinguish coexisting features from alternative states, and check the effects of additions on neighboring systems. Record actually consulted evidence and any unresolved uncertainty. A source directory or reference image is not proof of a fresh search.
+
 The agent must know **what it is, what process creates it, and what shape/setting identifies it** before rendering a new or uncertain feature. Do not turn ordinary illustration into a needlessly lengthy literature review.
 
 ## Decision

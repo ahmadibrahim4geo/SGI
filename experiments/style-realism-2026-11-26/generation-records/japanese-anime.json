@@ -1,0 +1,13 @@
+{
+  "id": "japanese-anime",
+  "label": "Japanese Anime",
+  "source": "experiments/style-realism-2026-11-26/models/classic-cartoon.png",
+  "prompt_file": "prompts.json",
+  "tool": "image_gen",
+  "model_id": "not_exposed",
+  "generated_on": "2026-11-26",
+  "file": "models/japanese-anime.png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "6250fb42f55c2e2c5770018a67cc8ac7d7d180ca720def73a446bd549c07a20b"
+}

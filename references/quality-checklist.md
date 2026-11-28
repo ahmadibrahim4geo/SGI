@@ -2,14 +2,17 @@
 
 Use `execution-protocol.md` to select observable criteria before rendering and record evidence for the actual delivered artifact. Apply all relevant checks below; a small edit can use a brief record. A checked box represents an observed check, never just a prompt instruction. Mark a failed check FAILED, a partly supported one PARTIAL, an unavailable check BLOCKED, and an unperformed one NOT RUN. Only VERIFIED criteria support full acceptance.
 
-## A. House style (highest visual priority)
-- [ ] Looks like a **clean stylized scientific-cartoon geographical illustration**, not a photograph, collage, hyperreal or unrelated 3D look.
+## A. Selected illustration profile (highest visual priority)
+- [ ] Matches the selected scientific illustration profile, with the panoramic family as the house foundation. Simplification, contours and shadows follow the chosen profile. Scientific accuracy remains independent of realism; 100% remains deliberately illustrated unless photography was explicitly requested.
 - [ ] New image: the requested 2D drawing or 3D-looking scene is followed; missing mode was resolved before rendering. Camera/view, relevant angle and framing were resolved with the user or explicitly delegated; no silent ~45°/distant default. Uploaded map: source projection/view and panel arrangement retained.
 - [ ] Crisply drawn, clean contour lines and a controlled palette without gritty/noisy textures; flat/diagrammatic forms for 2D or smooth modeled volume for the selected 3D-looking scene.
 - [ ] At the intended viewing size, the focus and critical boundaries read through hue and light–dark contrast. Saturation and highlights support the visual hierarchy while preserving material identity, scene state and any locked or inherited colors.
 - [ ] In a relief-style comparison, check slope and recess legibility before comparing color accents. In a line-led drawing, verify that the important contours and dry pathways remain easy to follow.
 - [ ] Terrain and underwater shapes are unmistakable; seafloor doesn't look like rhythmic surface waves; no randomly huge foreground features.
 - [ ] The result follows the user's chosen subject and composition. Product examples are optional; if one was used, it was actually viewed and its unrelated content was not copied. No failure merely because no matching example exists.
+
+- [ ] The selected style/profile and requested realism level were applied; unqualified realistic requests used the documented 60% starting profile. Palette, detail priorities and final viewing scale were resolved independently.
+- [ ] For a style comparison, scene/camera/state remained fixed and adjacent results were visually reviewed. Availability of ten profiles was not treated as proof of evenly increasing realism. Upper-level ambiguity and exact-geometry limits remain explicit.
 
 ## B. User scope / preservation
 - [ ] Operation was identified before input routing: NEW SCENE composes within its brief; CONTENT EDIT retains the existing view unless changed; CAMERA ONLY uses the selected existing image as the actual edit target and keeps the same scene. An upload/reference or full-frame generative method did not silently authorize a fresh composition.

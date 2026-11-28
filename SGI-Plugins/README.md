@@ -10,6 +10,8 @@ The output is `SGI-Plugins/scientific-geomorphology-illustration/`. It contains 
 
 ZIP archives are in `SGI-Plugins/artifacts/`. Use `sgi-plugin-<version>.zip` for a host that imports plugin packages. Use `sgi-skill-<version>.zip` for a host that imports standalone Agent Skills. Each archive has the appropriate manifest or SKILL.md at its root.
 
+Version 0.12 includes 26 island stops, the conversation view and the mandatory source-first agent workflow. Start at the packaged `index.html` to explore the nine scientific representations and fourteen style families offline. The supplied map or photo controls the editing workflow.
+
 | Host | Load the built package |
 |---|---|
 | Codex desktop | Build first, then open the Plugins Directory and choose the repository marketplace **SGI**. Install the plugin and verify skill discovery in a new chat. |
@@ -20,7 +22,16 @@ ZIP archives are in `SGI-Plugins/artifacts/`. Use `sgi-plugin-<version>.zip` for
 
 The image tool comes from the active host. Example credits identify where that artwork was created. The package includes local construction helpers for projected DEMs and optional MeanderPy and PyVista workflows.
 
-After editing the canonical SKILL.md, references, scripts, atlas, site or brand assets, run the builder again. It verifies the old generated tree against its recorded hashes before replacing it. Changes made inside the generated tree cause a conflict so they can be moved back to the source. `python -B scripts/build_plugin.py --check` detects stale outputs.
+After editing the canonical skill, run the builder again. The guide illustrates choices for the conversation. To update its artwork or browser views, run these commands from the source repository:
+
+```sh
+node interactive-workflow/build_standalone.cjs
+python -B scripts/build_representation_cards.py
+python -B scripts/build_interactive_chat.py interactive-workflow/chat-preview.html
+python -B scripts/build_plugin.py
+```
+
+The builder checks the sources of both browser views and the recorded hashes of the previously generated package. Edits inside the generated package cause a conflict so they can be moved back to the canonical source. `python -B scripts/build_plugin.py --check` checks the generated payload and archives.
 
 Package tests and archive readback establish the files and entry points. Installation and image generation in each target host need a host session. The report at `artifacts/build-report.json` records those outcomes.
 

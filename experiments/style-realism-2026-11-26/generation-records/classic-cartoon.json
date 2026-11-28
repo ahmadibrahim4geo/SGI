@@ -1,0 +1,11 @@
+{
+  "id": "classic-cartoon",
+  "label": "Classic Cartoon",
+  "tool": "image_gen",
+  "model_id": "not_exposed",
+  "file": "models/classic-cartoon.png",
+  "width": 1536,
+  "height": 1024,
+  "prompt_file": "prompts.json",
+  "sha256": "d84a54f05b4a696cfd850860940a78cc7df06b6ed05fd0e4166a634776836146"
+}

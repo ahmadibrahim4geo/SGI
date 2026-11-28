@@ -1,0 +1,36 @@
+{
+  "source_size": [
+    1536,
+    1024
+  ],
+  "crop_coordinates": "left, top, right, bottom in original pixels",
+  "crops": [
+    {
+      "material": "Sandstone",
+      "box": [
+        850,
+        340,
+        1310,
+        510
+      ]
+    },
+    {
+      "material": "Water",
+      "box": [
+        380,
+        830,
+        740,
+        1010
+      ]
+    },
+    {
+      "material": "Foliage",
+      "box": [
+        740,
+        510,
+        1040,
+        640
+      ]
+    }
+  ]
+}

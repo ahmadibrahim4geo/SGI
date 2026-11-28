@@ -1,0 +1,61 @@
+name: Verify and package SGI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          lfs: true
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install development requirements
+        run: |
+          python -m pip install -r requirements-terrain.txt
+          npm ci
+      - name: Validate files and run unit tests
+        run: |
+          python -B scripts/validate_skill.py
+          python -B scripts/validate_scientific_registry.py
+          python -B -m unittest discover -s tests
+          node interactive-workflow/build_standalone.cjs --check
+          npm test
+          if git grep -n -P '\p{Arabic}' -- README.md ':(glob)**/README*.md'; then
+            echo "Move Arabic README content to the Arabic usage guide."
+            exit 1
+          fi
+      - name: Verify the HTML guides in Chromium
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:browser
+          npm run test:showcase
+      - name: Build and verify archives
+        run: |
+          python -B scripts/build_plugin.py
+          python -B scripts/build_plugin.py --check
+      - uses: actions/upload-artifact@v6
+        with:
+          name: sgi-build
+          path: |
+            SGI-Plugins/artifacts/sgi-plugin-*.zip
+            SGI-Plugins/artifacts/sgi-skill-*.zip
+            SGI-Plugins/artifacts/build-report.json
+          if-no-files-found: error

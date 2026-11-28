@@ -1,0 +1,19 @@
+{
+  "id": "sgi-hybrid-illustration",
+  "tool": "image_gen",
+  "interface": "ChatGPT image generation tool",
+  "model_id": "not_exposed",
+  "seed": "not_exposed",
+  "generated_on": "2026-11-26",
+  "file": "supplement/sgi-hybrid-illustration.png",
+  "prompt_file": "supplement/sgi-hybrid-prompt.json",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "834b870bd1d2ff39b57951c6188c3237c9cfce72cf0b0bb1a43f6e05f7535aed",
+  "geometry_reference": "models/classic-cartoon.png",
+  "foundation_reference_original": "assets/gallery/mountain-environment.webp",
+  "foundation_reference_packaged": "reference-audit/mountain-style-reference.webp",
+  "review_mode": "SELF_REVIEW",
+  "approval": "pending",
+  "material_detail_reference": "models/realism-60.png"
+}

@@ -1,0 +1,43 @@
+{
+  "status": "experimental_pending_user_approval",
+  "user_selected_foundation": "Existing generated SGI panoramic environment illustrations",
+  "map_workflow": "Map rendering follows its own source, CRS/projection, extent, GIS-guide and preservation requirements.",
+  "candidates": [
+    {
+      "id": "sgi_pictorial_atlas",
+      "name_ar": "أطلس SGI المرسوم",
+      "name_en": "SGI Pictorial Atlas",
+      "role": "reference-derived foundation sample",
+      "source_ids": [
+        "mountain-environment"
+      ],
+      "traits": [
+        "rich material-specific color",
+        "drawn volumetric forms",
+        "fine deliberate edges",
+        "readable water and foliage"
+      ],
+      "realism_level": null,
+      "audited_related_ids": [
+        "forest-environment",
+        "coastal-environment"
+      ]
+    },
+    {
+      "id": "sgi_hybrid_illustration",
+      "name_ar": "هجين SGI المستند إلى البانورامات",
+      "name_en": "SGI Hybrid Illustration",
+      "role": "Experimental enrichment of the selected foundation",
+      "foundation": "sgi_pictorial_atlas",
+      "detail_reference": "models/realism-60.png",
+      "traits": [
+        "foundation palette and painted volume",
+        "selected realistic material weathering",
+        "believable water shading",
+        "fine vegetation detail",
+        "quiet supporting ground"
+      ],
+      "realism_level": null
+    }
+  ]
+}

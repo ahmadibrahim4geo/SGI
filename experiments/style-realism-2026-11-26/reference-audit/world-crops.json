@@ -1,0 +1,30 @@
+[
+  {
+    "source": "assets/style-examples/natural-environments-world-map.png",
+    "source_size": [
+      16542,
+      11694
+    ],
+    "crop_box": [
+      7306,
+      3136,
+      10339,
+      5376
+    ],
+    "file": "world-desert-detail.webp"
+  },
+  {
+    "source": "assets/style-examples/natural-environments-world-map.png",
+    "source_size": [
+      16542,
+      11694
+    ],
+    "crop_box": [
+      10063,
+      2481,
+      13096,
+      4825
+    ],
+    "file": "world-mountain-detail.webp"
+  }
+]

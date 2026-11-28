@@ -1,32 +1,40 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "scientific-geomorphology-illustration",
-  "version": "0.8.0",
-  "description": "Create and review scientific landform illustrations using causal relationships, a drawing atlas, protected-map workflows and terrain sections.",
+  "version": "0.14.0",
+  "description": "Draw scientific landforms, restyle images, and illustrate protected maps through the conversation. Use the visual guide to discuss camera and representation choices.",
   "author": {
     "name": "Ahmad Ibrahim",
     "url": "https://github.com/ahmadibrahim4geo"
   },
   "homepage": "https://github.com/ahmadibrahim4geo/SGI",
   "repository": "https://github.com/ahmadibrahim4geo/SGI",
-  "keywords": ["geomorphology", "scientific illustration", "terrain", "cartography"],
+  "keywords": [
+    "geomorphology",
+    "scientific illustration",
+    "terrain",
+    "cartography"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Scientific Geomorphology Illustration",
-        "shortDescription": "Draw landforms with scientific guidance",
-        "longDescription": "Compose a scene, edit selected content, or reframe the same scene. Review drainage, dune orientation, terrain sections and river evolution using the bundled atlas and local guides.",
+        "shortDescription": "Draw scientific landforms",
+        "longDescription": "Describe the subject, camera and representation in chat. An optional visual guide illustrates the choices. The agent can read chat attachments or an authorized local project path with GeoTIFF, GeoJSON, Shapefile, GeoPackage or File Geodatabase data.",
         "developerName": "Ahmad Ibrahim",
         "category": "Productivity",
-        "capabilities": ["Read", "Write"],
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
         "websiteURL": "https://github.com/ahmadibrahim4geo/SGI",
         "composerIcon": "./assets/sgi-icon-256.png",
         "logo": "./assets/sgi-logo-384.png",
         "brandColor": "#0A6E7D",
         "defaultPrompt": [
-          "Illustrate a dry wadi, alluvial fan and road crossing.",
+          "Help me describe the camera position and style for a river valley. Show the island compass as an example if useful.",
           "Compare barchan and parabolic dunes under the same wind.",
-          "Create a valley plan and cross-section from my local DEM."
+          "Show examples of a plan, block diagram and cutaway, then inspect the GIS files in the project folder I specify."
         ]
       }
     }

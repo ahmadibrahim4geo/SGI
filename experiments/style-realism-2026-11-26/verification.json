@@ -1,0 +1,78 @@
+{
+  "request_id": "ISTYLE-01",
+  "task_id": "style-realism-trial",
+  "revision": "panoramic-hybrid-review-2",
+  "checked_at": "2026-11-26T20:35:42.381476+00:00",
+  "overall_status": "PARTIAL",
+  "review_mode": "SELF_REVIEW",
+  "production_commit": "bb78048ba72fb9067110731458771ae9cf658b7d",
+  "criteria": [
+    {
+      "id": "12_labelled_primary_models",
+      "status": "VERIFIED",
+      "evidence": "12 distinct decoded PNGs at 1536x1024, matching manifest and generation-record SHA256; captions visually inspected.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "individual_images_and_comparison",
+      "status": "VERIFIED",
+      "evidence": "Primary contact sheet, twelve original files, three-way hybrid board and material crops decoded and visually inspected.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "definitions_prompts_reports_plan",
+      "status": "VERIFIED",
+      "evidence": "All required documents read back, 32 JSON files parsed, local Markdown links resolved. Science and progression reviews include limitations.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "isolated_experiment_and_core_preservation",
+      "status": "VERIFIED",
+      "evidence": "Eight baseline file hashes unchanged; git diff --name-only HEAD is empty.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "viewer_operation",
+      "status": "VERIFIED",
+      "evidence": "review/ui-verification.json: 12 cards, 18 images decoded, 25 local links, selection, keyboard dialog, Escape, focus return, close button, RTL, widths 390 and 1280.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "panoramic_foundation_and_hybrid",
+      "status": "VERIFIED",
+      "evidence": "Two supplemental images generated and inspected against mountain panorama and realism-60. Actual prompts, hashes, material crops and user clarification preserved. Map probe retained only in attempts.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "scientific_geometry_preservation",
+      "status": "PARTIAL",
+      "evidence": "Continuous river and plausible inner deposition/outer erosion retained at scene scale. Small bank edges, foliage, fractures and grains were repainted. Exact metric geometry was not established.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "ten_strictly_increasing_realism_steps",
+      "status": "PARTIAL",
+      "evidence": "Lower steps distinct. Upper steps visually close. Revised 90% improved texture; 90 to 100 ordering remains uncertain. See 05-visual-progression.md.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "distinct_anime_identity",
+      "status": "PARTIAL",
+      "evidence": "Anime specimen generated, but separation from the other drawn styles is modest in this scene.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "style_transfer_across_multiple_scenes",
+      "status": "NOT_RUN",
+      "evidence": "Hybrid prototype uses one fixed valley. Transfer to another phenomenon remains proposed work.",
+      "review_mode": "SELF_REVIEW"
+    },
+    {
+      "id": "final_user_approval_and_integration",
+      "status": "NOT_RUN",
+      "evidence": "User review gate remains pending. No production skill, README, root index, plugin or remote branch changes performed during this trial.",
+      "review_mode": "SELF_REVIEW"
+    }
+  ],
+  "scope_note": "Artifact delivery and viewer checks succeeded. Scientific exactness, all-step monotonicity and production integration are not claimed complete."
+}

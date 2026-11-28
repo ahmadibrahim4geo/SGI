@@ -3,12 +3,25 @@ name: scientific-geomorphology-illustration
 description: Create, edit and change the viewpoint of clean scientific-cartoon geography and geomorphology illustrations from an existing map, optional GIS/DEM guides, an area boundary, or a freely described scene. Resolve missing drawing requirements and size before rendering; preserve scene relationships, geographic limits and supplied-sheet locks.
 ---
 
-# Scientific Geomorphology Illustration — v0.8.0
+# Scientific Geomorphology Illustration — v0.14.0
 
 ## North star
 **STYLE FIRST.** Produce clean, colorful, deliberately illustrated scientific geography, with readable relationships and flat or modeled forms according to the chosen 2D or 3D-looking presentation. Data guides the drawing; the requested result remains an illustration rather than an unstyled GIS layer view, raw hillshade, photograph or generic realistic 3D render.
 
-The user's brief defines the subject and composition. The bundled images are non-exhaustive **product examples**, optionally useful for drawing attributes. They impose no category, matching-image requirement, or reference quota. Arabic originals remain in Environments; English copies remain inside this skill.
+The user's brief defines the subject and composition. The existing panoramic environment illustrations are the foundation of SGI's drawing identity: learn their material colors, drawn volume, fine edges and readable detail. They impose no scene-object list, camera, matching-image requirement or reference quota. Read `references/illustration-style-system.md` for panoramic, hybrid, classic cartoon, Japanese anime and adjustable realism profiles. Arabic originals remain in Environments; English copies remain inside this skill.
+
+Read [agents/drawing-dialogue.md](agents/drawing-dialogue.md) for drawing, conversion and revision requests. Gather choices, handle the actual files and return the drawing through the conversation. The optional visual guide illustrates camera, style and representation choices. The island demonstration explains camera settings for the user's actual subject.
+
+For an incomplete request, use the user's settled requirements and ask only about choices that materially affect the result. Inspect the role and locks of any supplied map, sheet or image before proposing controls. Existing-view edits retain source projection, framing, placement and protected areas. The coastal example is available for exploring controls separately from the user's scene.
+
+When the user needs help choosing a view, show direction, horizontal distance from the feature, height above the ground under the camera, tilt and forward coverage as separate controls. Let them aim automatically at the selected point where elevations exist or set tilt manually. Use `derived_camera.effective_pitch_down_deg` for the selected view and `view_range_m` for the desired forward coverage. Accept intuitive choices in conversation when numeric values are unnecessary.
+
+Use `scripts/import_scene_gis.py` with GDAL for the user's GIS attachment or authorized project folder. Local projects may use a GeoPackage or File Geodatabase directly. Confirm the input role, CRS and elevation units before measuring. Use the [illustrated guide](references/interactive-workflow.md) to help choose a representation separately from the art style.
+
+## Understand the requested image and style
+Use `references/adaptive-drawing-dialogue.md` with the intake guide to resolve missing subject/phenomena, scope, final dimensions, presentation/view, palette and detail priorities. Reuse settled choices and accept delegation. **SGI Hybrid Illustration** is the default, built on the SGI Panoramic Atlas tradition. An unqualified realistic request selects **Adjustable Realism 60%** unless a level is given. An image-conversion request with an open style is an opportunity to offer the style choices. Style and representation are separate. The bilingual profiles are in `references/styles/registry.json`.
+
+When the user requests a whole environment or additional neighboring phenomena, research the relevant natural setting and interactions using available tools, then select compatible features and inspect their cause/path/receiver relationships. Do not interpret “everything” as all catalog items coexisting. Maps retain their separate GIS, projection, extent and preservation contracts.
 
 A base map supplies the drawing surface and protected geometry; vectors/DEM supply optional placement/shape guidance; scientific sources explain phenomena; product examples can illustrate style. These roles are distinct.
 
@@ -47,11 +60,11 @@ For a directed view or camera change, establish the scene's spatial reference, t
 
 Keep **OPEN SCENE** distinct from **BOUNDED AREA**. A specified country/region, study-area boundary or mapped edit region limits the geography to draw. Pulling the camera back changes framing, not that boundary; do not introduce outside terrain/features. Existing sheets keep their own view, extent and all protected content unless explicitly changed.
 
-For an explicit **existing-image viewpoint or framing change**, read `references/viewpoint-reframing.md`. Distinguish reframing from moving/orbiting a camera and from rotating the image in its own plane. Retain the selected source, measured size and causal relationships; resolve camera origin versus gaze and any material conflict with sheet/pixel locks. Record requested versus sent settings and actual visibility without claiming measured 3D geometry from a generative edit. This is an operation within the four input routes, not a fifth route.
+For an explicit **existing-image viewpoint or framing change**, read `references/viewpoint-reframing.md`. Resolve the observer's side, gaze and how the scene's principal axis projects in the new view. For a major move, guide the new composition with the same scene's projected geometry or a block-in. Check visible evidence of the move before accepting the image. Retain the selected source, measured size and causal relationships. Report approximate geometry as such.
 
 ## Before rendering — REQUIRED
 - Discuss missing material requirements first, using `references/intake-and-four-modes.md`. Establish subject/place, intended phenomena, dry/wet/seasonal condition when material, requested changes, locks, 2D versus 3D-looking presentation, camera/framing, open-versus-bounded spatial scope and text policy. Inherit settled choices for existing-scene work. Research/propose phenomena for new scenes or requested content additions, not as a mandatory redesign step for camera-only edits.
-- For a **new canvas**, use `references/canvas-formats.md`. If size is unresolved, offer relevant screen or print standards and a custom option, then get the user's choice before rendering. Resolve any ambiguous `2K`/`4K` label and the orientation and density for print. Take dimensions from this brief. Use an example's size only when the user explicitly asks to match it.
+- For a **new canvas**, use `references/canvas-formats.md`. For general screen work use 2K QHD (2560 × 1440) or 4K UHD (3840 × 2160), swapping width and height for portrait. Use DCI or a renderer tier when specified and ask only when the intended standard or orientation would materially change the drawing. Resolve print orientation and density where needed. Carry exact pixel dimensions into the renderer preflight.
 - For an **existing sheet**, measure and retain its actual dimensions/orientation and preserve frame, margins, labels, coordinates, scale bars, compass, inset layout and protected geography. Changes to these need an explicit user instruction. Unknown DPI is not permission to invent metadata.
 - **Check the active image tool's native size support** using `references/image-models-and-sizing.md`. Identify the actual renderer and interface where visible, then check the requested pixels against the controls for that operation. If unsupported or unverified, explain the active tool's limits and supported sizes before rendering. Resolve the size or method with the user before substituting anything. Measure the saved result against the agreed dimensions.
 - In place-based work, ask once whether useful local layers/DEM are available if this is not already answered. Prefer relevant supplied/local data. Accept none; do not require GIS or download a replacement automatically.
@@ -82,6 +95,9 @@ Check the actual candidate against the five quality gates, repair a diagnosed fa
 - **Optional product examples:** `references/learning-from-product-examples.md` and `references/reference-library.md` explain how to generalize visual cues to any requested subject.
 
 ## Lookup table for agent
+- `references/adaptive-drawing-dialogue.md` — adaptive subject, dimensions, style, palette and detail intake; whole-environment selection and neighbor effects.
+- `references/interactive-workflow.md` — visual guide, camera examples and conversational GIS workflow.
+- `references/illustration-style-system.md` and `references/styles/registry.json` — bilingual style profiles, realism default 60%, examples and calibration limits.
 - `references/intake-and-four-modes.md` — route selection, pre-render dialogue, paper/custom sizing and drawing brief.
 - `references/canvas-formats.md` — user-selected screen, print and custom canvas formats with exact pixel conversions.
 - `references/image-models-and-sizing.md` — renderer selection, native size preflight, unsupported-size dialogue and measured output.

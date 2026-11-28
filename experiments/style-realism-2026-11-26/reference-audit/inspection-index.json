@@ -1,0 +1,102 @@
+[
+  {
+    "id": "volcanic-environment",
+    "file": "assets/gallery/volcanic-environment.webp",
+    "review_sheet": "core-environments-1.webp"
+  },
+  {
+    "id": "tectonic-environment",
+    "file": "assets/gallery/tectonic-environment.webp",
+    "review_sheet": "core-environments-1.webp"
+  },
+  {
+    "id": "mountain-environment",
+    "file": "assets/gallery/mountain-environment.webp",
+    "review_sheet": "core-environments-1.webp"
+  },
+  {
+    "id": "coastal-environment",
+    "file": "assets/gallery/coastal-environment.webp",
+    "review_sheet": "core-environments-1.webp"
+  },
+  {
+    "id": "karst-environment",
+    "file": "assets/gallery/karst-environment.webp",
+    "review_sheet": "core-environments-1.webp"
+  },
+  {
+    "id": "savanna-grasslands-lakes-and-wetlands",
+    "file": "assets/gallery/savanna-grasslands-lakes-and-wetlands.webp",
+    "review_sheet": "core-environments-2.webp"
+  },
+  {
+    "id": "desert-environment",
+    "file": "assets/gallery/desert-environment.webp",
+    "review_sheet": "core-environments-2.webp"
+  },
+  {
+    "id": "forest-environment",
+    "file": "assets/gallery/forest-environment.webp",
+    "review_sheet": "core-environments-2.webp"
+  },
+  {
+    "id": "atmospheric-environment",
+    "file": "assets/gallery/atmospheric-environment.webp",
+    "review_sheet": "core-environments-2.webp"
+  },
+  {
+    "id": "water-environment",
+    "file": "assets/gallery/water-environment.webp",
+    "review_sheet": "core-environments-2.webp"
+  },
+  {
+    "id": "ocean-floor-environment",
+    "file": "assets/gallery/ocean-floor-environment.webp",
+    "review_sheet": "core-environments-3.webp"
+  },
+  {
+    "id": "environmental-features-collection",
+    "file": "assets/gallery/environmental-features-collection.webp",
+    "review_sheet": "core-environments-3.webp"
+  },
+  {
+    "id": "human-interaction-with-seas-and-oceans",
+    "file": "assets/gallery/human-interaction-with-seas-and-oceans.webp",
+    "review_sheet": "core-environments-3.webp"
+  },
+  {
+    "id": "human-interaction-with-glacial-environments",
+    "file": "assets/gallery/human-interaction-with-glacial-environments.webp",
+    "review_sheet": "core-environments-3.webp"
+  },
+  {
+    "id": "human-interaction-with-coasts",
+    "file": "assets/gallery/human-interaction-with-coasts.webp",
+    "review_sheet": "core-environments-3.webp"
+  },
+  {
+    "id": "human-interaction-with-deserts",
+    "file": "assets/gallery/human-interaction-with-deserts.webp",
+    "review_sheet": "core-environments-4.webp"
+  },
+  {
+    "id": "human-interaction-with-forests",
+    "file": "assets/gallery/human-interaction-with-forests.webp",
+    "review_sheet": "core-environments-4.webp"
+  },
+  {
+    "id": "natural-environments-world-map",
+    "file": "assets/gallery/natural-environments-world-map.webp",
+    "review_sheet": "core-environments-4.webp"
+  },
+  {
+    "id": "environments-overview",
+    "file": "assets/gallery/environments-overview.webp",
+    "review_sheet": "core-environments-4.webp"
+  },
+  {
+    "id": "ancient-civilizations",
+    "file": "assets/gallery/ancient-civilizations.webp",
+    "review_sheet": "core-environments-4.webp"
+  }
+]

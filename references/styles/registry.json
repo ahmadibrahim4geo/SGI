@@ -1,0 +1,1070 @@
+{
+  "schema_version": "1.0",
+  "system": "Illustration Style & Realism Control System",
+  "version": "0.9.0",
+  "integration_authorized_on": "2026-11-26",
+  "defaults": {
+    "style_id": "sgi-hybrid-illustration",
+    "realism_level": 60,
+    "realism_default_rationale": "Balanced naturalistic detail and scientific readability demonstrated in the valley trial; editorial default, not a measured optimum."
+  },
+  "profiles": [
+    {
+      "id": "sgi-pictorial-atlas",
+      "name_en": "SGI Panoramic Atlas",
+      "name_ar": "أطلس SGI البانورامي",
+      "aliases": [
+        "panoramic",
+        "panorama",
+        "SGI Pictorial Atlas",
+        "panoramic atlas",
+        "بانورامي",
+        "بانوراما",
+        "أسلوب البيئات",
+        "اطلس بانورامي"
+      ],
+      "traits": [
+        "rich material-specific colors",
+        "drawn volumetric rock planes",
+        "fine deliberate edges",
+        "readable water and foliage"
+      ],
+      "review": "panoramic foundation selected by the author; one fixed-valley transfer sample"
+    },
+    {
+      "id": "sgi-hybrid-illustration",
+      "name_en": "SGI Hybrid Illustration",
+      "name_ar": "رسم SGI الهجين",
+      "aliases": [
+        "hybrid",
+        "SGI hybrid",
+        "hybrid illustration",
+        "هجين",
+        "الهجين",
+        "النمط الهجين",
+        "هجين بانورامي"
+      ],
+      "traits": [
+        "panoramic color and painted volume",
+        "selective naturalistic material weathering",
+        "water depth and modest reflections",
+        "fine vegetation inside stable footprints",
+        "quiet supporting ground"
+      ],
+      "review": "author approved integration after viewing the valley hybrid; cross-environment transfer not yet tested"
+    },
+    {
+      "id": "classic-cartoon",
+      "name_en": "Classic Cartoon",
+      "name_ar": "الكرتون الكلاسيكي",
+      "aliases": [
+        "cartoon",
+        "classic cartoon",
+        "classic",
+        "كرتون",
+        "كرتوني",
+        "كرتون كلاسيكي",
+        "الكرتون الكلاسيك",
+        "كرتوني كلاسيكي"
+      ],
+      "traits": [
+        "simplified scientifically correct silhouettes",
+        "intentional clear contours",
+        "broad material fills",
+        "economical shadows"
+      ],
+      "review": "one valley sample visually reviewed"
+    },
+    {
+      "id": "japanese-anime",
+      "name_en": "Japanese Anime",
+      "name_ar": "الأنمي الياباني",
+      "aliases": [
+        "anime",
+        "japanese anime",
+        "japanese",
+        "أنمي",
+        "انمي",
+        "الأنمي الياباني",
+        "النظام الياباني",
+        "الانمي الياباني"
+      ],
+      "traits": [
+        "painted environmental backgrounds",
+        "grouped foliage and material colors",
+        "controlled cel-like shadow boundaries",
+        "atmospheric depth",
+        "no automatic characters or decorative fantasy"
+      ],
+      "review": "one valley sample reviewed; visual separation from other drawn styles was modest"
+    },
+    {
+      "id": "cartoon-3d",
+      "name_en": "3D Cartoon",
+      "name_ar": "الكرتون ثلاثي الأبعاد",
+      "aliases": [
+        "cartoon 3d",
+        "3d cartoon",
+        "cartoon_3d",
+        "pixar-like",
+        "كرتون ثلاثي الابعاد",
+        "كرتون ثري دي"
+      ],
+      "traits": [
+        "rounded volumes",
+        "smooth materials",
+        "warm directional lighting",
+        "clear depth"
+      ],
+      "use_en": "Engaging three-dimensional-looking educational landscapes",
+      "use_ar": "المشاهد التعليمية ذات العمق البصري",
+      "generation_prompt": "Use rounded forms, smooth illustrated materials and coherent directional lighting for volumetric cartoon scenery. Use only general visual traits of any reference supplied. Avoid unrelated characters and preserve the scientific feature relationships. An editable model requires a separate actual 3D workflow.",
+      "preview": {
+        "colors": [
+          "#ffcf84",
+          "#afcf7e",
+          "#55a36f",
+          "#aa907b",
+          "#efd8b8"
+        ],
+        "water": "#46b8d8",
+        "deep": "#27678c",
+        "forest": "#2e8961",
+        "ink": "#34584d",
+        "sky": "#d9f4eb",
+        "shade": 1.35,
+        "technique": "rounded"
+      }
+    },
+    {
+      "id": "adjustable-realism",
+      "name_en": "Adjustable Realism",
+      "name_ar": "الواقعية المتدرجة",
+      "aliases": [
+        "realism",
+        "realistic",
+        "adjustable realism",
+        "realistic system",
+        "naturalistic",
+        "رياليستيك",
+        "رياليستيكي",
+        "ريالستيك",
+        "رياليزم",
+        "واقعي",
+        "واقعية",
+        "الواقعية",
+        "النظام الرياليستيك",
+        "الواقعية المتدرجة"
+      ],
+      "traits": [
+        "deliberate scientific illustration",
+        "progressive line and material treatment",
+        "scientific and scene constraints independent of visual naturalism"
+      ],
+      "review": "ten profiles available; upper-level spacing and monotonicity remain partial"
+    },
+    {
+      "id": "flat-vector",
+      "name_en": "Flat Vector Illustration",
+      "name_ar": "الرسم المتجهي المسطح",
+      "aliases": [
+        "flat vector",
+        "flat_vector",
+        "رسم متجهي مسطح",
+        "فيكتور مسطح"
+      ],
+      "traits": [
+        "flat fills",
+        "clear silhouettes",
+        "selective boundaries",
+        "little shadow"
+      ],
+      "use_en": "Atlases and process diagrams",
+      "use_ar": "الأطالس ومخططات العمليات",
+      "generation_prompt": "Simplify to clean closed silhouettes and discrete flat fills. Use a few crisp boundaries and little shadow. Maintain drainage and relative form. Deliver editable vectors only when using an actual vector pipeline.",
+      "preview": {
+        "colors": [
+          "#f0d492",
+          "#acd18d",
+          "#62a38c",
+          "#738789",
+          "#d6ddd4"
+        ],
+        "water": "#76bed4",
+        "deep": "#326484",
+        "forest": "#378366",
+        "ink": "#254852",
+        "sky": "#e2f0f0",
+        "shade": 0.24,
+        "banded": true,
+        "technique": "flat"
+      }
+    },
+    {
+      "id": "low-poly",
+      "name_en": "Low Poly Style",
+      "name_ar": "الرسم منخفض المضلعات",
+      "aliases": [
+        "low poly",
+        "low_poly",
+        "منخفض المضلعات"
+      ],
+      "traits": [
+        "large geometric facets",
+        "readable volumes",
+        "simple lighting"
+      ],
+      "use_en": "Educational relief and basins",
+      "use_ar": "التضاريس التعليمية والأحواض",
+      "generation_prompt": "Build the view from coarse readable planar facets while preserving ridges, valley positions and coast. Use one directional light and minimal texture. Preserve the diagnostic shape rather than increasing polygon detail.",
+      "preview": {
+        "colors": [
+          "#d5b47f",
+          "#a4bb78",
+          "#627e58",
+          "#9e7a63",
+          "#d8c3a1"
+        ],
+        "water": "#439db7",
+        "deep": "#294f77",
+        "forest": "#496849",
+        "ink": "#35433a",
+        "sky": "#dbe4dc",
+        "shade": 1.55,
+        "banded": true,
+        "technique": "facets"
+      }
+    },
+    {
+      "id": "watercolor",
+      "name_en": "Watercolor Style",
+      "name_ar": "الرسم بالألوان المائية",
+      "aliases": [
+        "watercolour",
+        "watercolor style",
+        "ألوان مائية",
+        "الالوان المائيه"
+      ],
+      "traits": [
+        "translucent washes",
+        "soft transitions",
+        "paper grain",
+        "retained diagnostic edges"
+      ],
+      "use_en": "Natural environments and illustrated atlases",
+      "use_ar": "البيئات الطبيعية والأطالس المصوّرة",
+      "generation_prompt": "Use layered transparent washes, soft transitions and subtle paper granulation. Keep shorelines, stream junctions and diagnostic edges legible. Do not move features to suit watercolor bleeding.",
+      "preview": {
+        "colors": [
+          "#efe3b9",
+          "#c2d2a0",
+          "#8cae9b",
+          "#a2a0a0",
+          "#e6dbd8"
+        ],
+        "water": "#87bfc9",
+        "deep": "#537e94",
+        "forest": "#688e78",
+        "ink": "#556b68",
+        "sky": "#f8f4eb",
+        "shade": 0.64,
+        "technique": "wash"
+      }
+    },
+    {
+      "id": "pen-and-ink",
+      "name_en": "Pen and Ink Illustration",
+      "name_ar": "الرسم بالقلم والحبر",
+      "aliases": [
+        "pen and ink",
+        "pen_and_ink",
+        "ink drawing",
+        "القلم والحبر",
+        "حبر"
+      ],
+      "traits": [
+        "fine contours",
+        "directional hatching and stippling",
+        "monochrome print contrast"
+      ],
+      "use_en": "Print and scientific plates",
+      "use_ar": "الطباعة واللوحات العلمية",
+      "generation_prompt": "Use fine monochrome edge lines, directional hatching and sparse stipple. Let stroke direction follow landforms. Separate water and land by tone and line structure. Keep fine marks distinct at delivery size.",
+      "preview": {
+        "colors": [
+          "#e9e7e0",
+          "#d6d4ce",
+          "#b8bab3",
+          "#9b9c96",
+          "#dedbd5"
+        ],
+        "water": "#cbd5d7",
+        "deep": "#45535a",
+        "forest": "#727970",
+        "ink": "#2e3233",
+        "sky": "#fbf9f2",
+        "shade": 0.61,
+        "technique": "ink"
+      }
+    },
+    {
+      "id": "colored-pencil",
+      "name_en": "Colored Pencil Illustration",
+      "name_ar": "الرسم بالأقلام الملونة",
+      "aliases": [
+        "colored pencil",
+        "coloured pencil",
+        "colored_pencil",
+        "اقلام ملونة",
+        "اقلام الوان"
+      ],
+      "traits": [
+        "tactile directional strokes",
+        "muted layered hues",
+        "selective linework"
+      ],
+      "use_en": "Landform and rock texture plates",
+      "use_ar": "لوحات الأشكال الأرضية وخامات الصخور",
+      "generation_prompt": "Lay down directional colored-pencil strokes and restrained layered hues. Use contour marks to describe relief rather than decorative noise. Hold stream outlines and strata boundaries fixed.",
+      "preview": {
+        "colors": [
+          "#e2c398",
+          "#c1c58d",
+          "#889675",
+          "#a0887c",
+          "#d9c3ab"
+        ],
+        "water": "#91b8c4",
+        "deep": "#536f86",
+        "forest": "#638465",
+        "ink": "#665447",
+        "sky": "#f5eedb",
+        "shade": 0.78,
+        "technique": "pencil"
+      }
+    },
+    {
+      "id": "clay-render",
+      "name_en": "Clay Render Style",
+      "name_ar": "أسلوب المجسّمات الطينية",
+      "aliases": [
+        "clay render",
+        "clay_render",
+        "clay",
+        "مجسم طيني",
+        "مجسمات طينية"
+      ],
+      "traits": [
+        "matte rounded volumes",
+        "soft diffuse shadows",
+        "sculpted material"
+      ],
+      "use_en": "Simplified erosion and deposition",
+      "use_ar": "شرح النحت والترسيب في كتل مبسطة",
+      "generation_prompt": "Treat the landforms as matte sculpted clay with soft broad light and contact shadows. Keep volumes rounded where the science allows. Preserve ridge order, channels and relative relief.",
+      "preview": {
+        "colors": [
+          "#edc7a2",
+          "#d3b49a",
+          "#b29383",
+          "#a47e70",
+          "#eed6c0"
+        ],
+        "water": "#a09eb9",
+        "deep": "#625b82",
+        "forest": "#8e7768",
+        "ink": "#553e50",
+        "sky": "#f1e2d1",
+        "shade": 1.04,
+        "technique": "clay"
+      }
+    },
+    {
+      "id": "paper-cut",
+      "name_en": "Paper Cut Style",
+      "name_ar": "الورق متعدد الطبقات",
+      "aliases": [
+        "أسلوب الورق متعدد الطبقات",
+        "paper cut",
+        "paper_cut",
+        "layered paper",
+        "ورق مقصوص",
+        "ورق متعدد الطبقات"
+      ],
+      "traits": [
+        "discrete stepped sheets",
+        "crisp cut edges",
+        "light offset shadows"
+      ],
+      "use_en": "Elevation bands and educational sections",
+      "use_ar": "مستويات الارتفاع والقطاعات التعليمية",
+      "generation_prompt": "Build the surface from discrete cut-paper sheets with clear edges and shallow offset shadows. Use steps to communicate elevation classes if applicable. Treat any layer gap as graphic separation and distinguish elevation bands from actual geological strata.",
+      "preview": {
+        "colors": [
+          "#f1ce96",
+          "#c5d8a1",
+          "#7cab8b",
+          "#66817c",
+          "#bbc8b3"
+        ],
+        "water": "#72bbbd",
+        "deep": "#35727e",
+        "forest": "#4c8b68",
+        "ink": "#365550",
+        "sky": "#f5f1e5",
+        "shade": 0.7,
+        "banded": true,
+        "technique": "paper"
+      }
+    },
+    {
+      "id": "physiographic",
+      "name_en": "Physiographic Illustration",
+      "name_ar": "الرسم الجغرافي والفيزيوجرافي",
+      "aliases": [
+        "physiographic illustration",
+        "geographic illustration",
+        "فيزيوجرافي",
+        "الرسم الفيزيوجرافي"
+      ],
+      "traits": [
+        "diagnostic landform silhouettes",
+        "relief markings",
+        "clear drainage and terrain symbols"
+      ],
+      "use_en": "Landform maps and geomorphology atlases",
+      "use_ar": "خرائط الأشكال الأرضية وأطالس الجيومورفولوجيا",
+      "generation_prompt": "Use physiographic relief linework, consistent lighting and clear drainage symbols to distinguish landforms. Prioritize map topology and characteristic morphologies. Honor the source projection and extent when a map is supplied.",
+      "preview": {
+        "colors": [
+          "#dec58c",
+          "#bdc393",
+          "#799476",
+          "#897f69",
+          "#d5cbb5"
+        ],
+        "water": "#6ba6ae",
+        "deep": "#325968",
+        "forest": "#4e6851",
+        "ink": "#394b3d",
+        "sky": "#ece9d9",
+        "shade": 1.3,
+        "technique": "relief-ink"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 10,
+      "intended_traits": {
+        "terrain": "Flat masses and diagnostic silhouettes",
+        "rock_texture": "Flat bedding bands",
+        "light_shadow": "Two main tones",
+        "color_gradients": "Broad material fills",
+        "depth_perspective": "Overlap and relative size",
+        "water_soil_plants": "Simple channel, soil and canopy shapes",
+        "outline": "Strong deliberate outlines",
+        "abstraction": "Very high",
+        "microdetail": "Omitted",
+        "naturalism": "Minimal naturalistic cues"
+      },
+      "ordering_status": "visible_lower_range_in_valley_trial"
+    },
+    {
+      "level": 20,
+      "intended_traits": {
+        "terrain": "Few modeled slope planes",
+        "rock_texture": "Large material divisions",
+        "light_shadow": "Short grouped shadows",
+        "color_gradients": "Limited intermediate colors",
+        "depth_perspective": "Basic volume with fixed camera",
+        "water_soil_plants": "Large water and foliage groups",
+        "outline": "Clear outlines",
+        "abstraction": "High",
+        "microdetail": "Rare large marks",
+        "naturalism": "Simple drawn volume"
+      },
+      "ordering_status": "visible_lower_range_in_valley_trial"
+    },
+    {
+      "level": 30,
+      "intended_traits": {
+        "terrain": "Smooth major slope transitions",
+        "rock_texture": "Large facets and sparse joints",
+        "light_shadow": "Soft broad light transitions",
+        "color_gradients": "Material gradients",
+        "depth_perspective": "Clear foreground and distance",
+        "water_soil_plants": "Broad canopy and water gradients",
+        "outline": "Visible selective contours",
+        "abstraction": "Moderately high",
+        "microdetail": "Sparse pebbles and plant marks",
+        "naturalism": "Drawn atlas volume"
+      },
+      "ordering_status": "visible_lower_range_in_valley_trial"
+    },
+    {
+      "level": 40,
+      "intended_traits": {
+        "terrain": "Additional relief and eroded edges",
+        "rock_texture": "Readable joints and bedding variation",
+        "light_shadow": "Modeled cast and form shadows",
+        "color_gradients": "Controlled nuanced material tones",
+        "depth_perspective": "Atmospheric separation",
+        "water_soil_plants": "Simple reflections and canopy subgroups",
+        "outline": "Finer broken contours",
+        "abstraction": "Moderate",
+        "microdetail": "Limited grain and small branches",
+        "naturalism": "Moderately naturalistic painting"
+      },
+      "ordering_status": "visible_lower_range_in_valley_trial"
+    },
+    {
+      "level": 50,
+      "intended_traits": {
+        "terrain": "Secondary slope features",
+        "rock_texture": "Selective weathering and fractures",
+        "light_shadow": "Wider tonal modeling",
+        "color_gradients": "Richer local variations",
+        "depth_perspective": "Layered spatial depth",
+        "water_soil_plants": "More leaf groups and bank material",
+        "outline": "Colored selective edges",
+        "abstraction": "Moderate to low",
+        "microdetail": "Selective material detail",
+        "naturalism": "Balanced scientific painting"
+      },
+      "ordering_status": "visible_lower_range_in_valley_trial"
+    },
+    {
+      "level": 60,
+      "intended_traits": {
+        "terrain": "Legible secondary relief",
+        "rock_texture": "Weathering inside stable outcrop shapes",
+        "light_shadow": "Coherent soft and hard shadows",
+        "color_gradients": "Natural material gradients",
+        "depth_perspective": "Believable fixed-view depth",
+        "water_soil_plants": "Small branches, gravel and varied water shading",
+        "outline": "Fine painted edges",
+        "abstraction": "Low, retained for readability",
+        "microdetail": "Controlled material detail",
+        "naturalism": "Readable naturalistic illustration"
+      },
+      "ordering_status": "visible_lower_range_in_valley_trial"
+    },
+    {
+      "level": 70,
+      "intended_traits": {
+        "terrain": "Finer local relief",
+        "rock_texture": "Fine cracks and roughness",
+        "light_shadow": "More nuanced light transitions",
+        "color_gradients": "Subtle material variations",
+        "depth_perspective": "Detailed planes with quieter distance",
+        "water_soil_plants": "Finer foliage and water texture",
+        "outline": "Edges mainly defined by tone",
+        "abstraction": "Low",
+        "microdetail": "Fine but selective",
+        "naturalism": "Detailed authored naturalism"
+      },
+      "ordering_status": "PARTIAL"
+    },
+    {
+      "level": 80,
+      "intended_traits": {
+        "terrain": "Small erosional cues",
+        "rock_texture": "Detailed weathering variation",
+        "light_shadow": "Subtle shadow structure",
+        "color_gradients": "Fine local color variation",
+        "depth_perspective": "Consistent detail falloff",
+        "water_soil_plants": "Richer reflections and leaf clusters",
+        "outline": "Mostly tonal edges",
+        "abstraction": "Very low at focal features",
+        "microdetail": "Dense focal detail",
+        "naturalism": "High naturalistic illustration"
+      },
+      "ordering_status": "PARTIAL"
+    },
+    {
+      "level": 90,
+      "intended_traits": {
+        "terrain": "Finely modeled terrain surfaces",
+        "rock_texture": "Rich irregular weathering",
+        "light_shadow": "Refined interreflection and shadow cues",
+        "color_gradients": "Rich restrained variation",
+        "depth_perspective": "Highly modeled fixed-view depth",
+        "water_soil_plants": "Detailed leaves and complex water treatment",
+        "outline": "Delicate diagnostic edges",
+        "abstraction": "Selective only",
+        "microdetail": "Very fine controlled detail",
+        "naturalism": "High naturalism, near neighboring upper levels"
+      },
+      "ordering_status": "PARTIAL"
+    },
+    {
+      "level": 100,
+      "intended_traits": {
+        "terrain": "Highest requested illustrative terrain detail",
+        "rock_texture": "Finely authored geological texture",
+        "light_shadow": "Highly resolved illustrative lighting",
+        "color_gradients": "Subtle natural color variation",
+        "depth_perspective": "Rich fixed-view depth cues",
+        "water_soil_plants": "Very detailed illustrative materials",
+        "outline": "Minimal supportive edges",
+        "abstraction": "Only where science/readability needs it",
+        "microdetail": "Highest selective illustrative detail",
+        "naturalism": "Natural-history painting; no automatic photography"
+      },
+      "ordering_status": "PARTIAL"
+    }
+  ],
+  "examples": [
+    {
+      "id": "sgi-pictorial-atlas",
+      "style_id": "sgi-pictorial-atlas",
+      "realism_level": null,
+      "title_en": "SGI Panoramic Atlas",
+      "title_ar": "أطلس SGI البانورامي",
+      "description_en": "Rich atlas colors, crisp drawn facets and readable natural materials.",
+      "source_png": "experiments/style-realism-2026-11-26/supplement/sgi-pictorial-atlas.png",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "one_valley_self_review",
+      "image": "references/styles/examples/sgi-pictorial-atlas.webp",
+      "thumbnail": "references/styles/thumbs/sgi-pictorial-atlas.webp",
+      "source_png_sha256": "9e1de339df7c05086500b90d10bbd21e8774fcc0ad9009b5f41a4b94a95aa358",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "52774bb23bcb24fe1061523dae9d06d2dffaa6ae37bebea53f18ba1cabcfca09"
+    },
+    {
+      "id": "sgi-hybrid-illustration",
+      "style_id": "sgi-hybrid-illustration",
+      "realism_level": null,
+      "title_en": "SGI Hybrid Illustration",
+      "title_ar": "رسم SGI الهجين",
+      "description_en": "Panoramic identity enriched with selective naturalistic rock, water and foliage detail.",
+      "source_png": "experiments/style-realism-2026-11-26/supplement/sgi-hybrid-illustration.png",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "one_valley_self_review",
+      "image": "references/styles/examples/sgi-hybrid-illustration.webp",
+      "thumbnail": "references/styles/thumbs/sgi-hybrid-illustration.webp",
+      "source_png_sha256": "834b870bd1d2ff39b57951c6188c3237c9cfce72cf0b0bb1a43f6e05f7535aed",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "2b67f8d7e80896c3c6f47c1e7692f598bb01e2368673cba721b20e40f88920cf"
+    },
+    {
+      "id": "classic-cartoon",
+      "style_id": "classic-cartoon",
+      "realism_level": null,
+      "title_en": "Classic Cartoon",
+      "title_ar": "الكرتون الكلاسيكي",
+      "description_en": "Clear contours, simplified forms and economical shadows.",
+      "source_png": "experiments/style-realism-2026-11-26/models/classic-cartoon.png",
+      "source_png_sha256": "d84a54f05b4a696cfd850860940a78cc7df06b6ed05fd0e4166a634776836146",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "self_review",
+      "image": "references/styles/examples/classic-cartoon.webp",
+      "thumbnail": "references/styles/thumbs/classic-cartoon.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "429a71e9bb32820c3f333f696845758dd79dd29f8727c89f67974d5d2287d576"
+    },
+    {
+      "id": "japanese-anime",
+      "style_id": "japanese-anime",
+      "realism_level": null,
+      "title_en": "Japanese Anime",
+      "title_ar": "الأنمي الياباني",
+      "description_en": "Grouped colors and painted environmental depth; the initial style difference is modest.",
+      "source_png": "experiments/style-realism-2026-11-26/models/japanese-anime.png",
+      "source_png_sha256": "6250fb42f55c2e2c5770018a67cc8ac7d7d180ca720def73a446bd549c07a20b",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "self_review",
+      "image": "references/styles/examples/japanese-anime.webp",
+      "thumbnail": "references/styles/thumbs/japanese-anime.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "322a50ec7f1f6168d6347b01574cdb91f71889c378ecf939148df3722096567f"
+    },
+    {
+      "id": "cartoon-3d",
+      "style_id": "cartoon-3d",
+      "realism_level": null,
+      "title_en": "3D Cartoon",
+      "title_ar": "الكرتون ثلاثي الأبعاد",
+      "description_en": "Rounded illustrated volumes, modeled crowns and contact shadows.",
+      "description_ar": "أحجام مستديرة وتيجان مجسمة وظلال تماس.",
+      "width": 1536,
+      "height": 1024,
+      "image": "references/styles/examples/cartoon-3d.webp",
+      "thumbnail": "references/styles/thumbs/cartoon-3d.webp",
+      "source": "OpenAI ImageGen, fixed-view edit of the SGI Classic Cartoon valley plate",
+      "geometry_source": "references/styles/examples/classic-cartoon.webp",
+      "source_png": "dist/valley-style-revision/sources/cartoon-3d.png",
+      "source_png_sha256": "e79c5d30244e7cd13129e5f93300e606e402407b131568b98f32932525df86c1",
+      "sha256": "6b6d336cc21f1f0b78daae9ea77e7c4aa704c583f85134a069a274f402b18778"
+    },
+    {
+      "id": "realism-10",
+      "style_id": "adjustable-realism",
+      "realism_level": 10,
+      "title_en": "Adjustable Realism - 10%",
+      "title_ar": "الواقعية المتدرجة — 10%",
+      "description_en": "Deliberate scientific illustration with flat bedding bands.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-10.png",
+      "source_png_sha256": "2366fa2032f322edb2d47a7bf87ee8e8c5d4f7d11edf3a3b3de4d4bde52a1d04",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "self_review",
+      "image": "references/styles/examples/realism-10.webp",
+      "thumbnail": "references/styles/thumbs/realism-10.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "3cb27395fb347e4ed0294329d5aacdac638c6d4a0ba8da9ff56b318997d5fb08"
+    },
+    {
+      "id": "realism-20",
+      "style_id": "adjustable-realism",
+      "realism_level": 20,
+      "title_en": "Adjustable Realism - 20%",
+      "title_ar": "الواقعية المتدرجة — 20%",
+      "description_en": "Deliberate scientific illustration with large material divisions.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-20.png",
+      "source_png_sha256": "47224eb080d4b9018b806d915aa8f1bc14490a21caa0faef35bb506091a90e2b",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "self_review",
+      "image": "references/styles/examples/realism-20.webp",
+      "thumbnail": "references/styles/thumbs/realism-20.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9b713e50f40734f2b42cf72c93fa97fd12484353b39c45d3e0d85cdac3392c0d"
+    },
+    {
+      "id": "realism-30",
+      "style_id": "adjustable-realism",
+      "realism_level": 30,
+      "title_en": "Adjustable Realism - 30%",
+      "title_ar": "الواقعية المتدرجة — 30%",
+      "description_en": "Deliberate scientific illustration with large facets and sparse joints.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-30.png",
+      "source_png_sha256": "77d5d4aa65a69de82cf6fb6c3290826080d22df33bacdd3acec9980788b2498f",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "self_review",
+      "image": "references/styles/examples/realism-30.webp",
+      "thumbnail": "references/styles/thumbs/realism-30.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "1cd6c010d6e1ea332303ddc3ce50768b8c86a2d8e39d664e917f3c7af6868887"
+    },
+    {
+      "id": "realism-40",
+      "style_id": "adjustable-realism",
+      "realism_level": 40,
+      "title_en": "Adjustable Realism - 40%",
+      "title_ar": "الواقعية المتدرجة — 40%",
+      "description_en": "Deliberate scientific illustration with readable joints and bedding variation.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-40.png",
+      "source_png_sha256": "1689b7a59da99c3d81ee9fc8fef3892b7248b6c38c1ae77d77330e54ebd495a5",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "self_review",
+      "image": "references/styles/examples/realism-40.webp",
+      "thumbnail": "references/styles/thumbs/realism-40.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "30d336ee0c4081a3338d9b4404c3a9aa80ce77bf019ca8c6e38308f925a70503"
+    },
+    {
+      "id": "realism-50",
+      "style_id": "adjustable-realism",
+      "realism_level": 50,
+      "title_en": "Adjustable Realism - 50%",
+      "title_ar": "الواقعية المتدرجة — 50%",
+      "description_en": "Deliberate scientific illustration with selective weathering and fractures.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-50.png",
+      "source_png_sha256": "247f2c27f65c3656bc7592c2c5894f468f12b853462e7ed9698cc19fb8a0a41a",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "self_review",
+      "image": "references/styles/examples/realism-50.webp",
+      "thumbnail": "references/styles/thumbs/realism-50.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "79ec8723b5d789d3004aa621133e968d5ad69a52bdffce59187ac7768ccc3b0b"
+    },
+    {
+      "id": "realism-60",
+      "style_id": "adjustable-realism",
+      "realism_level": 60,
+      "title_en": "Adjustable Realism - 60%",
+      "title_ar": "الواقعية المتدرجة — 60%",
+      "description_en": "Deliberate scientific illustration with weathering inside stable outcrop shapes.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-60.png",
+      "source_png_sha256": "febb699211a5c494ae9acc950c0e41d9d3f0a03e595136b798ada3536995c59a",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "self_review",
+      "image": "references/styles/examples/realism-60.webp",
+      "thumbnail": "references/styles/thumbs/realism-60.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "11cdb7fe3ca272ddfd3639590f719e82f362de601cf6da9d05ba81f509245717"
+    },
+    {
+      "id": "realism-70",
+      "style_id": "adjustable-realism",
+      "realism_level": 70,
+      "title_en": "Adjustable Realism - 70%",
+      "title_ar": "الواقعية المتدرجة — 70%",
+      "description_en": "Deliberate scientific illustration with fine cracks and roughness.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-70.png",
+      "source_png_sha256": "3dea807d6899f6010da65e1c407b414b31eec9b36057ce952fcee4f65bcafe24",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "upper_spacing_partial",
+      "image": "references/styles/examples/realism-70.webp",
+      "thumbnail": "references/styles/thumbs/realism-70.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "4e35891c1caf7b978f2d62e7e8f6cbb61ee2414dd71f07541abb04b7a3ef25ca"
+    },
+    {
+      "id": "realism-80",
+      "style_id": "adjustable-realism",
+      "realism_level": 80,
+      "title_en": "Adjustable Realism - 80%",
+      "title_ar": "الواقعية المتدرجة — 80%",
+      "description_en": "Deliberate scientific illustration with detailed weathering variation.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-80.png",
+      "source_png_sha256": "d855bc254dcdff6ba93dd1667daaffe0cc58f0a1bc7462584255f71330cf3096",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "upper_spacing_partial",
+      "image": "references/styles/examples/realism-80.webp",
+      "thumbnail": "references/styles/thumbs/realism-80.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "42bba66664da2f5fb048b7c205545358d8c098cf1407dd590fe30a0bc04062ca"
+    },
+    {
+      "id": "realism-90",
+      "style_id": "adjustable-realism",
+      "realism_level": 90,
+      "title_en": "Adjustable Realism - 90%",
+      "title_ar": "الواقعية المتدرجة — 90%",
+      "description_en": "Deliberate scientific illustration with rich irregular weathering.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-90.png",
+      "source_png_sha256": "72ab6b3bba9ded3844acb6dd26879be66709278ab89e5897386c67d914897c8a",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "upper_spacing_partial",
+      "image": "references/styles/examples/realism-90.webp",
+      "thumbnail": "references/styles/thumbs/realism-90.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6fcf0462d5f230c2549868e4db002edbc914e55e5ceb181181285b9f83637e54"
+    },
+    {
+      "id": "realism-100",
+      "style_id": "adjustable-realism",
+      "realism_level": 100,
+      "title_en": "Adjustable Realism - 100%",
+      "title_ar": "الواقعية المتدرجة — 100%",
+      "description_en": "Deliberate scientific illustration with finely authored geological texture.",
+      "source_png": "experiments/style-realism-2026-11-26/models/realism-100.png",
+      "source_png_sha256": "96774587ae00aecd1d5519370ec974513b99c93a17c43cc6724dbf65bb96ab5e",
+      "generator": "ChatGPT",
+      "tool": "image_gen",
+      "model_id": "not_exposed",
+      "science_status": "scene_scale_self_review; exact_geometry_partial",
+      "visual_review": "upper_spacing_partial",
+      "image": "references/styles/examples/realism-100.webp",
+      "thumbnail": "references/styles/thumbs/realism-100.webp",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "3f0a76ae4d3dbdf4a2dec5db35be556c6bd69dd09fc2cb2b151ed84a33514ce1"
+    },
+    {
+      "id": "flat-vector",
+      "style_id": "flat-vector",
+      "realism_level": null,
+      "title_en": "Flat Vector Illustration",
+      "title_ar": "الرسم المتجهي المسطح",
+      "description_en": "Closed paths, flat colors and crisp riverbank outlines.",
+      "description_ar": "مسارات مغلقة وألوان مسطحة وحدود واضحة للضفاف.",
+      "width": 1536,
+      "height": 1024,
+      "image": "references/styles/examples/flat-vector.webp",
+      "thumbnail": "references/styles/thumbs/flat-vector.webp",
+      "source": "OpenAI ImageGen, fixed-view edit of the SGI Classic Cartoon valley plate",
+      "geometry_source": "references/styles/examples/classic-cartoon.webp",
+      "source_png": "dist/valley-style-revision/sources/flat-vector.png",
+      "source_png_sha256": "09b26d53cea803827ba165efc7525a0331651052b08c61472cb1beb0ee5fbbca",
+      "sha256": "00a34827d808343d42d059895484cc9e5b2ee36749a8c1ee0403fbdac9a0755c"
+    },
+    {
+      "id": "low-poly",
+      "style_id": "low-poly",
+      "realism_level": null,
+      "title_en": "Low Poly Style",
+      "title_ar": "الرسم منخفض المضلعات",
+      "description_en": "Large triangular relief facets with clearly separated lit and shaded planes.",
+      "description_ar": "أوجه مثلثة كبيرة تفصل السفوح المضيئة عن المظللة.",
+      "width": 1536,
+      "height": 1024,
+      "image": "references/styles/examples/low-poly.webp",
+      "thumbnail": "references/styles/thumbs/low-poly.webp",
+      "source": "OpenAI ImageGen, fixed-view edit of the SGI Classic Cartoon valley plate",
+      "geometry_source": "references/styles/examples/classic-cartoon.webp",
+      "source_png": "dist/valley-style-revision/sources/low-poly.png",
+      "source_png_sha256": "aab76fef1c946d94229528416dbdfb53b6f51bbdb7e9e53bb113f73acb126089",
+      "sha256": "47e36d369c0b9a54862ccfc62f36b580607bf2ef1d409cf33874796e931b0a6c"
+    },
+    {
+      "id": "watercolor",
+      "style_id": "watercolor",
+      "realism_level": null,
+      "title_en": "Watercolor Style",
+      "title_ar": "الرسم بالألوان المائية",
+      "description_en": "Layered pigment washes keep banks and bedding lines legible.",
+      "description_ar": "طبقات من الألوان المائية مع وضوح الضفاف وحدود الطبقات الصخرية.",
+      "width": 1536,
+      "height": 1024,
+      "image": "references/styles/examples/watercolor.webp",
+      "thumbnail": "references/styles/thumbs/watercolor.webp",
+      "source": "OpenAI ImageGen, fixed-view edit of the SGI Classic Cartoon valley plate",
+      "geometry_source": "references/styles/examples/classic-cartoon.webp",
+      "source_png": "dist/valley-style-revision/sources/watercolor.png",
+      "source_png_sha256": "6463ab7fa9a833a4e595bcb909b2a2e205d6e832486f49bc54a177396a14dcb5",
+      "sha256": "0e451d34ba8e13a68c4cf11c780c5f16147aaee486d185a47fcf56e5df2dc97c"
+    },
+    {
+      "id": "pen-and-ink",
+      "style_id": "pen-and-ink",
+      "realism_level": null,
+      "title_en": "Pen and Ink Illustration",
+      "title_ar": "الرسم بالقلم والحبر",
+      "description_en": "Monochrome contours, directional hatching and stippled deposits.",
+      "description_ar": "حدود أحادية اللون وتهشير اتجاهي وتنقيط للرواسب.",
+      "width": 1536,
+      "height": 1024,
+      "image": "references/styles/examples/pen-and-ink.webp",
+      "thumbnail": "references/styles/thumbs/pen-and-ink.webp",
+      "source": "OpenAI ImageGen, fixed-view edit of the SGI Classic Cartoon valley plate",
+      "geometry_source": "references/styles/examples/classic-cartoon.webp",
+      "source_png": "dist/valley-style-revision/sources/pen-and-ink.png",
+      "source_png_sha256": "92afdd694e562ce388f2af5a68d748398498c5c8890a32c0b2b181a40c638fcc",
+      "sha256": "80065480178153a2dfa302425ee83e18b48c64c2089a949d53df0c2d9e829592"
+    },
+    {
+      "id": "colored-pencil",
+      "style_id": "colored-pencil",
+      "realism_level": null,
+      "title_en": "Colored Pencil Illustration",
+      "title_ar": "الرسم بالأقلام الملونة",
+      "description_en": "Visible strokes and layered colored-pencil shading.",
+      "description_ar": "خطوط أقلام ملونة ظاهرة وتظليل متدرّج بالطبقات.",
+      "width": 1536,
+      "height": 1024,
+      "image": "references/styles/examples/colored-pencil.webp",
+      "thumbnail": "references/styles/thumbs/colored-pencil.webp",
+      "source": "OpenAI ImageGen, fixed-view edit of the SGI Classic Cartoon valley plate",
+      "geometry_source": "references/styles/examples/classic-cartoon.webp",
+      "source_png": "dist/valley-style-revision/sources/colored-pencil.png",
+      "source_png_sha256": "430f8408a4c444dc7be21ae35ee3f8f7b8745899a4259268377a8544ee2591f5",
+      "sha256": "406a58cc7236023acb2ae687e1e38cb352f8ded620137949acf6633b7ba02ebe"
+    },
+    {
+      "id": "clay-render",
+      "style_id": "clay-render",
+      "realism_level": null,
+      "title_en": "Clay Render Style",
+      "title_ar": "أسلوب المجسّمات الطينية",
+      "description_en": "Matte sculpted surfaces and soft shadows over the same relief.",
+      "description_ar": "سطوح طينية مطفأة وظلال ناعمة على التضاريس نفسها.",
+      "width": 1536,
+      "height": 1024,
+      "image": "references/styles/examples/clay-render.webp",
+      "thumbnail": "references/styles/thumbs/clay-render.webp",
+      "source": "OpenAI ImageGen, fixed-view edit of the SGI Classic Cartoon valley plate",
+      "geometry_source": "references/styles/examples/classic-cartoon.webp",
+      "source_png": "dist/valley-style-revision/sources/clay-render.png",
+      "source_png_sha256": "51cd64eba5573ca7244ed407b1fbdb23ef8105935be8272e38849b696c382dd2",
+      "sha256": "085b45e57d5ee16cdc9757d84711af3abf57fc0267541f01cfbf77cb5c72cddc"
+    },
+    {
+      "id": "paper-cut",
+      "style_id": "paper-cut",
+      "realism_level": null,
+      "title_en": "Paper Cut Style",
+      "title_ar": "الورق متعدد الطبقات",
+      "description_en": "Cut-paper surfaces with layered edges and shallow offset shadows.",
+      "description_ar": "سطوح ورقية مقصوصة بحواف متراكبة وظلال قصيرة.",
+      "width": 1536,
+      "height": 1024,
+      "image": "references/styles/examples/paper-cut.webp",
+      "thumbnail": "references/styles/thumbs/paper-cut.webp",
+      "source": "OpenAI ImageGen, fixed-view edit of the SGI Classic Cartoon valley plate",
+      "geometry_source": "references/styles/examples/classic-cartoon.webp",
+      "source_png": "dist/valley-style-revision/sources/paper-cut.png",
+      "source_png_sha256": "9d691083cf54d5cdcf0d4023c27a720287d187d2ef23229e2e3fba7444471cfb",
+      "sha256": "be2dfbde802577a56f578b3dd5462e5b4bb146497a7b76b90038138059432b30"
+    },
+    {
+      "id": "physiographic",
+      "style_id": "physiographic",
+      "realism_level": null,
+      "title_en": "Physiographic Illustration",
+      "title_ar": "الرسم الجغرافي والفيزيوجرافي",
+      "description_en": "Relief hachures explain slopes, ridge breaks and drainage.",
+      "description_ar": "خطوط فيزيوجرافية تبيّن السفوح وتكسّرات الحواف والتصريف.",
+      "width": 1536,
+      "height": 1024,
+      "image": "references/styles/examples/physiographic.webp",
+      "thumbnail": "references/styles/thumbs/physiographic.webp",
+      "source": "OpenAI ImageGen, fixed-view edit of the SGI Classic Cartoon valley plate",
+      "geometry_source": "references/styles/examples/classic-cartoon.webp",
+      "source_png": "dist/valley-style-revision/sources/physiographic.png",
+      "source_png_sha256": "54d0cb88aa8cae18782fd04908dc59d3fde657c452982cf9940783794b35da07",
+      "sha256": "c2337796f3ec6de8b937a9a52fac777be5c9456f024d2a2c796b612d4162ac5b"
+    }
+  ],
+  "limits": [
+    "Percentages are descriptive prompt profiles, not calibrated renderer settings.",
+    "Upper realism levels are visually close; strict monotonicity remains partial.",
+    "Exact geometric retention remains partial.",
+    "Anime separation is modest in the first valley sample.",
+    "Hybrid transfer beyond one valley has not been tested."
+  ],
+  "map_policy": "Maps retain their separate data, projection, extent and preservation contracts; panoramic examples supply visual techniques only."
+}

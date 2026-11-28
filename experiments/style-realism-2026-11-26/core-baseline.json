@@ -1,0 +1,14 @@
+{
+  "commit": "bb78048ba72fb9067110731458771ae9cf658b7d",
+  "files": {
+    "SKILL.md": "a85cf21b7c8d017e04509a61c63704d4b85befec7f2134ed90cf07446b2fe1db",
+    "README.md": "4cb6951ef73966266648d35eaef648f53f33792555124ae6ab05266288ad7109",
+    "README_AR.md": "a1063dfa47b671324699db8aaa5a3a43a04e731598184e1adae1a50e5ac44b2c",
+    "index.html": "e404699fac356dcd16dc467503c91eb807414dc2e10e5655be3396d3635f9d2e",
+    "references/visual-style.md": "a065d3c3b9575d096e612ed5710644903d808c8b7200b8f037fddfe2d0bfd2ee",
+    "references/quality-checklist.md": "2c11f1d97e1424d2679a274f373f9a7d8555a0cde55617a8f2afe78c1a01ca89",
+    "references/scene-logic-template.md": "edad327ea278182629626b85e7ed176c04e0456d912df56ea5325638bca199af",
+    "plugin-system/plugin.json": "ca59f9e8fa492711c9e7674f79700e44640fdfa00846f7c4f336db760a93c64e"
+  },
+  "tracked_changes_before": []
+}

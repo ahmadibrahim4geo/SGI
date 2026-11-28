@@ -94,7 +94,16 @@ def validate_payload(files):
             raise ValueError(f"Missing plugin artwork: {value}")
     skill_root = f"skills/{NAME}/"
     for name in ("SKILL.md", "references/atlas/README.md", "references/artwork-provenance.json",
-                 "references/atlas/valley-illustrated.webp", "scripts/draw_terrain_section.py"):
+                 "references/atlas/valley-illustrated.webp", "scripts/draw_terrain_section.py",
+                 "references/styles/registry.json", "references/illustration-style-system.md",
+                 "references/adaptive-drawing-dialogue.md", "agents/openai.yaml",
+                 "agents/drawing-dialogue.md", "interactive-workflow/index.html",
+                 "interactive-workflow/chat-preview.html", "interactive-workflow/scene.bundle.js",
+                 "interactive-workflow/representation.mjs", "interactive-workflow/reference-valley.mjs",
+                 "references/valley-viewpoint-anchors.json",
+                 "scripts/import_scene_gis.py",
+                 "references/representations/block-diagram.webp", "references/representations/process-sequence.webp",
+                 "references/styles/examples/sgi-hybrid-illustration.webp", "web/styles.js"):
         if skill_root + name not in files:
             raise ValueError(f"Missing skill resource: {name}")
 
