@@ -8,4 +8,4 @@ The canonical skill stays at the repository root. The builder exports its curren
 4. Export plugin and standalone-skill archives. Verify their paths, file hashes, skill resources and identity. Check that edits to a generated tree are detected before rebuilding it.
 5. Load each native package in its target host and verify skill discovery and a drawing request. The build report marks this step NOT RUN until an actual target-host session establishes it.
 
-`plugin.json` is the source manifest. The version must match the canonical SKILL.md. The generated directory and ZIPs are local build outputs. Use the [package guide](../SGI-Plugins/README.md) for commands and installation steps.
+`plugin.json` is the source manifest. The version must match the canonical SKILL.md. Build the generated directory and ZIPs locally or download the ZIPs from a successful [GitHub Actions run](https://github.com/ahmadibrahim4geo/SGI/actions/workflows/verify.yml). Use the [package guide](../SGI-Plugins/README.md) for commands and installation steps.
