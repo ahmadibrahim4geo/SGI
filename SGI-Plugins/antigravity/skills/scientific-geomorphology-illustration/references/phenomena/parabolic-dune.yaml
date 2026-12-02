@@ -1,0 +1,28 @@
+id: parabolic-dune
+ar_name: "كثيب مكافئ"
+en_name: "Parabolic dune"
+aliases: ["كثيب قطع مكافئ", "كثيب بارابولي", "U-shaped dune"]
+family: ["aeolian", "depositional"]
+definition: "A U-shaped sand ridge with a mobile nose and two trailing arms, often partly stabilized by vegetation."
+formation:
+  source: "Wind entrains exposed sand, commonly around a blowout in a partly vegetated sand sheet."
+  process: "The central lobe advances while the margins migrate more slowly."
+  destination: "The nose advances downwind and the arms trail back toward the source."
+visual_geometry:
+  plan: "The broad nose joins the two arms downwind. The open end of the U faces upwind."
+  oblique: "Keep arm tips behind the nose along the transport axis, accounting for perspective and any occlusion."
+  cross_section: "An along-wind cut through the active nose can show a lee slip face. A cut through an arm intersects another part of the form."
+materials_and_scale: "Mobile sand in the nose, variable vegetation on the arms; use relative dimensions from the setting."
+relationships: ["In a shared wind frame its opening faces opposite to an isolated barchan.", "Place stabilizing vegetation on the trailing margins when supported."]
+states: ["Actively migrating nose", "Partly stabilized arms"]
+common_errors: ["Both dune types open downwind.", "Adding grass to a barchan silhouette and calling it parabolic."]
+rendering_notes: "Mark the two arm tips and joined nose in the chosen view. In a north-up plan with wind from north, both tips lie north of the nose. Transfer the geometry to the illustration and remove working marks."
+confidence: "The arm/nose relation applies to the simple active example. Verify local transport, cover and compound forms for a named site."
+evidence:
+  - source_id: NPS_WHITE_SANDS_DUNES
+    role: process
+    supports: "Opposing orientations of barchan horns and anchored parabolic arms."
+  - source_id: NPS_AEOLIAN_MONITORING
+    role: process
+    supports: "U or V plan shape, active sand nose and partly vegetated upwind arms."
+related_cards: ["barchan-dune"]

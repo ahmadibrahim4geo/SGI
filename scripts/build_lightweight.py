@@ -70,26 +70,33 @@ BRANDING_FILES = (
     "sgi-icon.ico",
     "sgi-icon-64.png",
     "sgi-icon-256.png",
+    "sgi-icon-512.png",
     "ahmad-logo.svg",
 )
+
+
+def resource_paths(root):
+    members = [root / name for name in TOP_LEVEL]
+    members += [root / "assets/branding" / file for file in BRANDING_FILES]
+    for directory in TEXT_DIRECTORIES:
+        members.extend(path for path in (root / directory).rglob("*")
+                       if path.is_file() and path.suffix in TEXT_EXTENSIONS)
+    # Teaching plates belong to the skill, including the deliberately failed review detail.
+    members.extend(path for path in (root / "references/atlas").iterdir()
+                   if path.is_file() and path.suffix in {".svg", ".webp"})
+    # Style examples stay available in the portable skill, independent of the large gallery.
+    members.extend(path for path in (root / "references/styles").rglob("*.webp") if path.is_file() and "lab-previews" not in path.parts)
+    members.extend(root / image for image in representation_images(root).values())
+    for path in members:
+        if not path.is_file() or any(item.is_symlink() for item in (path, *path.parents) if item != root and item.is_relative_to(root)):
+            raise ValueError(f"Expected a regular package resource: {path.relative_to(root)}")
+    return sorted(members)
 
 
 def build(output):
     check_designer(ROOT)
     html = text_only_gallery((ROOT / "index.html").read_text(encoding="utf-8"))
-    members = [ROOT / name for name in TOP_LEVEL]
-    members += [ROOT / "assets/branding" / file for file in BRANDING_FILES]
-    for directory in TEXT_DIRECTORIES:
-        members.extend(path for path in (ROOT / directory).rglob("*")
-                       if path.is_file() and path.suffix in TEXT_EXTENSIONS)
-    # Teaching plates belong to the skill, including the deliberately failed review detail.
-    members.extend(path for path in (ROOT / "references/atlas").iterdir()
-                   if path.is_file() and path.suffix in {".svg", ".webp"})
-    # Style examples stay available in the portable skill, independent of the large gallery.
-    members.extend(path for path in (ROOT / "references/styles").rglob("*.webp") if path.is_file() and "lab-previews" not in path.parts)
-    members.extend(ROOT / image for image in representation_images(ROOT).values())
-    if not all(path.is_file() and not path.is_symlink() for path in members):
-        raise ValueError("An expected package resource is missing or symlinked.")
+    members = resource_paths(ROOT)
     with ZipFile(output, "x", compression=ZIP_DEFLATED) as archive:
         archive.writestr("index.html", html)
         for file in ("README.md", "GUIDE_AR.md"):

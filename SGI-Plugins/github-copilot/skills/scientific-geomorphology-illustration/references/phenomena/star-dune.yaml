@@ -1,0 +1,34 @@
+id: star-dune
+ar_name: "كثيب نجمي"
+en_name: "Star dune"
+aliases: ["كثبان نجمية","pyramidal dune","étoile dune"]
+family: ["aeolian","arid","depositional"]
+definition: "A high sand mound with several radiating crest arms and slip faces, typically associated with a multidirectional transport regime."
+formation:
+  source: "Multiple effective wind directions deliver mobile sand."
+  process: "Sand is moved upslope and avalanches on different slip faces as wind direction changes."
+  destination: "Where sediment supply persists, the mound can grow upward with several crest arms."
+visual_geometry:
+  plan: "In plan place three or more arms radiating from a high center, with natural asymmetric lengths."
+  oblique: "Oblique view shows a central high point and lee faces separated by ridges."
+  cross_section: "One section crosses only selected slopes and does not establish all arms; choose a suitable viewpoint."
+materials_and_scale: "Mobile sand with smooth slip faces and steeper local facets; may stand above neighboring dunes without a universal height."
+relationships:
+  - "Relate dune to surrounding sand supply, adjacent ridges and any evidence of a topographic wind influence."
+states:
+  - "Accreting multidirectional dune"
+  - "Inactive or partly stabilized form only if documented"
+common_errors:
+  - "Perfectly symmetric flat star outline"
+  - "A single wind arrow given as the whole formation story"
+  - "Identical slip-face lighting on faces with different orientations"
+rendering_notes: "Sketch the central height and spreading crest arms in the chosen scene frame; read their slopes through house-style shading."
+confidence: "Multiple slip faces plus topology support identification. Exact wind sequence or growth rate requires separate observations."
+evidence:
+  - source_id: NPS_AEOLIAN_MONITORING
+    role: process
+    supports: "Supports radiating arms and multi-directional wind conditions."
+  - source_id: NASA_STAR_DUNES
+    role: field_photo
+    supports: "Caption and photo entry provide a regional example of multiple slip faces and vertical buildup."
+related_cards: ["barchan-dune","longitudinal-dune"]

@@ -1,0 +1,38 @@
+id: mid-ocean-ridge
+ar_name: "حيد وسط المحيط"
+en_name: "Mid-ocean ridge"
+aliases: ["ظهر وسط المحيط","حيد محيطي","oceanic spreading ridge"]
+family: ["seafloor","tectonics","volcanism"]
+definition: "A long, elevated seafloor system at an oceanic spreading boundary, where new oceanic lithosphere forms."
+formation:
+  source: "Oceanic plates diverge, allowing underlying mantle to rise."
+  process: "Partial melting and magmatic accretion create new crust along the spreading system."
+  destination: "Older seafloor moves away and generally deepens as it cools; ridge relief and axis geometry vary with spreading setting."
+visual_geometry:
+  plan: "In map view use a long segmented ridge axis with transform offsets where supported."
+  oblique: "An oblique view shows an elevated underwater province relative to adjacent deeper floor."
+  cross_section: "A cross-ridge cut may show a central rift valley at a slower-spreading ridge or a smoother axial high in other settings."
+materials_and_scale: "Basaltic upper ocean crust with subdued submerged colors; solid mantle should remain distinct from local melt conduits. Regional relief dwarfs a single vent."
+relationships:
+  - "Keep spreading distinct from subduction and a shelf-break canyon."
+  - "Hydrothermal vents, a volcanic episode or emergent islands are conditional additions."
+states:
+  - "Typical submerged spreading relief"
+  - "Local volcanic or vent activity only when requested and appropriate"
+common_errors:
+  - "Ridge depicted as a down-going subduction trench"
+  - "A continuous exposed lava river"
+  - "Every ridge given the same deep axial valley"
+rendering_notes: "Make the axial high and the flanks distinguishable in a single coherent seafloor frame; reserve tectonic arrows for explicitly requested diagrams."
+confidence: "Use a regional tectonic map and suitable bathymetric profile for actual segment geometry and offsets."
+evidence:
+  - source_id: NOAA_MID_OCEAN_RIDGE
+    role: process
+    supports: "Supports plate divergence and new ocean-floor creation."
+  - source_id: NPS_TECTONICS
+    role: process
+    supports: "Provides context for divergent versus convergent boundaries."
+  - source_id: GEBCO_GRID
+    role: data_documentation
+    supports: "Context for bathymetric profiles and differences in source detail."
+related_cards: ["submarine-canyon"]

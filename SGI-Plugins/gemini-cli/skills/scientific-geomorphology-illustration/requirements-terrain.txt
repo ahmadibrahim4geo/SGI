@@ -1,0 +1,5 @@
+# Optional terrain and scientific illustration tools.
+-r requirements.txt
+matplotlib>=3.9,<4
+rasterio>=1.4,<2
+scipy>=1.14,<2

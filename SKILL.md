@@ -3,7 +3,7 @@ name: scientific-geomorphology-illustration
 description: Create, edit, restyle or change the viewpoint of scientific geography and landform illustrations from maps, GIS or DEM guides, study areas or text. Honor explicit and inherited constraints, preserve protected sources, check drawing-tool capability and review the actual output.
 ---
 
-# Scientific Geomorphology Illustration — v0.14.0
+# Scientific Geomorphology Illustration — v0.15.0
 
 Create readable scientific illustrations with the requested treatment and representation. The user contract and scientific fidelity are binding. The chosen style leads visual treatment within their bounds. Use SGI Hybrid Illustration for an open style and Adjustable Realism 60% for an unspecified realism level. The reference gallery illustrates technique and imposes no scene content.
 

@@ -53,13 +53,39 @@ jobs:
           npm run test:showcase
       - name: Build and verify archives
         run: |
+          python -B scripts/build_plugin.py --check --directories-only
           python -B scripts/build_plugin.py
           python -B scripts/build_plugin.py --check
+      - uses: actions/checkout@v6
+        with:
+          path: dist/openai-sparse
+          ref: ${{ github.sha }}
+          sparse-checkout: |
+            .agents/plugins
+            SGI-Plugins
+          persist-credentials: false
+      - name: Verify the OpenAI marketplace in a sparse checkout
+        working-directory: dist/openai-sparse
+        run: |
+          test "$(git sparse-checkout list)" = "$(printf '%s\n' .agents/plugins SGI-Plugins)"
+          plugin=$(python -c 'import json; print(json.load(open(".agents/plugins/marketplace.json"))["plugins"][0]["source"]["path"])')
+          test -f "$plugin/plugin.json"
+          test -f "$plugin/.codex-plugin/plugin.json"
+          skill="$plugin/skills/scientific-geomorphology-illustration"
+          python -B "$skill/scripts/validate_skill.py" --root "$skill" --assets gallery
+          python -B "$skill/scripts/validate_scientific_registry.py" --root "$skill"
       - uses: actions/upload-artifact@v6
+        if: github.event_name != 'pull_request'
         with:
           name: sgi-build
+          retention-days: 7
           path: |
             SGI-Plugins/artifacts/sgi-plugin-*.zip
+            SGI-Plugins/artifacts/sgi-claude-code-*.zip
+            SGI-Plugins/artifacts/sgi-cursor-*.zip
+            SGI-Plugins/artifacts/sgi-antigravity-*.zip
+            SGI-Plugins/artifacts/sgi-gemini-cli-*.zip
+            SGI-Plugins/artifacts/sgi-github-copilot-*.zip
             SGI-Plugins/artifacts/sgi-skill-*.zip
             SGI-Plugins/artifacts/build-report.json
           if-no-files-found: error

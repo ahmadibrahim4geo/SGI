@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <kbd>v0.14.0</kbd> &nbsp;
+  <kbd>v0.15.0</kbd> &nbsp;
   <kbd>OpenAI · Claude · Gemini</kbd> &nbsp;
   <kbd>English and Arabic interface</kbd> &nbsp;
   <kbd>2D &amp; Visual 3D</kbd> &nbsp;
@@ -111,7 +111,7 @@ The portable skill and plugin include all 23 compact style examples and the draw
 ---
 <!-- gallery-preview:end -->
 
-## Core Architecture & Features (`v0.14.0`)
+## Core Architecture & Features
 
 ### 1. Operations and source roles
 
@@ -172,16 +172,16 @@ Every route works independently of **2D drawing** (plan, elevation, profile, cro
 
 ### Plugin and skill packages
 
-Build the packages from the canonical repository files.
+Install the checked-in packages on supported hosts. The OpenAI marketplace resolves its plugin directly from a GitHub sparse checkout. Claude Code, Cursor, Antigravity, Gemini CLI, and Copilot have native package directories. VS Code uses the Copilot plugin through its supported agent integration.
+
+To regenerate the packages from the canonical skill, run the builder from the repository root.
 
 ```sh
 python -m pip install -r requirements.txt
 python -B scripts/build_plugin.py
 ```
 
-Open [SGI-Plugins](SGI-Plugins/README.md) for installation steps. The generated folder includes a portable plugin manifest, Codex and Claude compatibility manifests, a Gemini CLI extension manifest, the current SGI logo, and the complete self-contained skill with its teaching plates. The builder also produces plugin and standalone-skill ZIP archives. Rebuild after developing the skill to include the changes in both archives.
-
-The repository marketplace points to the generated local plugin folder. Codex can discover it after building. Claude Code can load the folder with `--plugin-dir`, and Gemini CLI can link it as an extension. Host installation and rendering require a target-host session. The build report records package checks separately from host installation.
+See the [English installation guide](SGI-Plugins/README.md) or [Arabic installation guide](SGI-Plugins/INSTALL_AR.md) for supported workflows, exact settings, and maintenance commands. The builder emits the host formats and a standalone Agent Skill ZIP. All packages share the original instructions and tests, plus the illustrated atlas and offline gallery viewing copies. See the [installation acceptance report](https://github.com/ahmadibrahim4geo/SGI/blob/main/reports/PLUGIN_ACCEPTANCE_0.15.0.md) for observed results.
 
 See [requirements](DEVELOPMENT.md#requirements) for the core, browser, and optional terrain tools. Successful [GitHub Actions runs](https://github.com/ahmadibrahim4geo/SGI/actions/workflows/verify.yml) provide the plugin and standalone skill ZIPs as build artifacts.
 
@@ -243,11 +243,11 @@ git diff --check
 
 | Resource | Purpose |
 |---|---|
-| [SKILL.md](SKILL.md) | Core agent router, operation/route rules, and pre-render gates (`v0.14.0`) |
+| [SKILL.md](SKILL.md) | Core agent router, operation/route rules, and pre-render gates |
 | [GUIDE_AR.md](GUIDE_AR.md) | Arabic usage guide |
 | [index.html](index.html) | Interactive showcase with 28 works, including the `SGI-SCI-01` wadi/fan and `SGI-SCI-02` meander trials. Arabic is the default. English and light/dark options are available. |
 | [DEVELOPMENT.md](DEVELOPMENT.md) | Local preview server, validation suite, lightweight ZIP builder, and Git LFS guide |
-| [CHANGELOG.md](CHANGELOG.md) | Full chronological release notes (`v0.1.0` → `v0.14.0`) |
+| [CHANGELOG.md](CHANGELOG.md) | Chronological release notes |
 | [references/agent-handoff.md](references/agent-handoff.md) | Safe contributor/agent extension architecture and invariants |
 
 > **Honest Scope Notice:** This repository provides structured instructions, scientific references, drawing atlas guides, and offline validation/preservation helpers. Producing actual artwork requires an image tool in your active **OpenAI**, **Claude**, or **Gemini** environment. Visual depth (`3D-looking`) delivers a still 2D picture unless an editable 3D mesh is explicitly requested and supported. File/hash checks never substitute for visual and scientific inspection of rendered outputs.
