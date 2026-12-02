@@ -60,4 +60,3 @@ All 15 previous entries were retained. `NPS_KARST` now uses the verified shorter
 ## 2026-11-22 · Illustrated drawing atlas
 
 Added NASA's Ucayali Landsat sequence for observed channel change, MeanderPy's upstream documentation for conceptual centerlines and IAN's section-building method for transect geometry. The atlas contains original schematics and a synthetic DEM profile. The dune examples use the existing NPS evidence records.
-

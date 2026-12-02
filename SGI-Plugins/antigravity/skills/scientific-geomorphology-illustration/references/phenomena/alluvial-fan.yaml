@@ -1,0 +1,42 @@
+id: alluvial-fan
+ar_name: "مروحة فيضية"
+en_name: "Alluvial fan"
+aliases: ["مروحة رسوبية","مخروط فيضي","alluvial cone"]
+family: ["fluvial","depositional","arid"]
+definition: "A fan-shaped or lobate accumulation where sediment-laden flow leaves a confined channel and spreads into a less confined receiving area."
+formation:
+  source: "Upland catchment supplies sediment through the confined valley."
+  process: "Flow spreads and loses transport capacity; streamflow, sheetfloods or debris flows deposit material depending on the setting."
+  destination: "Sediment accumulates on a fan extending from the valley mouth into a basin, valley floor or adjoining surface."
+visual_geometry:
+  plan: "Map apex at the valley exit, with a radial or lobate margin and pathways diverging where applicable."
+  oblique: "Oblique view steps coherently from steep confined slopes through the apex to a gentler depositional apron."
+  cross_section: "A transverse cut often shows a low convex mound; an along-fan cut may thin downslope. Align the cut with the selected direction."
+materials_and_scale: "Sand, gravel and coarser debris with sorting dependent on flow process; use local substrate for color. Broad fan apron relative to the feeder channel; avoid fixed dimensions."
+relationships:
+  - "Check whether active channels branch, incise, terminate or connect downstream. Adjacent fans may coalesce into a bajada where conditions allow."
+  - "When a road is requested, align the crossing to the depicted channel and continue the drainage on both sides."
+states:
+  - "Ordinary dry or low flow"
+  - "Episodic runoff and channel shifting"
+  - "Older incised or inactive fan surface"
+common_errors:
+  - "A detached apron with no feeder valley"
+  - "Permanent blue water across every desert fan"
+  - "A forced geometrical triangle, upslope flow or every fan portrayed as currently active"
+rendering_notes: "Place the visible slope break and apex first. Add dry or wet channel traces as the requested state warrants, then apply the house style."
+confidence: "General morphology is supported. For named sites use the request's extent and look up exact fan placement and event timing."
+evidence:
+  - source_id: LIBRETEXTS_ALLUVIAL
+    role: process
+    supports: "Supports the depositional transition, variable sediment and plan/section differences."
+  - source_id: NASA_FANS_EGYPT
+    role: satellite
+    supports: "Regional example for the hills-to-fan transition and channel traces; caption identifies false color."
+  - source_id: NASA_FANS_TAKLIMAKAN
+    role: satellite
+    supports: "An independent fan setting for shape comparison; vegetation and water state are local."
+  - source_id: NATIONAL_ACADEMIES_FAN
+    role: process
+    supports: "Supports avulsion and differences between active and incised fan surfaces."
+related_cards: ["dry-wadi"]

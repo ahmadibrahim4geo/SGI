@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the full or lightweight skill package and its local resources.
+"""Validate the full, gallery, or text-only skill package and its local resources.
 Full image verification requires Pillow.
 """
 from pathlib import Path
@@ -241,7 +241,7 @@ def validate_gallery(root):
 
 
 def profile_asset_problems(root, profile):
-    if profile == "full-assets":
+    if profile in {"full-assets", "gallery"}:
         return [f"Missing required file: {file}" for file in EXAMPLE_METADATA if not (root / file).is_file()]
     problems = [f"Lightweight package contains full asset metadata: {file}"
                 for file in EXAMPLE_METADATA if (root / file).exists()]
@@ -293,7 +293,7 @@ def validate_styles(root):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
-    parser.add_argument("--assets", choices=("full-assets", "lightweight"), default="full-assets",
+    parser.add_argument("--assets", choices=("full-assets", "gallery", "lightweight"), default="full-assets",
                         help="explicit package profile (default: full-assets)")
     args = parser.parse_args()
     root = args.root.resolve()
@@ -340,6 +340,9 @@ def main():
         if not asset_problems:
             gallery_problems, derivatives = validate_gallery(root)
             problems.extend(gallery_problems)
+    if not asset_problems and args.assets == "gallery":
+        gallery_problems, derivatives = validate_gallery(root)
+        problems.extend(gallery_problems)
     if args.assets == "lightweight" and (root / "index.html").is_file():
         html = (root / "index.html").read_text(encoding="utf-8")
         if re.search(r'(?:src|href)="assets/(?:style-examples|gallery)/', html):
@@ -350,6 +353,8 @@ def main():
         return 1
     if args.assets == "lightweight":
         print("PASS: lightweight skill resources and text-only showcase; product images intentionally omitted")
+    elif args.assets == "gallery":
+        print(f"PASS: installed skill resources and {derivatives} gallery derivatives; format, dimensions and SHA-256 checked")
     else:
         print(f"PASS: full-assets skill resources, {originals} product examples, {previews} PNG preview(s) "
               f"and {derivatives} gallery derivatives; format, dimensions and SHA-256 checked")

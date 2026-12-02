@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Barchan and parabolic dune, north-up plan, wind from the west</title>
+  <desc id="desc">Left: bare barchan with east-pointing horns and a shaded slip face. Right: parabolic dune with a broad eastern nose and two vegetated arms trailing west. The diagrams have no visible labels.</desc>
+  <defs>
+    <linearGradient id="sand" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f4dfaa"/><stop offset=".68" stop-color="#ddaf75"/><stop offset="1" stop-color="#bd8655"/>
+    </linearGradient>
+    <g id="grass" fill="none" stroke="#657453" stroke-width="2.6" stroke-linecap="round">
+      <path d="M0 0q-3-6-8-8m8 8q0-9 3-13m-3 13q5-6 9-6"/>
+    </g>
+  </defs>
+  <rect width="322" height="300" rx="12" fill="#faf1df"/><rect x="338" width="322" height="300" rx="12" fill="#f1edda"/>
+  <g stroke-linejoin="round">
+    <path fill="url(#sand)" stroke="#926f4e" stroke-width="2.5" d="M265 67C200 66 95 59 61 114C29 172 64 225 143 236C196 243 231 235 266 227C203 214 165 182 165 149C165 115 204 85 265 67Z"/>
+    <path fill="#b88755" stroke="#936943" stroke-width="1.5" d="M265 67C202 78 148 106 145 147C141 187 193 222 266 227C203 214 165 182 165 149C165 115 204 85 265 67Z"/>
+    <g fill="none" stroke="#ceb185" stroke-width="1.5">
+      <path d="M95 107Q52 165 104 202M127 95Q66 155 111 205M148 88Q90 128 92 163"/>
+    </g>
+    <path fill="url(#sand)" stroke="#926f4e" stroke-width="2.5" d="M368 67C422 69 492 71 542 90C594 109 618 141 602 173C583 220 496 235 370 236L385 222C481 211 541 191 553 158C561 133 536 111 493 97C455 84 405 81 371 79Z"/>
+    <path d="M460 76C545 85 596 117 592 151C590 197 532 220 446 230" fill="none" stroke="#b78555" stroke-width="2"/>
+    <g opacity=".95"><use href="#grass" x="380" y="78"/><use href="#grass" x="402" y="76"/><use href="#grass" x="424" y="84"/><use href="#grass" x="384" y="230"/><use href="#grass" x="408" y="229"/><use href="#grass" x="445" y="220"/></g>
+  </g>
+</svg>

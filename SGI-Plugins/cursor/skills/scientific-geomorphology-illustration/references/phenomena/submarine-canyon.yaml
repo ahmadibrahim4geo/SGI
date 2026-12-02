@@ -1,0 +1,39 @@
+id: submarine-canyon
+ar_name: "خانق بحري تحت الماء"
+en_name: "Submarine canyon"
+aliases: ["وادي بحري غاطس","أخدود بحري","subsea canyon","shelf canyon"]
+family: ["seafloor","erosion","sediment-transport"]
+definition: "A steep-sided incision in the submarine margin that may cross part of the continental shelf and slope."
+formation:
+  source: "Sediment is supplied through shelf and slope sources, sometimes linked to a river or coastal system."
+  process: "Downslope sediment gravity flows and slope failures can incise or maintain the canyon, subject to local history."
+  destination: "Transport can reach the lower slope or basin and can form a depositional fan under suitable conditions."
+visual_geometry:
+  plan: "In plan trace the incision across isobaths downslope rather than parallel to a shelf edge by default."
+  oblique: "Keep the canyon within the underwater terrain with tributaries where documented."
+  cross_section: "Select a section crossing the incision for steep walls. Longitudinal section shows downslope descent and any benches."
+materials_and_scale: "Submerged rock and unconsolidated sediment. Canyon scale depends on the margin and bathymetric resolution."
+relationships:
+  - "Canyon geometry is distinct from a subduction trench or ridge-axis valley."
+  - "An active turbidity current or adjacent deep fan requires a process or scene basis."
+states:
+  - "Present landform without visible sediment flow"
+  - "Episodic sediment gravity flow during a requested process"
+  - "Relict or partly infilled incision where supported"
+common_errors:
+  - "Surface waves drawn as seabed relief"
+  - "Every canyon rigidly connected to a modern river"
+  - "Sediment moving uphill or active turbidity drawn without a requested event"
+rendering_notes: "Reveal only the requested shelf-slope incision in a clean section or submerged relief. Keep water surface distinct from seabed geometry."
+confidence: "Use measured bathymetry and the selected section line for named-site dimensions."
+evidence:
+  - source_id: NOAA_CORDELL
+    role: regional_context
+    supports: "Documents a real canyon cutting the continental slope."
+  - source_id: NOAA_TURBIDITY
+    role: process
+    supports: "Supports downslope sediment flows, erosion and deposition."
+  - source_id: GEBCO_GRID
+    role: data_documentation
+    supports: "Documents grid source variability for an optional geographic guide."
+related_cards: ["mid-ocean-ridge"]

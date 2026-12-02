@@ -1,0 +1,36 @@
+id: dry-wadi
+ar_name: "وادٍ جاف"
+en_name: "Dry wadi / ephemeral channel"
+aliases: ["وادي جاف","مجرى سيلي","ephemeral stream","arroyo"]
+family: ["fluvial","arid"]
+definition: "A valley or channel that is ordinarily dry in the depicted setting and carries runoff episodically. Wadi is a geographic term; infer dryness from the brief or evidence."
+formation:
+  source: "Storm runoff collects from contributing slopes and tributaries."
+  process: "Concentrated flow runs downslope, erodes banks or bed and may transport sediment."
+  destination: "Water and sediment may reach a fan, trunk wadi or basin, or infiltrate and attenuate before a visible outlet."
+visual_geometry:
+  plan: "In plan connect tributaries downslope to a trunk; bed width and sinuosity can vary by reach."
+  oblique: "Oblique view shows a continuous channel floor and bank edges, with valid crossings where requested."
+  cross_section: "A confined reach can be narrow and incised while a wash may be broad and shallow; select the section for the reach."
+materials_and_scale: "Coarse cobble, sand, silt or exposed substrate according to slope and supply. Bed width is local and can change abruptly."
+relationships:
+  - "Road openings, bridges or culverts must align with actual drainage at the chosen crossing."
+  - "Plants are conditional on moisture and substrate; basin, fan or downstream channel is selected from context."
+states:
+  - "Usually dry between rain events"
+  - "Flash flow during a specified event"
+  - "Residual pools or moist sediment only when supported"
+common_errors:
+  - "Blue perennial line by default"
+  - "A bridge or culvert with no channel continuing through it"
+  - "Assuming every wadi matches the narrow arroyo example"
+rendering_notes: "Use bed texture, relief and a continuous network to make dry drainage legible. Leave floodwater out of an explicitly dry scene."
+confidence: "The atlas examples support process and regional context. Local flow state, flood extent and crossings require local evidence."
+evidence:
+  - source_id: NMBGMR_ARROYOS
+    role: process
+    supports: "Supports intermittent runoff and variability from incised arroyos to wider washes."
+  - source_id: NASA_FANS_EGYPT
+    role: regional_context
+    supports: "Egyptian arid source-to-fan example; old rivulet traces do not establish current flow."
+related_cards: ["alluvial-fan"]

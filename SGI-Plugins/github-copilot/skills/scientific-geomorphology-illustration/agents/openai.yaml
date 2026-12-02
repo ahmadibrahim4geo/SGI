@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Geomorphology Illustration"
+  short_description: "Illustrate landforms with science and style control"
+  default_prompt: "Use $scientific-geomorphology-illustration to draw or revise my scene. Carry my choices and exclusions forward, ask only about material gaps, and check the actual result."

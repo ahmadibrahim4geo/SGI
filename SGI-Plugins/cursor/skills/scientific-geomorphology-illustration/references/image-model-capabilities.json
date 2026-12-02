@@ -1,0 +1,141 @@
+{
+  "checked_on": "2026-11-21",
+  "preset_tables": {
+    "gemini-image-1k-4k": {
+      "1:1": {"1K": "1024x1024", "2K": "2048x2048", "4K": "4096x4096"},
+      "1:4": {"1K": "512x2048", "2K": "1024x4096", "4K": "2048x8192"},
+      "1:8": {"1K": "384x3072", "2K": "768x6144", "4K": "1536x12288"},
+      "2:3": {"1K": "848x1264", "2K": "1696x2528", "4K": "3392x5056"},
+      "3:2": {"1K": "1264x848", "2K": "2528x1696", "4K": "5056x3392"},
+      "3:4": {"1K": "896x1200", "2K": "1792x2400", "4K": "3584x4800"},
+      "4:1": {"1K": "2048x512", "2K": "4096x1024", "4K": "8192x2048"},
+      "4:3": {"1K": "1200x896", "2K": "2400x1792", "4K": "4800x3584"},
+      "4:5": {"1K": "928x1152", "2K": "1856x2304", "4K": "3712x4608"},
+      "5:4": {"1K": "1152x928", "2K": "2304x1856", "4K": "4608x3712"},
+      "8:1": {"1K": "3072x384", "2K": "6144x768", "4K": "12288x1536"},
+      "9:16": {"1K": "768x1376", "2K": "1536x2752", "4K": "3072x5504"},
+      "16:9": {"1K": "1376x768", "2K": "2752x1536", "4K": "5504x3072"},
+      "21:9": {"1K": "1584x672", "2K": "3168x1344", "4K": "6336x2688"}
+    }
+  },
+  "profiles": [
+    {
+      "surface": "openai-images",
+      "models": ["gpt-image-2.6-sunburst", "gpt-image-2.6-flare", "gpt-image-2.5-sunburst"],
+      "operations": ["generate", "edit"],
+      "source": "https://developers.openai.com/api/docs/guides/image-generation",
+      "exact": {"multiple": 16, "max_edge": 3840, "max_ratio": 3, "min_pixels": 655360, "max_pixels": 8294400},
+      "examples": ["1024x1024", "1536x1024", "1024x1536"],
+      "size_fields": ["size"]
+    },
+    {
+      "surface": "gemini-interactions",
+      "models": ["gemini-nano-banana-2.1"],
+      "operations": ["generate", "edit"],
+      "source": "https://aistudio.google.com/docs/image-generation#aspect-ratios-and-image-size",
+      "preset_table": "gemini-image-1k-4k",
+      "size_fields": ["response_format.aspect_ratio", "response_format.image_size"]
+    },
+    {
+      "surface": "gemini-interactions",
+      "models": ["gemini-3-pro-image"],
+      "operations": ["generate", "edit"],
+      "source": "https://aistudio.google.com/docs/image-generation#aspect-ratios-and-image-size",
+      "preset_table": "gemini-image-1k-4k",
+      "ratios": ["1:1", "2:3", "3:2", "3:4", "4:3", "4:5", "5:4", "9:16", "16:9", "21:9"],
+      "size_fields": ["response_format.aspect_ratio", "response_format.image_size"]
+    },
+    {
+      "surface": "ideogram-generate",
+      "models": ["ideogram-4-6"],
+      "operations": ["generate", "edit"],
+      "source": "https://developer.ideogram.ai/v2/api-reference/images/generate/ideogram-4-6",
+      "exact": {"multiple": 32, "min_edge": 256, "max_edge": 8192, "max_ratio": 6, "max_pixels": 16777216},
+      "quality_limits": {"very_low": {"max_edge": 4608, "max_pixels": 4194304}},
+      "examples": ["1024x1024", "1536x1024", "1024x1536", "2048x2048", "4096x4096"],
+      "size_fields": ["size"]
+    },
+    {
+      "surface": "ideogram-generate-masked",
+      "models": ["ideogram-4-6"],
+      "operations": ["edit"],
+      "source": "https://developer.ideogram.ai/v2/api-reference/images/generate/ideogram-4-6",
+      "match_source": true,
+      "note": "The mask must match the source canvas. Omit size when a mask is supplied."
+    },
+    {
+      "surface": "ideogram-precise-edit",
+      "models": ["ideogram-4-6"],
+      "operations": ["edit"],
+      "source": "https://developer.ideogram.ai/v2/api-reference/images/precise-edit/ideogram-4-6",
+      "match_source": true,
+      "exact": {"max_pixels": 16777216},
+      "quality_limits": {"very_low": {"max_edge": 4608, "max_pixels": 4194304}},
+      "note": "For larger sources, confirm an applicable context_window and its edit bounds in the actual tool before promising full size. A whole-sheet edit can fall back to a smaller output."
+    },
+    {
+      "surface": "byteplus-modelark",
+      "models": ["dola-seedream-5-5-261028"],
+      "operations": ["generate", "edit"],
+      "source": "https://docs.byteplus.com/en/docs/modelark/seedream-5-5",
+      "exact": {"max_ratio": 16, "min_pixels": 921600, "max_pixels": 4624220},
+      "tiers": ["1K", "1.5K", "2K"],
+      "examples": ["1024x1024", "1536x1024", "1024x1536", "2048x2048"],
+      "size_fields": ["size"]
+    },
+    {
+      "surface": "bfl-api",
+      "models": ["flux-3-image"],
+      "operations": ["generate", "edit"],
+      "source": "https://docs.bfl.ai/api-reference/utility/generate-an-image-with-flux-3",
+      "exact": {"min_edge": 256, "max_edge": 6256, "max_pixels": 16822272},
+      "reference_limits": {"max_pixels": 4194304},
+      "examples": ["1024x1024", "1536x1024", "1024x1536", "2048x2048", "4096x4096"],
+      "size_fields": ["width", "height"]
+    },
+    {
+      "surface": "bfl-mcp",
+      "models": ["flux3_image"],
+      "operations": ["generate", "edit"],
+      "source": "https://github.com/black-forest-labs/flux-mcp#models",
+      "ratios": ["21:9", "2:1", "16:9", "3:2", "7:5", "4:3", "5:4", "1:1", "4:5", "3:4", "5:7", "2:3", "9:16", "1:2", "9:21"],
+      "tiers": ["768sq", "1k", "1.5k", "2k", "4k"],
+      "size_fields": ["aspect_ratio", "resolution"]
+    },
+    {
+      "surface": "xai-api",
+      "models": ["grok-imagine-image-2.0"],
+      "operations": ["generate"],
+      "source": "https://docs.x.ai/developers/model-capabilities/images/generation",
+      "ratios": ["1:1", "16:9", "9:16", "4:3", "3:4", "3:2", "2:3", "2:1", "1:2", "19.5:9", "9:19.5", "20:9", "9:20", "21:9", "5:2"],
+      "tiers": ["1k", "2k"],
+      "size_fields": ["aspect_ratio", "resolution"]
+    },
+    {
+      "surface": "xai-api",
+      "models": ["grok-imagine-image-2.0"],
+      "operations": ["edit"],
+      "source": "https://docs.x.ai/developers/model-capabilities/images/editing",
+      "note": "Confirm the edit tool's sizing controls. The documented generation presets do not establish an exact edit size."
+    },
+    {
+      "surface": "dashscope",
+      "models": ["qwen-image-3.0-pro"],
+      "operations": ["generate", "edit"],
+      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+      "exact": {"max_ratio": 8, "min_pixels": 262144, "max_pixels": 4194304},
+      "examples": ["1024x1024", "1536x1024", "1024x1536", "2048x2048"],
+      "size_fields": ["parameters.size"],
+      "separator": "*"
+    },
+    {
+      "surface": "qwen-openai-compatible",
+      "models": ["qwen-image-3.0-pro"],
+      "operations": ["generate", "edit"],
+      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+      "exact": {"max_ratio": 8, "min_pixels": 262144, "max_pixels": 4194304},
+      "examples": ["1024x1024", "1536x1024", "1024x1536", "2048x2048"],
+      "size_fields": ["size"]
+    }
+  ]
+}

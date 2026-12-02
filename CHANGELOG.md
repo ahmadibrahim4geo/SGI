@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.15.0 — 2026-12-02
+
+- Track the OpenAI plugin at the marketplace's declared path. Install it directly from the private GitHub repository with `.agents/plugins` and `SGI-Plugins` in a sparse checkout.
+- Publish self-contained packages for OpenAI, Claude Code, Cursor, Antigravity, Gemini CLI, and GitHub Copilot and VS Code. Every package carries the same canonical skill, the offline gallery, the camera guide, scientific references, and tools.
+- Derive the shared version from `SKILL.md`. Build and check the marketplace files, tracked package directories, and archives from the central builder. Verify a real sparse checkout in GitHub Actions and document installation and maintenance in English and Arabic.
 
 - Made Arabic the default for the HTML showcase and refreshed its five operations and starter prompts. The GitHub README remains in English.
 

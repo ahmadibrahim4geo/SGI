@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="265" viewBox="0 0 930 265" role="img" aria-labelledby="title desc">
+  <title id="title">One reach through a neck cutoff, in chronological order from left to right</title>
+  <desc id="desc">The same upstream and downstream anchors and a terrace patch persist in every panel. The first river follows a loop. A shortcut opens across its neck in the second panel. In the third panel the main channel follows the shortcut and sediment plugs separate the old crescent lake at both ends.</desc>
+  <defs>
+    <g id="plain"><rect width="300" height="265" rx="12" fill="#eeedd9"/><path d="M0 46Q54 60 83 0H0ZM224 265Q258 218 300 214V265Z" fill="#d9d7b4"/><path d="M13 41Q53 41 72 8M248 250Q266 234 290 230" fill="none" stroke="#b7b591" stroke-width="2"/></g>
+    <path id="loop" d="M-8 202C45 210 80 197 112 169C132 147 88 129 83 92C71 17 207 14 217 91C223 131 168 141 161 169C153 200 241 206 308 181"/>
+    <path id="through" d="M-8 202C45 210 80 197 112 169Q139 149 161 169C191 199 241 206 308 181"/>
+    <path id="shortcut" d="M112 169Q139 149 161 169"/>
+    <path id="lake" d="M113 140C108 123 86 113 83 92C71 17 207 14 217 91C221 117 193 128 177 143"/>
+    <clipPath id="frame"><rect width="300" height="265" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)"><use href="#plain"/><g fill="none"><use href="#loop" stroke="#638a86" stroke-width="15"/><use href="#loop" stroke="#8bb9b1" stroke-width="11"/></g></g>
+  <g transform="translate(315)"><g clip-path="url(#frame)"><use href="#plain"/><g fill="none"><use href="#loop" stroke="#638a86" stroke-width="15"/><use href="#loop" stroke="#8bb9b1" stroke-width="11"/><use href="#shortcut" stroke="#719892" stroke-width="9"/><use href="#shortcut" stroke="#a0c4b8" stroke-width="5"/></g></g></g>
+  <g transform="translate(630)"><g clip-path="url(#frame)"><use href="#plain"/><g fill="none" stroke-linecap="round"><use href="#loop" stroke="#cfbf96" stroke-width="15"/><use href="#lake" stroke="#728e83" stroke-width="13"/><use href="#lake" stroke="#9fb5a4" stroke-width="9"/><use href="#through" stroke="#638a86" stroke-width="16"/><use href="#through" stroke="#8bb9b1" stroke-width="12"/></g></g></g>
+</svg>

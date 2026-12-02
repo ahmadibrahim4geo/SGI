@@ -1,0 +1,29 @@
+{
+  "source": "references/styles/examples/japanese-anime.webp",
+  "source_sha256": "322a50ec7f1f6168d6347b01574cdb91f71889c378ecf939148df3722096567f",
+  "canvas_px": [1536, 1024],
+  "frame": "Conceptual north declared by the user. The source camera looks upstream from the south. Elevations and depths are inferred from one illustration.",
+  "source_camera": {"position": [0, -2500, 1050], "pitch_down_deg": 16, "focal_px": 1120},
+  "river_upstream_to_downstream_px": [
+    [470, 369], [495, 389], [489, 412], [524, 429], [590, 448], [590, 471], [519, 497],
+    [420, 520], [326, 549], [303, 570], [320, 600], [383, 620], [501, 635], [666, 647],
+    [828, 659], [958, 685], [1039, 716], [1050, 745], [1017, 776], [928, 807],
+    [800, 839], [690, 874], [592, 922], [555, 967], [516, 1017]
+  ],
+  "landmarks": [
+    {"id":"P1","kind":"peak","pixel":[293,143],"depth_n":5500},
+    {"id":"P2","kind":"peak","pixel":[769,99],"depth_n":6150},
+    {"id":"P3","kind":"peak","pixel":[1250,151],"depth_n":5200},
+    {"id":"H","kind":"headwater","pixel":[470,369],"river_index":0},
+    {"id":"B1","kind":"bend","pixel":[303,570],"river_index":9,"bar_side":"east"},
+    {"id":"B2","kind":"bend","pixel":[1050,745],"river_index":17,"bar_side":"west"},
+    {"id":"D","kind":"downstream","pixel":[516,1017],"river_index":24},
+    {"id":"O1","kind":"outcrop","pixel":[1050,458],"cap_pixel":[1040,350],"face_bands":5},
+    {"id":"O2","kind":"outcrop","pixel":[1377,477],"cap_pixel":[1380,396],"face_bands":5},
+    {"id":"T1","kind":"trees","pixel":[172,548],"count":5},
+    {"id":"T2","kind":"trees","pixel":[318,475],"count":3},
+    {"id":"T3","kind":"trees","pixel":[925,630],"count":7},
+    {"id":"T4","kind":"trees","pixel":[170,823],"count":5},
+    {"id":"R","kind":"boulder","pixel":[1245,887]}
+  ]
+}

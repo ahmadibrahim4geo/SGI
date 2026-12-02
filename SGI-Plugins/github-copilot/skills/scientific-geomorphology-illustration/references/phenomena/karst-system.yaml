@@ -1,0 +1,35 @@
+id: karst-system
+ar_name: "نظام كارستي"
+en_name: "Karst system"
+aliases: ["كارست","تضاريس كارستية","soluble bedrock karst","sinkhole","doline"]
+family: ["karst","groundwater","solution"]
+definition: "A terrain and drainage system in soluble rock where dissolution creates characteristic surface depressions and subsurface pathways."
+formation:
+  source: "Water from precipitation or streams enters joints, depressions or sink points in soluble rock."
+  process: "Dissolution enlarges preferred passageways over time; storage and routing depend on lithology and structure."
+  destination: "Groundwater may emerge at a spring, discharge diffusely or continue beyond the section depending on site conditions."
+visual_geometry:
+  plan: "Plan view may show closed depressions, surface drainage loss and a receiving spring if present."
+  oblique: "Oblique terrain shows variable relief; no open surface crack is required for every conduit."
+  cross_section: "Show a schematic cut through selected pathways; locations below ground require site evidence for a named system."
+materials_and_scale: "Limestone, dolostone, gypsum or other documented soluble bedrock; depict host rock, voids and water at appropriate relative scale."
+relationships:
+  - "When a sink and spring are both requested, show a plausible process connection only if the schematic or actual flow evidence supports it."
+  - "Lava tubes, sea caves and ice caves can have other origins."
+states:
+  - "Ordinary recharge and baseflow"
+  - "Storm recharge, ponding or increased spring discharge if relevant"
+  - "Dry fossil passage or unsaturated opening where supported"
+common_errors:
+  - "Every cave shown as karst"
+  - "Unsupported continuous river cutting indiscriminately across rock units"
+  - "Guaranteeing exact underground connections from a surface image"
+rendering_notes: "Use a cutaway only when needed. Place surface recharge, soluble host rock and discharge coherently, preserving any user locks."
+confidence: "Use generalized schematic geometry by default. Verify tracer evidence or mapped conduits for real underground routing."
+evidence:
+  - source_id: NPS_KARST
+    role: process
+    supports: "Supports soluble rock, sinking streams, enclosed drainage and spring discharge."
+  - source_id: NPS_KARST
+    role: diagram
+    supports: "Provides a conceptual-section discovery point; confirm the specific figure if used."

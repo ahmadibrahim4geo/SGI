@@ -1,0 +1,456 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SGI Scene Studio specification",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "scene_type",
+    "terrain_seed",
+    "dialogue",
+    "target",
+    "camera",
+    "layers",
+    "style",
+    "representation",
+    "approval"
+  ],
+  "properties": {
+    "schema_version": {"const": "2.0.0"},
+    "project_id": {"type": "string"},
+    "scene_type": {"enum": ["synthetic", "data-guided"]},
+    "terrain_seed": {"enum": [73182, null]},
+    "reference_model": {"const": "reference-valley", "description": "Illustrative reconstruction of the SGI reference valley."},
+    "terrain_revision": {"enum": [1, 2, 3, 4, 5]},
+    "terrain": {
+      "type": "object",
+      "required": ["schema", "source", "crs", "origin_m", "span_m", "size", "elevations_m"],
+      "properties": {
+        "schema": {"const": "sgi-dem-grid-1"},
+        "source": {"type": "string"},
+        "crs": {"type": "string"},
+        "origin_m": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}},
+        "span_m": {"type": "number", "minimum": 100, "maximum": 17000},
+        "size": {"type": "integer", "minimum": 3, "maximum": 129},
+        "elevations_m": {"type": "array", "maxItems": 16641, "items": {"type": ["number", "null"]}}
+      }
+    },
+    "dialogue": {
+      "type": "object",
+      "required": ["mode", "stage", "revision"],
+      "properties": {
+        "mode": {"enum": ["quick", "guided", "expert"]},
+        "stage": {"enum": ["scene", "style", "review"]},
+        "revision": {"type": "integer", "minimum": 1},
+        "parent_revision": {"type": "integer", "minimum": 1},
+        "history": {"type": "array", "items": {"type": "object"}},
+        "delta": {"type": "object"}
+      }
+    },
+    "target": {
+      "type": "object",
+      "required": ["id", "east_m", "north_m"],
+      "properties": {
+        "id": {"type": "string"},
+        "east_m": {"type": "number", "minimum": -8500, "maximum": 8500},
+        "north_m": {"type": "number", "minimum": -8500, "maximum": 8500}
+      }
+    },
+    "camera": {
+      "type": "object",
+      "required": [
+        "anchor_mode",
+        "azimuth_deg",
+        "left_offset_deg",
+        "right_offset_deg",
+        "fov_mode",
+        "horizontal_distance_m",
+        "height_agl_m",
+        "pitch_down_deg",
+        "pitch_mode"
+      ],
+      "properties": {
+        "anchor_mode": {"enum": ["target_locked", "camera_locked"]},
+        "east_m": {"type": ["number", "null"]},
+        "north_m": {"type": ["number", "null"]},
+        "azimuth_deg": {"type": "number", "minimum": 0, "exclusiveMaximum": 360},
+        "left_offset_deg": {"type": "number", "minimum": 5, "maximum": 75},
+        "right_offset_deg": {"type": "number", "minimum": 5, "maximum": 75},
+        "fov_mode": {"enum": ["symmetric", "independent"]},
+        "horizontal_distance_m": {"type": "number", "minimum": 10, "maximum": 12000},
+        "view_range_m": {"type": "number", "minimum": 10, "maximum": 12000},
+        "height_agl_m": {"type": "number", "minimum": 0, "maximum": 5000},
+        "pitch_down_deg": {"type": "number", "minimum": -45, "maximum": 90},
+        "pitch_mode": {"enum": ["manual", "aim_point"]}
+      }
+    },
+    "camera_choices": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "azimuth_deg",
+          "horizontal_distance_m",
+          "height_agl_m",
+          "pitch_mode",
+          "pitch_down_deg",
+          "left_offset_deg",
+          "right_offset_deg",
+          "view_range_m",
+          "anchor_mode",
+          "fov_mode",
+          "east_m",
+          "north_m",
+          "locked_aim"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "layers": {
+      "type": "object",
+      "properties": {"landforms": {"type": "boolean"}, "waves": {"type": "boolean"}, "weather": {"type": "boolean"}}
+    },
+    "style": {
+      "type": "object",
+      "required": ["style_id", "realism_percent"],
+      "properties": {
+        "style_id": {"type": "string"},
+        "realism_percent": {"type": ["integer", "null"], "minimum": 10, "maximum": 100, "multipleOf": 10}
+      }
+    },
+    "representation": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "enum": [
+            "scientific-2d",
+            "panorama",
+            "plan-view",
+            "block-diagram",
+            "cutaway",
+            "process-sequence",
+            "shaded-relief",
+            "annotated-panorama"
+          ]
+        },
+        "companion": {"enum": [null, "plan-view"]},
+        "transect_bearing_deg": {"type": "number", "minimum": 0, "maximum": 359},
+        "vertical_exaggeration": {"type": "number", "minimum": 1, "maximum": 3},
+        "cut_depth_m": {"type": "number", "minimum": 100, "maximum": 1600},
+        "illumination_deg": {"type": "number", "minimum": 0, "maximum": 359}
+      }
+    },
+    "brief": {
+      "type": "object",
+      "required": ["subject", "purpose", "width_px", "height_px", "format"],
+      "properties": {
+        "subject": {"type": "string"},
+        "purpose": {"type": "string"},
+        "width_px": {"type": ["integer", "null"], "minimum": 1},
+        "height_px": {"type": ["integer", "null"], "minimum": 1},
+        "format": {"enum": ["png", "jpeg", "webp"]}
+      }
+    },
+    "approval": {
+      "type": "object",
+      "required": ["status", "revision"],
+      "properties": {"status": {"enum": ["draft", "approved"]}, "revision": {"type": ["integer", "null"]}}
+    },
+    "request": {
+      "type": "object",
+      "required": [
+        "operation",
+        "target_asset_id",
+        "labels",
+        "spatial_scope",
+        "assets",
+        "art",
+        "task",
+        "input_route",
+        "deliverable",
+        "edit_scopes",
+        "original_asset_id",
+        "user_request",
+        "constraints",
+        "mask_review",
+        "science",
+        "candidate",
+        "legacy_art",
+        "output_transform"
+      ],
+      "properties": {
+        "operation": {"enum": ["new-scene", "content-edit", "style-only", "camera-only", "compound-edit"]},
+        "target_asset_id": {"type": ["string", "null"]},
+        "labels": {"type": ["boolean", "null"]},
+        "spatial_scope": {"enum": ["open", "bounded"]},
+        "assets": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "role"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+              "name": {"type": "string", "minLength": 1, "maxLength": 260},
+              "role": {
+                "enum": [
+                  "protected-map",
+                  "edit-image",
+                  "study-area",
+                  "vector-guide",
+                  "elevation-guide",
+                  "style-reference",
+                  "edit-mask",
+                  "rendition"
+                ]
+              },
+              "width_px": {"type": "integer", "minimum": 1},
+              "height_px": {"type": "integer", "minimum": 1},
+              "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+              "crs": {"type": "string"},
+              "extent": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}},
+              "scale": {"type": ["string", "number"]},
+              "gis_format": {"enum": ["GeoTIFF", "Shapefile ZIP", "GeoPackage", "GeoJSON", "File Geodatabase", "Shapefile"]},
+              "gis_status": {"enum": ["attached", "inspected", "previewed"]},
+              "gis_layers": {"type": "array", "items": {"type": "object"}},
+              "viewpoint_review": {
+                "type": "object",
+                "required": ["status", "source_asset_id", "revision", "source_inventory", "spatial_relationships", "coverage"],
+                "properties": {
+                  "status": {"const": "verified"},
+                  "source_asset_id": {"type": "string"},
+                  "revision": {"type": "integer", "minimum": 1},
+                  "source_inventory": {"type": "string", "minLength": 1},
+                  "spatial_relationships": {"type": "string", "minLength": 1},
+                  "coverage": {"type": "string", "minLength": 1}
+                }
+              },
+              "acceptance": {"$ref": "#/$defs/acceptance"},
+              "format": {"type": "string"},
+              "geo_transform": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"type": "number"}},
+              "gis_horizontal_units": {"type": ["string", "null"]},
+              "gis_raster": {"type": "object"}
+            }
+          }
+        },
+        "art": {
+          "type": ["object", "null"],
+          "required": ["asset_id", "revision"],
+          "properties": {"asset_id": {"type": "string"}, "revision": {"type": "integer", "minimum": 1}}
+        },
+        "task": {"enum": ["draw", "review", "research", "development"]},
+        "input_route": {"enum": ["existing-map", "map-guides", "aoi-to-scene", "free-scene"]},
+        "deliverable": {"enum": ["still-image", "geo-image", "editable-model"]},
+        "edit_scopes": {"type": "array", "uniqueItems": true, "items": {"enum": ["content", "style", "camera", "output"]}},
+        "original_asset_id": {"anyOf": [{"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"}, {"type": "null"}]},
+        "user_request": {"type": "string"},
+        "constraints": {"type": "array", "items": {"$ref": "#/$defs/constraint"}},
+        "mask_review": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/maskReview"}]},
+        "science": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/sceneGraph"}]},
+        "candidate": {
+          "type": ["object", "null"],
+          "required": ["asset_id", "revision"],
+          "properties": {"asset_id": {"type": "string"}, "revision": {"type": "integer", "minimum": 1}}
+        },
+        "legacy_art": {
+          "type": ["object", "null"],
+          "required": ["asset_id", "revision"],
+          "properties": {"asset_id": {"type": "string"}, "revision": {"type": "integer", "minimum": 1}}
+        },
+        "output_transform": {"enum": [null, "rescale", "crop", "recompose", "stretch"]}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"operation": {"const": "new-scene"}}},
+          "then": {"properties": {"edit_scopes": {"const": []}}}
+        },
+        {
+          "if": {"properties": {"operation": {"const": "content-edit"}}},
+          "then": {"properties": {"edit_scopes": {"const": ["content"]}}}
+        },
+        {
+          "if": {"properties": {"operation": {"const": "camera-only"}}},
+          "then": {"properties": {"edit_scopes": {"const": ["camera"]}}}
+        },
+        {
+          "if": {"properties": {"operation": {"const": "style-only"}}},
+          "then": {"properties": {"edit_scopes": {"const": ["style"]}}}
+        },
+        {
+          "if": {"properties": {"operation": {"const": "compound-edit"}}},
+          "then": {"properties": {"edit_scopes": {"minItems": 1}}}
+        }
+      ]
+    },
+    "studio_base_revision": {"type": "integer", "minimum": 1},
+    "render_intent": {"enum": ["artistic-preview", "final"]},
+    "preview_limits": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "constraint": {
+      "type": "object",
+      "required": [
+        "id",
+        "path",
+        "value",
+        "operator",
+        "origin",
+        "strength",
+        "scope",
+        "resolution",
+        "verification",
+        "user_reference"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$",
+          "not": {"pattern": "^(gate\\.|view\\.|lock\\.)"}
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^(?!(?:.*\\.)?(?:__proto__|prototype|constructor)(?:\\.|$))[a-z][a-z0-9_-]*(?:\\.[a-z][a-z0-9_-]*)*$"
+        },
+        "value": {},
+        "operator": {"enum": ["eq", "range", "include", "exclude", "relation", "preserve"]},
+        "origin": {
+          "enum": [
+            "user-explicit",
+            "user-confirmed",
+            "inherited",
+            "delegated",
+            "default",
+            "inferred",
+            "demo-only",
+            "source-lock"
+          ]
+        },
+        "strength": {"enum": ["hard", "soft", "delegated", "default"]},
+        "scope": {"enum": ["scene", "view", "artifact", "execution"]},
+        "resolution": {"enum": ["active", "unresolved", "superseded"]},
+        "verification": {"enum": ["file-measurement", "pixel-mask", "geometry", "visual-review", "scientific-review", "tool-call"]},
+        "user_reference": {"type": "string"},
+        "unit": {"type": "string"},
+        "replaces": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+        "superseded_by": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+        "inherited_from": {"type": "integer", "minimum": 1}
+      },
+      "allOf": [
+        {"if": {"properties": {"resolution": {"const": "superseded"}}}, "then": {"required": ["superseded_by"]}},
+        {
+          "if": {"properties": {"operator": {"const": "range"}, "resolution": {"not": {"const": "superseded"}}}},
+          "then": {"properties": {"value": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}}}}
+        }
+      ]
+    },
+    "sceneGraph": {
+      "type": "object",
+      "required": ["entities", "relations"],
+      "properties": {
+        "entities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "kind", "role", "certainty"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+              "kind": {"type": "string", "minLength": 1},
+              "role": {"enum": ["primary", "supporting", "optional", "forbidden"]},
+              "certainty": {"enum": ["observed", "supported", "inferred", "conceptual", "unknown"]}
+            }
+          }
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["type", "from", "to", "visibility"],
+            "properties": {
+              "type": {"type": "string", "minLength": 1},
+              "from": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+              "to": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+              "visibility": {"enum": ["required", "optional", "forbidden"]},
+              "method": {"enum": ["geometry", "scientific-review"]},
+              "validity": {"enum": ["supported", "contradicted", "unknown"]}
+            }
+          }
+        }
+      }
+    },
+    "maskReview": {
+      "type": "object",
+      "required": [
+        "mask_asset_id",
+        "source_asset_id",
+        "source_sha256",
+        "mask_sha256",
+        "revision",
+        "registered",
+        "authorization",
+        "observation"
+      ],
+      "properties": {
+        "mask_asset_id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+        "source_asset_id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+        "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "mask_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "revision": {"type": "integer", "minimum": 1},
+        "registered": {"const": true},
+        "authorization": {"type": "string", "minLength": 1},
+        "observation": {"type": "string", "minLength": 1}
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "required": [
+        "status",
+        "artifact_id",
+        "artifact_sha256",
+        "project_id",
+        "source_asset_id",
+        "revision",
+        "measurement",
+        "pixel_mask",
+        "criteria",
+        "gates"
+      ],
+      "properties": {
+        "status": {"enum": ["candidate", "partial", "blocked", "rejected", "accepted"]},
+        "artifact_id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+        "artifact_sha256": {"anyOf": [{"type": "string", "pattern": "^[a-f0-9]{64}$"}, {"type": "null"}]},
+        "project_id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"},
+        "source_asset_id": {"anyOf": [{"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,79}$"}, {"type": "null"}]},
+        "revision": {"type": "integer", "minimum": 1},
+        "measurement": {"type": ["object", "null"]},
+        "pixel_mask": {"type": ["object", "null"]},
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["criterion_id", "gate", "method", "status"],
+            "properties": {
+              "criterion_id": {"type": "string"},
+              "gate": {"enum": ["execution", "science", "spatial", "visual", "delivery"]},
+              "method": {
+                "enum": ["file-measurement", "pixel-mask", "geometry", "visual-review", "scientific-review", "tool-call"]
+              },
+              "status": {"enum": ["VERIFIED", "PARTIAL", "FAILED", "BLOCKED", "NOT RUN", "NOT APPLICABLE"]}
+            }
+          }
+        },
+        "gates": {
+          "type": "object",
+          "required": ["execution", "science", "spatial", "visual", "delivery"],
+          "properties": {
+            "execution": {"enum": ["VERIFIED", "PARTIAL", "FAILED", "BLOCKED", "NOT RUN", "NOT APPLICABLE"]},
+            "science": {"enum": ["VERIFIED", "PARTIAL", "FAILED", "BLOCKED", "NOT RUN", "NOT APPLICABLE"]},
+            "spatial": {"enum": ["VERIFIED", "PARTIAL", "FAILED", "BLOCKED", "NOT RUN", "NOT APPLICABLE"]},
+            "visual": {"enum": ["VERIFIED", "PARTIAL", "FAILED", "BLOCKED", "NOT RUN", "NOT APPLICABLE"]},
+            "delivery": {"enum": ["VERIFIED", "PARTIAL", "FAILED", "BLOCKED", "NOT RUN", "NOT APPLICABLE"]}
+          }
+        },
+        "lifecycle": {"type": "array", "items": {"enum": ["candidate", "reviewed", "partial", "blocked", "rejected", "accepted"]}}
+      }
+    }
+  }
+}

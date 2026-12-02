@@ -1,0 +1,21 @@
+body.guide-page{margin:0;background:#f3f5f1}
+#sgi-guide{font-family:system-ui,"Segoe UI",sans-serif;color:#17343b;background:#f3f5f1;container-type:inline-size}
+#sgi-guide *,#sgi-guide *::before,#sgi-guide *::after{box-sizing:border-box}
+#sgi-guide [hidden]{display:none!important}
+#sgi-guide :is(button,input,select){font:inherit;color:inherit;max-width:100%;min-width:0}
+#sgi-guide :is(button,select,summary){cursor:pointer}
+#sgi-guide :is(a,button,input,select,summary,.handle):focus-visible{outline:3px solid #aa681d;outline-offset:3px}
+#sgi-guide :is(h1,h2,h3,p,figure){margin:0}
+#sgi-guide .topbar{background:#082d35;color:#fff;padding:.8rem clamp(.85rem,3vw,2rem);display:flex;gap:.9rem;align-items:center}
+#sgi-guide .brand{font-size:1.45rem;color:#ebce87}
+#sgi-guide #language{margin-inline-start:auto;color:#fff;background:#082d35;border-color:#a3b7b8}
+#sgi-guide main{max-width:1550px;margin:auto;padding:clamp(.7rem,2vw,1.5rem);display:grid;gap:1rem}
+#sgi-guide :is(button,select,input[type=number],nav a){border:1px solid #8da8a3;border-radius:7px;background:#fff;padding:.35rem .62rem;min-height:38px}
+#sgi-guide .intro{display:grid;gap:.65rem}
+#sgi-guide h1{font-size:clamp(1.45rem,2.6vw,2.2rem)}
+#sgi-guide h2{font-size:1.24rem}
+#sgi-guide h3{font-size:1.06rem}
+#sgi-guide p{line-height:1.55}
+#sgi-guide nav{display:flex;flex-wrap:wrap;gap:.5rem}
+#sgi-guide nav a{color:#125963;text-decoration:none;font-weight:650;font-size:.9rem}
+#sgi-guide nav a:hover{background:#e9f5f0}

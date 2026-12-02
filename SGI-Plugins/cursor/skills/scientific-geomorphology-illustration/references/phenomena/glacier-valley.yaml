@@ -1,0 +1,35 @@
+id: glacier-valley
+ar_name: "وادٍ جليدي"
+en_name: "Glacial trough / U-shaped valley"
+aliases: ["وادٍ على شكل U","وادي جليدي","glaciated valley","U-shaped valley"]
+family: ["glacier","erosion","mountain"]
+definition: "A broad-floored, steep-sided trough carved and widened by valley ice, which may remain ice-filled or be ice-free today."
+formation:
+  source: "A valley glacier is fed by snow accumulation and tributary ice in the uplands."
+  process: "Flowing debris-bearing ice abrades and plucks the margins and floor, tending to widen and deepen the trough."
+  destination: "Retreat can expose the wider valley, with meltwater, lakes or moraine remnants where terrain and history support them."
+visual_geometry:
+  plan: "Plan view follows the main mountain valley, with tributary junctions as appropriate."
+  oblique: "Oblique view shows steep paired valley walls and a broad floor, continuing toward the downstream valley."
+  cross_section: "A cross-valley cut expresses the U profile; an along-valley cut can show steps or overdeepened reaches."
+materials_and_scale: "Exposed bedrock, local till or outwash, and ice only where present; the trough is broader than a small modern stream occupying it."
+relationships:
+  - "A tributary may hang above the main trough if erosion differed; a waterfall or tarn is conditional."
+  - "A fjord is a marine-inundated glacial valley under suitable coastal conditions."
+states:
+  - "Ice-filled valley"
+  - "Partly deglaciated valley"
+  - "Relict ice-free valley"
+common_errors:
+  - "Sharp V-shaped cross section presented as the typical glacial trough"
+  - "Assuming every glacial valley contains an active glacier or lake"
+  - "Using a glacier or iceberg as an interchangeable shape"
+rendering_notes: "Choose a camera that exposes the broad floor or show the requested section; read the ice and valley walls as separate materials."
+confidence: "General geometry is supported. Exact ice extent, local profile and recent retreat need source date and place evidence."
+evidence:
+  - source_id: NPS_GLACIER_BAY
+    role: process
+    supports: "Supports abrasion by debris-bearing ice, broad trough profile and deglaciation."
+  - source_id: LIBRETEXTS_GLACIAL
+    role: diagram
+    supports: "Supports cross-sectional relationships and hanging tributary context; check individual figures."

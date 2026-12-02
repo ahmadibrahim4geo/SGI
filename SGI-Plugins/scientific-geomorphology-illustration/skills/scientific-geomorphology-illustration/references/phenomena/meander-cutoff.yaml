@@ -1,0 +1,30 @@
+id: meander-cutoff
+ar_name: "قطع عنق منعطف نهري وتكوّن بحيرة هلالية"
+en_name: "Meander neck cutoff and oxbow lake"
+aliases: ["بحيرة هلالية", "بحيرة قوسية", "منعطف نهري مقطوع", "oxbow", "abandoned meander"]
+family: ["fluvial", "erosional", "depositional"]
+definition: "A new connection across a meander neck shortens the active channel. An isolated water-filled remnant of the old bend can persist as an oxbow."
+formation:
+  source: "A sinuous river migrates across a floodplain; the limbs of a bend may approach."
+  process: "A neck cutoff establishes a shorter route. Deposition may progressively plug the old entrances."
+  destination: "The main river occupies the shorter route. The abandoned bend can hold water, silt up or reconnect during floods."
+visual_geometry:
+  plan: "Retain inlet, outlet, loop and floodplain landmarks in register. Progress from one active loop to a neck connection and then a cutoff remnant."
+  oblique: "Place the shorter route between the same upstream and downstream reaches. The remnant occupies the old loop footprint."
+  cross_section: "A transect crossing the active river and abandoned bend may intercept two lows. Sediment thickness and water level require evidence."
+materials_and_scale: "Alluvial banks, inner point-bar deposits and fine infill in abandoned channels; neck width is relative to the depicted bend."
+relationships: ["Outer cutbank and inner point bar belong to the same bend.", "For the isolated-lake stage show land or sediment separating the lake from the main channel at both ends."]
+states: ["Narrow neck, continuous active loop", "New shortcut and residual connection", "Isolated oxbow with plugged mouths"]
+common_errors: ["Lake appears away from the old bend.", "All three stages retain the same active branch.", "Treating every abandoned loop as permanently wet."]
+rendering_notes: "Use fixed panel bounds and the same two floodplain landmarks. Use the three-stage atlas for a conceptual neck cutoff. Use dated observations when depicting a named river."
+confidence: "This is one plausible sequence. A chute cutoff, flood reconnection or dry meander scar needs a different drawing."
+evidence:
+  - source_id: USGS_MEANDER
+    role: process
+    supports: "Position erosion and deposition on their respective banks in the initial bend."
+  - source_id: NASA_UCAYALI_SEQUENCE
+    role: satellite
+    supports: "The 1985–2023 Landsat time series documents channel migration and oxbow formation in one real reach."
+  - source_id: MEANDERPY_MODEL
+    role: data_documentation
+    supports: "Saved channel centerlines and abandoned-loop geometry can supply internally consistent schematic plan guides."

@@ -1,0 +1,35 @@
+id: longitudinal-dune
+ar_name: "كثيب طولي"
+en_name: "Longitudinal (linear) dune"
+aliases: ["كثيب سيفي","سيف","linear dune","seif dune"]
+family: ["aeolian","arid","depositional"]
+definition: "An elongated sand ridge, generally much longer than it is wide, commonly forming sets of roughly parallel crests."
+formation:
+  source: "Wind-delivered sand is available across a mobile sand source and interdune landscape."
+  process: "Many linear dunes develop under two effective transport directions; lengthening commonly tracks the resultant sand transport, with alternative mechanisms possible."
+  destination: "Sand accumulates along narrow crests and may branch or form compound dunes."
+visual_geometry:
+  plan: "In plan use long roughly parallel or slightly sinuous ridges with distinct interdune corridors."
+  oblique: "Use receding continuous crests in oblique view; avoid a row of isolated crescent mounds."
+  cross_section: "A transverse cut crosses ridge and corridor; lee-facing sides and profile asymmetry can vary."
+materials_and_scale: "Sand ridges with interdune terrain that may expose sand, gravel or rock; ridge length greatly exceeds width at scene scale."
+relationships:
+  - "Keep surrounding corridors coherent across the whole field."
+  - "A single image generally cannot resolve seasonally changing wind directions or the site's precise formative mechanism."
+states:
+  - "Active elongated ridge"
+  - "Compound or partly stabilized field where supported"
+common_errors:
+  - "Identical evenly spaced stripes in all terrain"
+  - "Ridges assumed perpendicular to all winds"
+  - "Every branch classified as a star dune"
+rendering_notes: "Show a few long separate ridge-corridor pairs, shading their continuous shape consistently."
+confidence: "Geometry is broadly supported. Infer wind directions from local observations or a wind study, not the stripe direction alone."
+evidence:
+  - source_id: NPS_AEOLIAN_MONITORING
+    role: process
+    supports: "Supports parallel ridges and common bimodal or wide unimodal wind regimes."
+  - source_id: NASA_EGYPT_DUNES
+    role: satellite
+    supports: "Regional example of elongated ridges in Egypt’s Great Sand Sea."
+related_cards: ["barchan-dune","star-dune"]

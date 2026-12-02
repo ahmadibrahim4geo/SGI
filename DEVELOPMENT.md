@@ -60,7 +60,9 @@ python -B scripts/build_plugin.py
 python -B scripts/build_plugin.py --check
 ```
 
-The [plugin guide](SGI-Plugins/README.md) documents the hosts and generated artifacts. GitHub Actions runs the package and browser checks and stores both archives as an artifact.
+The [plugin guide](SGI-Plugins/README.md) documents the installable packages and ZIPs. `SKILL.md` supplies the shared version. The builder reads the canonical instructions and resources, then produces the host-specific manifests, marketplaces and self-contained package directories. Commit its updated directories and catalogs together with any canonical source change. `python -B scripts/build_plugin.py --check --directories-only` checks the tracked directories without rebuilding or requiring ZIPs. GitHub Actions runs that check before producing archives and tests a separate sparse checkout with the OpenAI marketplace paths.
+
+The installed skill contains all 28 gallery works in WebP viewing sizes and an additional map preview. Run `python -B scripts/validate_skill.py --root path/to/installed/skill --assets gallery` to check an installed skill. Contributions that change published package content should update the canonical version in `SKILL.md` and the changelog. To add a host, register its directory and manifest in `scripts/build_plugin.py`, generate any required marketplace, and exercise an actual install where available.
 
 To build a standalone lightweight ZIP locally, create `dist/` and run:
 

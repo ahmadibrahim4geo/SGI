@@ -1,0 +1,1308 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "NSIDC_GLACIER",
+      "title": "Glacier",
+      "url": "https://nsidc.org/learn/cryosphere-glossary/glacier",
+      "organization": "National Snow and Ice Data Center",
+      "topics": [
+        "glacier",
+        "glacier-valley"
+      ],
+      "evidence_roles": [
+        "definition",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Land-origin glacier and valley-glacier example; distinguish from detached ice.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_ICEBERG",
+      "title": "What is an iceberg?",
+      "url": "https://oceanservice.noaa.gov/facts/iceberg.html",
+      "organization": "NOAA",
+      "topics": [
+        "iceberg",
+        "glacier"
+      ],
+      "evidence_roles": [
+        "definition"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Floating detached ice and tabular versus non-tabular forms.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NASA_FANS_TAKLIMAKAN",
+      "title": "Alluvial Fan, Taklimakan Desert",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alluvial-fan-taklimakan-desert-92924/",
+      "organization": "NASA Earth Observatory",
+      "topics": [
+        "alluvial-fan",
+        "alluvial",
+        "arid"
+      ],
+      "evidence_roles": [
+        "satellite",
+        "regional_context"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Second geographic example for fan outline and distributaries; local land use and water do not generalize.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NMBGMR_ARROYOS",
+      "title": "Geologic Hazards: Arroyos",
+      "url": "https://geoinfo.nmt.edu/hazards/erosion/home.html",
+      "organization": "New Mexico Bureau of Geology & Mineral Resources",
+      "topics": [
+        "dry-wadi",
+        "flash-flood",
+        "arid"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Dry-channel terminology, variation and flash floods; use regional corroboration for a named wadi.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_ARETES",
+      "title": "Nunataks, Arêtes, and Horns",
+      "url": "https://www.nps.gov/articles/nunataksareteshorns.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "glacier",
+        "arete",
+        "horn"
+      ],
+      "evidence_roles": [
+        "definition",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Glacial ridge and peak morphology; other saddles may have different origins.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "USGS_GNIS",
+      "title": "GNIS domestic feature classes",
+      "url": "https://www.usgs.gov/us-board-on-geographic-names/gnis-domestic-names-feature-classes",
+      "organization": "U.S. Geological Survey",
+      "topics": [
+        "landforms",
+        "saddle",
+        "valley"
+      ],
+      "evidence_roles": [
+        "definition"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Names and feature classes; use a process source for formation.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_KARST",
+      "title": "Karst Landscapes",
+      "url": "https://www.nps.gov/subjects/caves/karst-landscapes.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "karst-system",
+        "cave",
+        "spring"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "diagram",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Soluble rock, sinking streams, conduits and springs. Same page as the former /index.htm variant.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse.",
+      "alternate_urls": [
+        "https://www.nps.gov/subjects/caves/karst-landscapes.htm/index.htm"
+      ]
+    },
+    {
+      "id": "NPS_ABOUT_VOLCANOES",
+      "title": "About Volcanoes",
+      "url": "https://www.nps.gov/subjects/volcanoes/about-volcanoes.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "volcano",
+        "caldera",
+        "lava-field"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Hub for activity, anatomy and lava; follow the requested subtype.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_OCEAN_FLOOR",
+      "title": "Ocean Floor Features",
+      "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-floor-features",
+      "organization": "NOAA",
+      "topics": [
+        "seafloor",
+        "submarine-canyon",
+        "mid-ocean-ridge",
+        "trench"
+      ],
+      "evidence_roles": [
+        "definition",
+        "diagram"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Shelf, slope, abyssal plain and ridge overview; use BGS for mantle properties.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "GEBCO_GRID",
+      "title": "GEBCO 2026 Grid",
+      "url": "https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2026-grid",
+      "organization": "General Bathymetric Chart of the Oceans",
+      "topics": [
+        "seafloor",
+        "submarine-canyon",
+        "mid-ocean-ridge",
+        "bathymetry"
+      ],
+      "evidence_roles": [
+        "data_documentation"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Grid documentation and coverage; effective detail depends on source data. Download only when warranted.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "BGS_EARTHQUAKES",
+      "title": "What causes earthquakes?",
+      "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/what-causes-earthquakes/",
+      "organization": "British Geological Survey",
+      "topics": [
+        "earth-layers",
+        "tectonics"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "diagram"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Crust variability and solid mantle with slow flow. Thickness ranges need context.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_PLATE_TECTONICS",
+      "title": "JetStream: Plate Tectonics and Earthquakes",
+      "url": "https://www.noaa.gov/jetstream/tsunamis/tsunami-generation-earthquakes/jetstream-max-plate-tectonics-and-earthquakes",
+      "organization": "NOAA",
+      "topics": [
+        "tectonics",
+        "earth-layers"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "diagram"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Plate boundaries; crust and lithosphere are distinct.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "MET_CLOUDS",
+      "title": "Clouds",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds",
+      "organization": "UK Met Office",
+      "topics": [
+        "clouds",
+        "weather"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Cloud forms and formation; altitude bands can depend on latitude.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "WMO_CLOUD_ATLAS",
+      "title": "International Cloud Atlas: Classification Summary",
+      "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html",
+      "organization": "World Meteorological Organization",
+      "topics": [
+        "clouds",
+        "weather"
+      ],
+      "evidence_roles": [
+        "definition",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Cloud classification hub; check the specific entry and local conditions.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_CLIMATE",
+      "title": "Climate Data Monitoring",
+      "url": "https://www.noaa.gov/education/resource-collections/climate/climate-data-monitoring",
+      "organization": "NOAA",
+      "topics": [
+        "climate",
+        "weather"
+      ],
+      "evidence_roles": [
+        "data_documentation"
+      ],
+      "priority": "standard",
+      "origin": "existing",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-08",
+      "note": "Long-term climate context is distinct from event weather.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_GEO_ILLUSTRATIONS",
+      "title": "Geologic Illustrations",
+      "url": "https://www.nps.gov/subjects/geology/geologic-illustrations.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "geology",
+        "tectonics",
+        "volcano",
+        "glacier",
+        "karst-system"
+      ],
+      "evidence_roles": [
+        "diagram"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Conceptual process and section illustrations. A hub open is separate from inspecting individual figures.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_LANDFORMS",
+      "title": "Park Landforms",
+      "url": "https://www.nps.gov/subjects/geology/landforms.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "landforms",
+        "arid",
+        "fluvial",
+        "coastal",
+        "glacier"
+      ],
+      "evidence_roles": [
+        "definition",
+        "field_photo"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Single entry for the explanatory hub and route to park photography.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "BGS_LANDFORMS",
+      "title": "Landforms",
+      "url": "https://www.bgs.ac.uk/discovering-geology/geological-processes/landforms/",
+      "organization": "British Geological Survey",
+      "topics": [
+        "landforms",
+        "erosion",
+        "deposition"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Classifies features by shape and formative agents.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "BGS_PROCESSES",
+      "title": "Geological Processes",
+      "url": "https://www.bgs.ac.uk/discovering-geology/geological-processes/",
+      "organization": "British Geological Survey",
+      "topics": [
+        "geology",
+        "weathering",
+        "erosion",
+        "deposition"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "General process hub including geomorphic and tectonic agents.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "BGS_EROSION",
+      "title": "Erosion",
+      "url": "https://www.bgs.ac.uk/discovering-geology/geological-processes/erosion/",
+      "organization": "British Geological Survey",
+      "topics": [
+        "erosion",
+        "fluvial",
+        "coastal",
+        "glacier",
+        "aeolian"
+      ],
+      "evidence_roles": [
+        "process"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Compare erosional agents with depositional counterparts.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "BGS_DEPOSITION",
+      "title": "Deposition",
+      "url": "https://www.bgs.ac.uk/discovering-geology/geological-processes/deposition/",
+      "organization": "British Geological Survey",
+      "topics": [
+        "deposition",
+        "fluvial",
+        "coastal",
+        "glacier"
+      ],
+      "evidence_roles": [
+        "process"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Transport thresholds and depositional features.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "LIBRETEXTS_PHYSICAL",
+      "title": "The Physical Environment (Ritter)",
+      "url": "https://geo.libretexts.org/Bookshelves/Geography_(Physical)/The_Physical_Environment_(Ritter)",
+      "organization": "Geosciences LibreTexts",
+      "topics": [
+        "landforms",
+        "physical-geography"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "diagram"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Textbook entry point; select the pertinent chapter and check figure credits.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "LIBRETEXTS_ALLUVIAL",
+      "title": "Alluvial Systems",
+      "url": "https://geo.libretexts.org/Courses/SUNY_Potsdam/Sedimentary_Geology:_Rocks_Environments_and_Stratigraphy/10:_Depositional_Environments/10.01:_Alluvial_Systems",
+      "organization": "Geosciences LibreTexts",
+      "topics": [
+        "alluvial-fan",
+        "meander",
+        "floodplain",
+        "fluvial"
+      ],
+      "evidence_roles": [
+        "process",
+        "diagram"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Plan and section geometry, floodplain forms and sediment facies. Figure 1 has third-party imagery; figure 2 carries a different credit and license.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse.",
+      "media": [
+        {
+          "title": "Alluvial Fan Depositional Environment.jpg",
+          "rights_status": "cc_license_verified",
+          "license_name": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "creator": "Page Quinton",
+          "credit_required": true,
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Alluvial_Fan_Depositional_Environment.jpg",
+          "asset_url": null,
+          "verified_at": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "LIBRETEXTS_GLACIAL",
+      "title": "Landforms formed by glacial erosion",
+      "url": "https://geo.libretexts.org/Workbench/Physical_Geography__%3A_A_view_of_our_planet_earth/13%3A_Landforms_carved_by_Glaciers/13.03%3A_Landforms_formed_by_glacial_erosion",
+      "organization": "Geosciences LibreTexts",
+      "topics": [
+        "glacier-valley",
+        "glacier",
+        "arete"
+      ],
+      "evidence_roles": [
+        "process",
+        "diagram",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Opened chapter section for troughs, hanging valleys and alpine morphology. The original parent URL was unavailable to the session.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse.",
+      "alternate_urls": [
+        "https://geo.libretexts.org/Workbench/Physical_Geography__%3A_A_view_of_our_planet_earth/13%3A_Landforms_carved_by_Glaciers"
+      ]
+    },
+    {
+      "id": "BC_COASTAL_LAB",
+      "title": "Lab 23: Coastal Geomorphology",
+      "url": "https://pressbooks.bccampus.ca/geoglabmanualv2/chapter/coastal-geomorphology/",
+      "organization": "BCcampus",
+      "topics": [
+        "coastal",
+        "coastal-spit-tombolo"
+      ],
+      "evidence_roles": [
+        "process",
+        "diagram"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Teaching figures and coastal sediment transport; individual rights vary.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NATGEO_ALLUVIAL",
+      "title": "Alluvial Fan",
+      "url": "https://education.nationalgeographic.org/resource/alluvial-fan/",
+      "organization": "National Geographic Education",
+      "topics": [
+        "alluvial-fan",
+        "arid"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Accessible fan terminology and examples; consult the agency or technical reference for local or detailed claims.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NATIONAL_ACADEMIES_FAN",
+      "title": "Alluvial Fan Flooding: Flooding Processes and Environments",
+      "url": "https://www.nationalacademies.org/read/5364/chapter/4",
+      "organization": "National Academies Press",
+      "topics": [
+        "alluvial-fan",
+        "avulsion",
+        "flash-flood"
+      ],
+      "evidence_roles": [
+        "process",
+        "diagram"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Active, incised and composite fans; mechanisms of channel shifting. Local hazard estimates require data.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "BRITANNICA_SCHOOL",
+      "title": "Class Activities: Landforms",
+      "url": "https://elearn.eb.com/classroom-activities-landforms/",
+      "organization": "Britannica",
+      "topics": [
+        "landforms",
+        "education"
+      ],
+      "evidence_roles": [
+        "definition"
+      ],
+      "priority": "supplementary",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Public teaching entry; linked subscriber media have separate access and terms.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "BRITANNICA_ENCYCLOPEDIA",
+      "title": "Geomorphology",
+      "url": "https://www.britannica.com/science/geomorphology",
+      "organization": "Britannica",
+      "topics": [
+        "landforms",
+        "geomorphology"
+      ],
+      "evidence_roles": [
+        "definition"
+      ],
+      "priority": "supplementary",
+      "origin": "added",
+      "access_status": "access_limited",
+      "last_verified": null,
+      "note": "Direct page unavailable to the session. Use NPS or BGS as fallbacks.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_AEOLIAN",
+      "title": "Aeolian (Dunes) Landforms",
+      "url": "https://www.nps.gov/subjects/geology/aeolian-landforms.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "aeolian",
+        "barchan-dune",
+        "longitudinal-dune",
+        "star-dune",
+        "yardang"
+      ],
+      "evidence_roles": [
+        "process",
+        "diagram",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Aeolian transport and dune figure with external credit. Use the USGS type reference for specific variants.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_ARID",
+      "title": "Arid and Semi-arid Region Landforms",
+      "url": "https://www.nps.gov/subjects/geology/arid-landforms.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "arid",
+        "dry-wadi",
+        "alluvial-fan",
+        "playa"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Arid region landform hub; check setting and subtype.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_FLUVIAL",
+      "title": "River Systems and Fluvial Landforms",
+      "url": "https://www.nps.gov/subjects/geology/fluvial-landforms.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "fluvial",
+        "dry-wadi",
+        "meander",
+        "floodplain"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Fluvial landscape hub for channel and floodplain processes.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "USGS_MEANDER",
+      "title": "Find-A-Feature: Meander",
+      "url": "https://www.usgs.gov/educational-resources/find-feature-meander",
+      "organization": "U.S. Geological Survey",
+      "topics": [
+        "meander",
+        "fluvial",
+        "floodplain"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Outer-bank erosion and inner-bank deposition in a schematic meander reach.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_COASTAL",
+      "title": "Beaches and Coastal Landforms",
+      "url": "https://www.nps.gov/subjects/geology/coastal-landforms.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "coastal",
+        "coastal-spit-tombolo"
+      ],
+      "evidence_roles": [
+        "definition",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Coastal landform hub, including sandy and rocky settings.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_COASTAL_PROCESSES",
+      "title": "Coastal Processes",
+      "url": "https://www.nps.gov/subjects/geology/coastal-processes.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "coastal",
+        "coastal-spit-tombolo",
+        "erosion"
+      ],
+      "evidence_roles": [
+        "process"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Waves, tides and pathways of coastal sediment movement.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_GLACIAL",
+      "title": "Glaciers and Glacial Landforms",
+      "url": "https://www.nps.gov/subjects/geology/glacial-landforms.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "glacier",
+        "glacier-valley",
+        "moraine"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Glacier and ice-shaped terrain hub, leading to subtype and place references.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_TECTONICS",
+      "title": "Plate Tectonics & Our National Parks",
+      "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "tectonics",
+        "mid-ocean-ridge",
+        "volcano"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "diagram"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Boundary types with park analogs. Ridge geometry depends on spreading setting.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_VOLCANIC_LANDFORMS",
+      "title": "Volcanic Landforms: Extrusive Igneous",
+      "url": "https://www.nps.gov/subjects/geology/volcanic-landforms.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "volcano",
+        "caldera",
+        "lava-field"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Landforms from extrusive volcanism, with links to subtype examples.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_VOLCANIC_PARKS",
+      "title": "Volcanoes & Volcanic Landforms",
+      "url": "https://www.nps.gov/subjects/volcanoes/volcanoes-volcanic-landforms.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "volcano",
+        "lava-field",
+        "erosion"
+      ],
+      "evidence_roles": [
+        "definition",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Distinguish eroded volcanic landscapes from requested active eruptions.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_BATHYMETRY",
+      "title": "What is bathymetry?",
+      "url": "https://oceanservice.noaa.gov/facts/bathymetry.html",
+      "organization": "NOAA",
+      "topics": [
+        "bathymetry",
+        "seafloor"
+      ],
+      "evidence_roles": [
+        "definition",
+        "data_documentation"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Depth measurement and mapping; pair with local coverage for measured geometry.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_ESTUARIES",
+      "title": "Estuaries Tutorial",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/",
+      "organization": "NOAA",
+      "topics": [
+        "estuary",
+        "coastal",
+        "salinity"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Teaching hub for estuary forms, tidal mixing and variability.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_CORAL",
+      "title": "Coral Reef Ecosystems",
+      "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "organization": "NOAA",
+      "topics": [
+        "coral-reef",
+        "seafloor",
+        "coastal"
+      ],
+      "evidence_roles": [
+        "definition",
+        "regional_context"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Use the appropriate reef habitat; do not generalize shallow tropical reefs to deep basins.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NASA_EO_LAND",
+      "title": "Earth: A Photo-Essay — Land",
+      "url": "https://science.nasa.gov/earth/earth-observatory/earth-a-photo-essay/land/",
+      "organization": "NASA Earth Observatory",
+      "topics": [
+        "landforms",
+        "earth-observation"
+      ],
+      "evidence_roles": [
+        "satellite"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Discovery collection for observed landscapes and sensor/context captions.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NASA_FANS_EGYPT",
+      "title": "Alluvial Fans in Northeastern Egypt",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alluvial-fans-in-northeastern-egypt-42643/",
+      "organization": "NASA Earth Observatory",
+      "topics": [
+        "alluvial-fan",
+        "dry-wadi",
+        "egypt",
+        "eastern-desert"
+      ],
+      "evidence_roles": [
+        "satellite",
+        "regional_context"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "ASTER observation west of the Gulf of Suez, 2009-11-13. False-color; useful for fan setting, not natural color or present-day discharge.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NASA_EGYPT_DUNES",
+      "title": "Linear Dunes, Great Sand Sea, Egypt",
+      "url": "https://science.nasa.gov/earth/earth-observatory/linear-dunes-great-sand-sea-egypt-78151/",
+      "organization": "NASA Earth Observatory",
+      "topics": [
+        "longitudinal-dune",
+        "aeolian",
+        "egypt"
+      ],
+      "evidence_roles": [
+        "satellite",
+        "regional_context"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Long ridges and interdune corridors in a regional setting. Check processing and acquisition date before using color or condition.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NASA_OLD_DRAINAGE",
+      "title": "Secrets Beneath the Sand",
+      "url": "https://science.nasa.gov/earth/earth-observatory/secrets-beneath-the-sand-90847/",
+      "organization": "NASA Earth Observatory",
+      "topics": [
+        "dry-wadi",
+        "egypt",
+        "radar",
+        "paleodrainage"
+      ],
+      "evidence_roles": [
+        "satellite",
+        "regional_context"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Radar evidence can pick up buried drainage. Distinguish inferred paleochannels from visible modern surface features.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NASA_SAFSAF",
+      "title": "Safsaf Oasis, Egypt",
+      "url": "https://science.nasa.gov/earth/earth-observatory/safsaf-oasis-eygpt-5647/",
+      "organization": "NASA Earth Observatory",
+      "topics": [
+        "oasis",
+        "dry-wadi",
+        "egypt",
+        "paleodrainage"
+      ],
+      "evidence_roles": [
+        "satellite",
+        "regional_context"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Regional oasis and buried-drainage example; verify product and acquisition before interpreting color.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NASA_STAR_DUNES",
+      "title": "Sandy Sculptures in Morocco’s Erg Chebbi",
+      "url": "https://science.nasa.gov/earth/earth-observatory/sandy-sculptures-in-moroccos-erg-chebbi-153562/",
+      "organization": "NASA Earth Observatory",
+      "topics": [
+        "star-dune",
+        "aeolian",
+        "morocco"
+      ],
+      "evidence_roles": [
+        "field_photo",
+        "regional_context"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Observation and caption for multiple slip faces and dune relief. Test whether other images depict the same dune type.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "USGS_MEDIA",
+      "title": "Multimedia Gallery",
+      "url": "https://www.usgs.gov/products/multimedia-gallery",
+      "organization": "U.S. Geological Survey",
+      "topics": [
+        "geology",
+        "landforms"
+      ],
+      "evidence_roles": [
+        "field_photo",
+        "diagram"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Discovery hub; inspect the specific record and its credit.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "USGS_GEOPHOTOS",
+      "title": "Earth Science Photographs",
+      "url": "https://pubs.usgs.gov/publication/ds21",
+      "organization": "U.S. Geological Survey",
+      "topics": [
+        "geology",
+        "landforms"
+      ],
+      "evidence_roles": [
+        "field_photo"
+      ],
+      "priority": "supplementary",
+      "origin": "added",
+      "access_status": "access_limited",
+      "last_verified": null,
+      "note": "The report URL returned HTTP 403 in this session; use USGS Multimedia Gallery if blocked.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "WIKIMEDIA_COMMONS",
+      "title": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "organization": "Wikimedia Commons",
+      "topics": [
+        "landforms",
+        "media-discovery"
+      ],
+      "evidence_roles": [
+        "field_photo",
+        "diagram"
+      ],
+      "priority": "supplementary",
+      "origin": "added",
+      "access_status": "page_opened",
+      "last_verified": "2026-11-21",
+      "note": "Search for media files; independently validate identity, scientific context and file-specific rights.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse.",
+      "alternate_urls": [
+        "https://commons.wikimedia.org/"
+      ]
+    },
+    {
+      "id": "NPS_AEOLIAN_MONITORING",
+      "title": "Monitoring Aeolian Features and Processes",
+      "url": "https://www.nps.gov/articles/aeolian.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "barchan-dune",
+        "longitudinal-dune",
+        "star-dune",
+        "aeolian"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "diagram",
+        "field_photo"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Compare crest geometry, wind regimes and slip faces. Treat photos as localized examples.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NPS_WHITE_SANDS_DUNES",
+      "title": "Linking Dune Formation with Atmospheric Processes at White Sands NM",
+      "url": "https://www.nps.gov/articles/linking-dune-formation-with-atmospheric-processes.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "barchan-dune",
+        "parabolic-dune",
+        "aeolian"
+      ],
+      "evidence_roles": [
+        "process",
+        "regional_context",
+        "diagram"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Research summary compares downwind barchan horns with upwind vegetation-anchored parabolic arms.",
+      "media_rights_note": "Reference discovery only. Figure 2 credits Raleigh Martin; verify the file-specific terms before reuse."
+    },
+    {
+      "id": "USGS_EGYPT_AEOLIAN",
+      "title": "Eolian features in the Western Desert of Egypt and some applications to Mars",
+      "url": "https://www.usgs.gov/publications/eolian-features-western-desert-egypt-and-some-applications-mars",
+      "organization": "U.S. Geological Survey",
+      "topics": [
+        "barchan-dune",
+        "longitudinal-dune",
+        "aeolian",
+        "egypt"
+      ],
+      "evidence_roles": [
+        "process",
+        "regional_context"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Agency-hosted abstract of a field and satellite study of sand supply, landform and regional wind; local topography modifies morphology.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse.",
+      "alternate_urls": [
+        "https://pubs.usgs.gov/publication/70012315"
+      ]
+    },
+    {
+      "id": "NPS_SANDY_COAST",
+      "title": "Sandy Coast Landforms",
+      "url": "https://www.nps.gov/articles/sandy-coast-landforms.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "coastal-spit-tombolo",
+        "coastal"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "field_photo"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Read the distinction between a spit with a free end and a sediment connection to an island.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_TURBIDITY",
+      "title": "What is a turbidity current?",
+      "url": "https://oceanservice.noaa.gov/facts/turbidity.html",
+      "organization": "NOAA",
+      "topics": [
+        "submarine-canyon",
+        "seafloor"
+      ],
+      "evidence_roles": [
+        "process",
+        "diagram"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Episodic density flow goes downslope and can erode channels or deposit sediment fans.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_CORDELL",
+      "title": "Cordell Bank: Seafloor Environment",
+      "url": "https://cordellbank.noaa.gov/about/seafloor.html",
+      "organization": "NOAA",
+      "topics": [
+        "submarine-canyon",
+        "seafloor",
+        "bathymetry"
+      ],
+      "evidence_roles": [
+        "regional_context",
+        "field_photo"
+      ],
+      "priority": "standard",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Local shelf and canyon context. Use local bathymetry to position a named section.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NOAA_MID_OCEAN_RIDGE",
+      "title": "What is the longest mountain range on Earth?",
+      "url": "https://oceanservice.noaa.gov/facts/midoceanridge.html",
+      "organization": "NOAA",
+      "topics": [
+        "mid-ocean-ridge",
+        "seafloor",
+        "tectonics"
+      ],
+      "evidence_roles": [
+        "definition",
+        "process",
+        "diagram"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Divergence, submarine ridges and accretion of ocean floor.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    },
+    {
+      "id": "NASA_UCAYALI_SEQUENCE",
+      "title": "The Meandering Ucayali River",
+      "url": "https://svs.gsfc.nasa.gov/15021/",
+      "organization": "NASA Scientific Visualization Studio",
+      "topics": ["meander-cutoff", "oxbow", "channel migration"],
+      "evidence_roles": ["satellite", "regional_context"],
+      "priority": "high", "origin": "added", "access_status": "content_checked", "last_verified": "2026-11-22",
+      "note": "Landsat sequence spanning 1985–2023. Use the same reach and image orientation when comparing dates.",
+      "media_rights_note": "Reference link. The page supplies a credit for its visualization."
+    },
+    {
+      "id": "MEANDERPY_MODEL",
+      "title": "MeanderPy: simple model of meander migration",
+      "url": "https://github.com/zsylvester/meanderpy",
+      "organization": "Zoltán Sylvester and MeanderPy contributors",
+      "topics": ["meander-cutoff", "channel centerlines"],
+      "evidence_roles": ["data_documentation"],
+      "priority": "supplementary", "origin": "added", "access_status": "content_checked", "last_verified": "2026-11-22",
+      "note": "ChannelBelt contains channels, cutoffs and their relative ages. Kinematic model for schematic histories.",
+      "media_rights_note": "Repository code is Apache-2.0. The bundled atlas sequence is original schematic artwork."
+    },
+    {
+      "id": "IAN_SECTION_GUIDE",
+      "title": "How to create conceptual cross-section diagrams",
+      "url": "https://ian.umces.edu/blog/how-to-create-conceptual-cross-section-diagrams/",
+      "organization": "Integration and Application Network, University of Maryland Center for Environmental Science",
+      "topics": ["cross-section", "transect"],
+      "evidence_roles": ["diagram"],
+      "priority": "high", "origin": "added", "access_status": "content_checked", "last_verified": "2026-11-22",
+      "note": "Choose a transect on the map, retain horizontal intersections, build a relief profile and document exaggeration. Seek separate evidence for buried structures.",
+      "media_rights_note": "Method reference. No IAN artwork is packaged."
+    },
+    {
+      "id": "NPS_GLACIER_BAY",
+      "title": "Glacial Landscape Features in Glacier Bay",
+      "url": "https://www.nps.gov/places/glacial-landscape-features-in-glacier-bay.htm",
+      "organization": "U.S. National Park Service",
+      "topics": [
+        "glacier-valley",
+        "glacier",
+        "moraine"
+      ],
+      "evidence_roles": [
+        "process",
+        "field_photo",
+        "regional_context"
+      ],
+      "priority": "high",
+      "origin": "added",
+      "access_status": "content_checked",
+      "last_verified": "2026-11-21",
+      "note": "Broad U-shaped valley, rock abrasion and retreat in one observed landscape.",
+      "media_rights_note": "Reference discovery only. Verify the file-specific creator, terms and credit before reuse."
+    }
+  ]
+}

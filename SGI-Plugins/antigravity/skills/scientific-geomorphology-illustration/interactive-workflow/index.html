@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SGI | دليل الرسم والكاميرا</title>
+  <link rel="stylesheet" href="./scene.css">
+  <link rel="stylesheet" href="./stage.css">
+  <script src="./scene.bundle.js" defer></script>
+</head>
+<body class="guide-page">
+<div id="sgi-guide" lang="ar" dir="rtl">
+  <header class="topbar">
+    <strong class="brand">SGI</strong>
+    <span data-ar="دليل الرسم والكاميرا" data-en="Drawing and camera guide">دليل الرسم والكاميرا</span>
+    <button id="language" type="button" aria-label="Switch language">English</button>
+  </header>
+  <main>
+    <div class="intro">
+      <h1 data-ar="جهّز وصف الرسم للوكيل" data-en="Describe your drawing to the agent">جهّز وصف الرسم للوكيل</h1>
+      <p data-ar="ده دليل بصري للأسئلة اللي ممكن يسألها الوكيل. اكتب موضوعك واختياراتك في الشات، وهناك ترفق صورك وبياناتك أو تحدّد مسارها لو الوكيل شغّال على جهازك." data-en="This guide illustrates the choices the agent may ask about. Discuss your subject and choices in chat. Attach images or data there, or give your local agent a project path.">ده دليل بصري للأسئلة اللي ممكن يسألها الوكيل. اكتب موضوعك واختياراتك في الشات، وهناك ترفق صورك وبياناتك أو تحدّد مسارها لو الوكيل شغّال على جهازك.</p>
+      <nav aria-label="Guide sections">
+        <a href="#compass-card" data-ar="البوصلة والكاميرا" data-en="Compass and camera">البوصلة والكاميرا</a>
+        <a href="#style-card" data-ar="أساليب الرسم" data-en="Drawing styles">أساليب الرسم</a>
+        <a href="#representation-card" data-ar="طرق التمثيل" data-en="Representations">طرق التمثيل</a>
+      </nav>
+    </div>
+    <section class="guide-section" id="camera-lab" aria-labelledby="lab-heading">
+      <div class="section-head"><h2 id="lab-heading" data-ar="مختبر الكاميرا على الجزيرة" data-en="Island camera demonstration">مختبر الكاميرا على الجزيرة</h2>
+        <p data-ar="حرّك البوصلة وشوف مخروط الرؤية على الخريطة. الجزيرة نموذج تعليمي لأي ظاهرة. في الشات قول للوكيل جهة الوقوف والبُعد والارتفاع واتجاه النظر والميل وعرض الرؤية والمدى، وهو يطبّق الكادر على المشهد اللي بتوصفه." data-en="Move the compass and watch the view cone on the map. The island demonstrates the controls for any landform. Tell the agent your viewing side, distance, height, heading, tilt, field of view and range for the scene you describe.">حرّك البوصلة وشوف مخروط الرؤية على الخريطة. الجزيرة نموذج تعليمي لأي ظاهرة. في الشات قول للوكيل جهة الوقوف والبُعد والارتفاع واتجاه النظر والميل وعرض الرؤية والمدى، وهو يطبّق الكادر على المشهد اللي بتوصفه.</p>
+      </div>
+      <p id="loading-state" role="status" data-ar="جارٍ عرض الجزيرة…" data-en="Rendering the island…">جارٍ عرض الجزيرة…</p>
+      <div class="views">
+        <section class="pane" id="map-pane" aria-labelledby="map-heading">
+          <div class="pane-head"><h3 id="map-heading" data-ar="الخريطة الأفقية للجزيرة" data-en="Island plan map">الخريطة الأفقية للجزيرة</h3><span data-ar="الشمال أعلى" data-en="North up">الشمال أعلى</span></div>
+          <canvas id="map" width="750" height="480" role="img" aria-label="Island map, observer, aim and field of view"></canvas>
+          <div class="map-tools">
+            <label><span data-ar="أداة الخريطة" data-en="Map tool">أداة الخريطة</span><select id="map-tool">
+              <option value="aim" data-ar="تحديد نقطة التصويب" data-en="Place aim point">تحديد نقطة التصويب</option>
+              <option value="observer" data-ar="تحديد نقطة الوقوف" data-en="Place observer">تحديد نقطة الوقوف</option>
+              <option value="pan" data-ar="تحريك الخريطة" data-en="Pan map">تحريك الخريطة</option>
+            </select></label>
+            <button id="map-home" type="button" data-ar="إعادة ضبط الخريطة" data-en="Reset map">إعادة ضبط الخريطة</button>
+          </div>
+          <p class="map-key" data-ar="C نقطة الوقوف · T التصويب · المخروط الملوّن مجال الرؤية حتى المدى المختار" data-en="C observer · T aim · shaded cone shows field of view and forward range">C نقطة الوقوف · T التصويب · المخروط الملوّن مجال الرؤية حتى المدى المختار</p>
+        </section>
+        <section class="pane" id="preview-pane" aria-labelledby="preview-title">
+          <div class="pane-head"><h3 id="preview-title" data-ar="معاينة الجزيرة ثلاثية الأبعاد" data-en="Approximate 3D island preview">معاينة الجزيرة ثلاثية الأبعاد</h3><span data-ar="منظور تقريبي" data-en="Illustrative perspective">منظور تقريبي</span></div>
+          <canvas id="view" width="750" height="480" role="img" aria-label="Approximate island camera preview"></canvas>
+          <div class="map-tools">
+            <button id="preview-cutaway" type="button" aria-pressed="false" data-ar="معاينة مقطوعة" data-en="Cutaway preview">معاينة مقطوعة</button>
+            <span id="view-state"></span>
+          </div>
+        </section>
+      </div>
+      <div class="camera-tools">
+        <div class="card" id="compass-card" tabindex="-1" aria-labelledby="compass-heading">
+          <h2 id="compass-heading" data-ar="البوصلة ومجال الرؤية" data-en="Compass and field of view">البوصلة ومجال الرؤية</h2>
+          <p class="hint" id="compass-hint" data-ar="اسحب A أو الخط الأوسط لتدوير المخروط. اسحب مقبض القوس للخارج أو للداخل لتغيير المدى. يضبط L وR عرض الزاوية." data-en="Drag A or the centerline to rotate the cone. Pull the arc grip in or out to set range. L and R set the angle width.">اسحب A أو الخط الأوسط لتدوير المخروط. اسحب مقبض القوس للخارج أو للداخل لتغيير المدى. يضبط L وR عرض الزاوية.</p>
+          <svg id="compass" viewBox="0 0 320 320" role="group" aria-label="Compass and viewing range" aria-describedby="compass-hint">
+            <circle class="dial" cx="160" cy="160" r="103"/>
+            <path id="sector"/><path id="range-arc"/>
+            <path id="dial-ticks"/><path id="dial-cardinals"/>
+            <g class="dial-labels" text-anchor="middle" aria-hidden="true">
+              <text x="160" y="17">N 0°</text><text x="296" y="155">E<tspan x="296" dy="16">90°</tspan></text>
+              <text x="160" y="313">S 180°</text><text x="24" y="155">W<tspan x="24" dy="16">270°</tspan></text>
+              <text x="250" y="74">NE</text><text x="250" y="251">SE</text><text x="70" y="251">SW</text><text x="70" y="74">NW</text>
+            </g>
+            <line id="axis"/><line id="left-arm"/><line id="right-arm"/>
+            <line id="axis-grab" class="axis-grab" aria-hidden="true"/>
+            <g id="handle-center" class="handle" tabindex="0" role="slider" aria-label="Compass center"><circle cx="160" cy="160" r="11"/><path d="M154 160h12m-6-6v12"/></g>
+            <g id="handle-A" class="handle" tabindex="0" role="slider" aria-label="Azimuth A"><circle r="13"/><text y="5" text-anchor="middle">A</text></g>
+            <g id="handle-L" class="handle" tabindex="0" role="slider" aria-label="Left FOV L"><circle r="12"/><text y="5" text-anchor="middle">L</text></g>
+            <g id="handle-R" class="handle" tabindex="0" role="slider" aria-label="Right FOV R"><circle r="12"/><text y="5" text-anchor="middle">R</text></g>
+            <g id="handle-range" class="handle" tabindex="0" role="slider" aria-label="Forward range"><circle r="13"/><path d="M-5 -2h10m-10 4h10"/></g>
+          </svg>
+          <div class="compass-settings"><output id="fov-readout" dir="ltr"></output>
+          <label><span data-ar="مدى المخروط إلى الأمام (م)" data-en="Forward cone range (m)">مدى المخروط إلى الأمام (م)</span><input id="range-number" type="number" min="10" max="12000" step="any" dir="ltr"></label>
+          <label><span data-ar="ربط ذراعي الزاوية" data-en="Link the angle arms">ربط ذراعي الزاوية</span><select id="fov-mode"><option value="symmetric" data-ar="متماثل" data-en="Symmetric">متماثل</option><option value="independent" data-ar="مستقل" data-en="Independent">مستقل</option></select></label>
+          <div class="triple" dir="ltr"><label>A° <input id="azimuth" type="number" min="0" max="359" step="any"></label><label>L° <input id="left" type="number" min="5" max="75" step="any"></label><label>R° <input id="right" type="number" min="5" max="75" step="any"></label></div></div>
+        </div>
+        <div class="card" id="camera-card">
+          <h2 data-ar="موقع الكاميرا" data-en="Camera position">موقع الكاميرا</h2>
+          <label><span data-ar="انظر من أي جهة؟" data-en="View from which side?">انظر من أي جهة؟</span>
+            <select id="observer-side">
+              <option value="" disabled data-ar="اتجاه مخصص" data-en="Custom direction">اتجاه مخصص</option>
+              <option value="north" data-ar="الشمال" data-en="North">الشمال</option>
+              <option value="east" data-ar="الشرق" data-en="East">الشرق</option>
+              <option value="south" data-ar="الجنوب" data-en="South">الجنوب</option>
+              <option value="west" data-ar="الغرب" data-en="West">الغرب</option>
+            </select>
+          </label>
+          <p class="hint" id="viewpoint-direction"></p>
+          <label><span data-ar="ما الذي يظل ثابتًا؟" data-en="What remains fixed?">ما الذي يظل ثابتًا؟</span><select id="anchor"><option value="target_locked" data-ar="نقطة التصويب" data-en="Aim point">نقطة التصويب</option><option value="camera_locked" data-ar="نقطة الوقوف" data-en="Observer">نقطة الوقوف</option></select></label>
+          <div class="camera-measures">
+            <div><label for="distance-number" id="distance-label">البُعد الأفقي عن الظاهرة (م)</label><input id="distance-number" type="number" min="10" max="12000" step="any" dir="ltr"><input id="distance" type="range" min="10" max="12000" step="10" dir="ltr" aria-labelledby="distance-label"></div>
+            <div><label for="height-number" id="height-label" data-ar="الارتفاع فوق الأرض (م)" data-en="Height above ground (m)">الارتفاع فوق الأرض (م)</label><input id="height-number" type="number" min="0" max="5000" step="any" dir="ltr"><input id="height" type="range" min="0" max="5000" step="10" dir="ltr" aria-labelledby="height-label"></div>
+          </div>
+          <p class="hint" id="camera-hint"></p>
+          <label><span data-ar="ميل الكاميرا" data-en="Camera tilt">ميل الكاميرا</span>
+            <select id="pitch-mode"><option value="manual" data-ar="اضبط الميل يدويًا" data-en="Set tilt manually">اضبط الميل يدويًا</option><option value="aim_point" data-ar="وجّه الكاميرا إلى نقطة التصويب" data-en="Aim the camera at the selected point">وجّه الكاميرا إلى نقطة التصويب</option></select>
+          </label>
+          <div id="manual-pitch" class="camera-measures"><label for="pitch-number" id="pitch-label" data-ar="الميل عن الأفقي (°)" data-en="Tilt from horizontal (°)">الميل عن الأفقي (°)</label><input id="pitch-number" type="number" min="-45" max="90" step="any" dir="ltr"><input id="pitch" type="range" min="-45" max="90" step="1" dir="ltr" aria-labelledby="pitch-label"></div>
+          <output id="tilt-readout"></output>
+        </div>
+
+        <div class="card camera-example">
+          <h3 data-ar="مثال لصياغة طلبك في الشات" data-en="Example of what to tell the agent">مثال لصياغة طلبك في الشات</h3>
+          <p id="camera-example"></p>
+          <label><span data-ar="جرّب على معلم في الجزيرة" data-en="Try an island landmark">جرّب على معلم في الجزيرة</span><select id="target-preset"></select></label>
+          <button id="world-overview" type="button" data-ar="الرجوع لمنظور الجزيرة العام" data-en="Reset the island viewpoint">الرجوع لمنظور الجزيرة العام</button>
+          <div class="layers">
+            <label><input type="checkbox" data-layer="contours"><span data-ar="الكنتور" data-en="Contours">الكنتور</span></label>
+            <label><input type="checkbox" data-layer="bathymetry"><span data-ar="تضاريس قاع البحر" data-en="Seafloor relief">تضاريس قاع البحر</span></label>
+          </div>
+          <p id="message" role="status"></p>
+        </div>
+      </div>
+    </section>
+    <section class="guide-section gallery" id="style-card" aria-labelledby="style-heading">
+      <div class="section-head"><h2 id="style-heading" data-ar="أساليب الرسم" data-en="Drawing styles">أساليب الرسم</h2>
+        <p data-ar="قارن الأساليب على نفس الوادي، وقل للوكيل اسم الأسلوب اللي تفضّله." data-en="Compare styles on the same valley and tell the agent the name of your preferred style.">قارن الأساليب على نفس الوادي، وقل للوكيل اسم الأسلوب اللي تفضّله.</p></div>
+      <div id="style-preview" class="example-grid"></div>
+    </section>
+    <section class="guide-section gallery" id="representation-card" aria-labelledby="representation-heading">
+      <div class="section-head"><h2 id="representation-heading" data-ar="طرق التمثيل" data-en="Representations">طرق التمثيل</h2>
+        <p data-ar="كل بطاقة بتعرض ظاهرة مناسبة للطريقة. قل للوكيل الطريقة والظاهرة اللي تحب يرسمها." data-en="Each card demonstrates the form with a suitable landform. Tell the agent which representation and subject you want.">كل بطاقة بتعرض ظاهرة مناسبة للطريقة. قل للوكيل الطريقة والظاهرة اللي تحب يرسمها.</p></div>
+      <div id="representation-options" class="example-grid"></div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

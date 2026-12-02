@@ -1,0 +1,6 @@
+{
+  "name": "scientific-geomorphology-illustration",
+  "version": "0.15.0",
+  "description": "Draw scientific landforms, restyle images, and illustrate protected maps through the conversation. Use the visual guide to discuss camera and representation choices.",
+  "contextFileName": "GEMINI.md"
+}

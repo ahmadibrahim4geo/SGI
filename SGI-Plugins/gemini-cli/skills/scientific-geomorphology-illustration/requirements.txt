@@ -1,0 +1,5 @@
+# Validation, image helpers, and rebuilding the illustrated guide.
+# Use Python 3.12 or newer with Pillow WebP support.
+Pillow>=11.3,<13
+PyYAML>=6.0.2,<7
+numpy>=2,<3

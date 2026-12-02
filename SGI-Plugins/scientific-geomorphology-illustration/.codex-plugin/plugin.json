@@ -1,0 +1,38 @@
+{
+  "name": "scientific-geomorphology-illustration",
+  "version": "0.15.0",
+  "description": "Draw scientific landforms, restyle images, and illustrate protected maps through the conversation. Use the visual guide to discuss camera and representation choices.",
+  "author": {
+    "name": "Ahmad Ibrahim",
+    "url": "https://github.com/ahmadibrahim4geo"
+  },
+  "homepage": "https://github.com/ahmadibrahim4geo/SGI",
+  "repository": "https://github.com/ahmadibrahim4geo/SGI",
+  "keywords": [
+    "geomorphology",
+    "scientific illustration",
+    "terrain",
+    "cartography"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Scientific Geomorphology Illustration",
+    "shortDescription": "Draw scientific landforms",
+    "longDescription": "Describe the subject, camera and representation in chat. An optional visual guide illustrates the choices. The agent can read chat attachments or an authorized local project path with GeoTIFF, GeoJSON, Shapefile, GeoPackage or File Geodatabase data.",
+    "developerName": "Ahmad Ibrahim",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/ahmadibrahim4geo/SGI",
+    "composerIcon": "./assets/sgi-icon-256.png",
+    "logo": "./assets/sgi-icon-512.png",
+    "brandColor": "#0A6E7D",
+    "defaultPrompt": [
+      "Help me describe the camera position and style for a river valley. Show the island compass as an example if useful.",
+      "Compare barchan and parabolic dunes under the same wind.",
+      "Show examples of a plan, block diagram and cutaway, then inspect the GIS files in the project folder I specify."
+    ]
+  }
+}

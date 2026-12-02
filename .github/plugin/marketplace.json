@@ -1,0 +1,17 @@
+{
+  "name": "sgi-copilot",
+  "owner": {
+    "name": "SGI"
+  },
+  "metadata": {
+    "description": "Scientific Geomorphology Illustration plugins"
+  },
+  "plugins": [
+    {
+      "name": "scientific-geomorphology-illustration",
+      "source": "./SGI-Plugins/github-copilot",
+      "description": "Draw scientific landforms, restyle images, and illustrate protected maps through the conversation. Use the visual guide to discuss camera and representation choices.",
+      "version": "0.15.0"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+id: coastal-spit-tombolo
+ar_name: "لسان رملي وتومبولو"
+en_name: "Coastal spit and tombolo"
+aliases: ["لسان ساحلي","حاجز رابط بجزيرة","spit","tombolo"]
+family: ["coastal","depositional"]
+definition: "A spit is a depositional projection attached to land with a free end; a tombolo connects the shore to an offshore island or stack."
+formation:
+  source: "Sand or gravel is supplied from shore erosion, rivers or adjacent deposits and transported by littoral processes."
+  process: "A spit builds from an attachment into adjoining water as conditions favor deposition. Wave refraction and sheltered deposition can build a ridge toward an offshore landform."
+  destination: "One form retains a free end in its depicted state; the other makes a sediment link to the offshore feature, potentially exposed only at lower tides."
+visual_geometry:
+  plan: "In plan check which ends touch land. A spit can have a recurved tip; a tombolo links shore and island."
+  oblique: "Use a low ridge consistent with surrounding beaches rather than an engineered-looking wall."
+  cross_section: "In a section show a beach-like profile relative to tide; show exposure/submergence only as justified."
+materials_and_scale: "Sand or shingle; narrow low depositional geometry relative to island or coastal bluff."
+relationships:
+  - "Retain a tidal opening if the brief requires exchange. A lagoon or complete closure is conditional."
+  - "Check sediment supply and plausible alongshore transport if the drawing explains growth."
+states:
+  - "Low tide exposes some links"
+  - "High tide may submerge a low connection"
+  - "Storms can breach or rework depositional ridges"
+common_errors:
+  - "A free-ended projection labeled a tombolo"
+  - "A connecting ridge drawn as a high rock bridge with no sediment context"
+  - "Forcing a lagoon to be fully closed"
+rendering_notes: "Make the two endpoint configurations and the relevant coastline legible. Use wave indications only if requested."
+confidence: "Endpoint topology is the primary visual distinction. Actual tide, drift direction and storm history are place-specific."
+evidence:
+  - source_id: NPS_SANDY_COAST
+    role: process
+    supports: "Supports shore attachment, longshore deposition and tombolo connection mechanics."
+  - source_id: BC_COASTAL_LAB
+    role: diagram
+    supports: "Supplementary figure locator; inspect the relevant figure and its credit before use."

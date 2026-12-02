@@ -1,0 +1,16 @@
+{
+  "name": "sgi-development",
+  "private": true,
+  "description": "Development checks for the SGI visual guide",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "node --test tests/*.mjs",
+    "test:browser": "node scripts/verify_interactive_scene.cjs",
+    "test:showcase": "node scripts/verify_style_showcase.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
