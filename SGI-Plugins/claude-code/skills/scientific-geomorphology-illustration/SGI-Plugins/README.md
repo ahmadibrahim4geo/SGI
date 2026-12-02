@@ -20,12 +20,12 @@ Each directory is self-contained and carries the same versioned SGI skill. The t
 Use a GitHub account authorized for the private repository. From a Git terminal, run the following and enter the checkout before running any command below that uses a relative path.
 
 ```sh
-git clone --filter=blob:none --sparse --branch main https://github.com/ahmadibrahim4geo/SGI.git SGI
+git clone -c core.longpaths=true --filter=blob:none --sparse --branch main https://github.com/ahmadibrahim4geo/SGI.git SGI
 cd SGI
 git sparse-checkout set .agents/plugins .claude-plugin .cursor-plugin .github/plugin SGI-Plugins
 ```
 
-For OpenAI only, use `git sparse-checkout set .agents/plugins SGI-Plugins`. The most recent successful [GitHub Actions run on main](https://github.com/ahmadibrahim4geo/SGI/actions/workflows/verify.yml) also provides the ZIPs in `sgi-build`. To build them locally, install Python 3.12 or newer with Pillow WebP support, then use the [development instructions](../DEVELOPMENT.md).
+For OpenAI only, use `git sparse-checkout set .agents/plugins SGI-Plugins`. The clone command stores Git's long-path setting in this checkout for later updates. The most recent successful [GitHub Actions run on main](https://github.com/ahmadibrahim4geo/SGI/actions/workflows/verify.yml) also provides the ZIPs in `sgi-build`. To build them locally, install Python 3.12 or newer with Pillow WebP support, then use the [development instructions](../DEVELOPMENT.md).
 
 ## OpenAI ChatGPT
 
@@ -48,6 +48,14 @@ Use these values in the Git-backed marketplace form if the client displays it.
 ```sh
 codex plugin marketplace add https://github.com/ahmadibrahim4geo/SGI.git --ref main --sparse .agents/plugins --sparse SGI-Plugins
 codex plugin add scientific-geomorphology-illustration@sgi-local-plugins
+```
+
+On Windows, Git can hit its path length limit when the Codex profile is nested deeply. If Git reports `Filename too long`, set these in a fresh PowerShell window before running the commands above. They apply to Git started from that window, including Codex's Git subprocess.
+
+```powershell
+$env:GIT_CONFIG_COUNT = '1'
+$env:GIT_CONFIG_KEY_0 = 'core.longpaths'
+$env:GIT_CONFIG_VALUE_0 = 'true'
 ```
 
 For a local checkout, replace the marketplace add line with `codex plugin marketplace add .` or supply its absolute path. Open a fresh conversation and select the SGI skill from the `$` menu. Update the Git-backed catalog with `codex plugin marketplace upgrade sgi-local-plugins` and refresh the plugin. For a local checkout, pull the changes then reload the plugin. Remove the plugin with `codex plugin remove scientific-geomorphology-illustration@sgi-local-plugins`. To remove the source too, run `codex plugin marketplace remove sgi-local-plugins`. [OpenAI installation and packaging](https://developers.openai.com/plugins/build/plugins)

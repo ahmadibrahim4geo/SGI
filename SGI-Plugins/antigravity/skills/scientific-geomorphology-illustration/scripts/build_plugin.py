@@ -8,6 +8,7 @@ from pathlib import Path, PurePosixPath
 from posixpath import normpath
 import re
 import tempfile
+from time import sleep
 from urllib.parse import unquote, urlsplit
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
@@ -218,6 +219,18 @@ def validate_links(files):
                 raise ValueError(f"Broken packaged link in {name}: {link}")
 
 
+def rename_generated(source, target):
+    # An indexer or virus scanner may briefly keep freshly written files open on Windows.
+    for delay in (0.1, 0.2, 0.4, 0.8, 0):
+        try:
+            source.rename(target)
+            return
+        except OSError as error:
+            if not delay or getattr(error, "winerror", None) not in {5, 32, 33}:
+                raise
+            sleep(delay)
+
+
 def synchronize(folder, files, check=False):
     """Replace only a verified generated tree, retaining edited trees for review."""
     if folder.is_symlink():
@@ -254,12 +267,12 @@ def synchronize(folder, files, check=False):
         (staging / MARKER).write_bytes(json_bytes(expected))
         previous = Path(temporary) / "previous"
         if folder.exists():
-            folder.rename(previous)
+            rename_generated(folder, previous)
         try:
-            staging.rename(folder)
+            rename_generated(staging, folder)
         except OSError:
             if previous.exists():
-                previous.rename(folder)
+                rename_generated(previous, folder)
             raise
 
 

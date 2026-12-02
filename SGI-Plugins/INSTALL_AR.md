@@ -7,12 +7,20 @@
 استخدم حساب GitHub مصرحًا له بالوصول إلى المستودع الخاص.
 
 ```sh
-git clone --filter=blob:none --sparse --branch main https://github.com/ahmadibrahim4geo/SGI.git SGI
+git clone -c core.longpaths=true --filter=blob:none --sparse --branch main https://github.com/ahmadibrahim4geo/SGI.git SGI
 cd SGI
 git sparse-checkout set .agents/plugins .claude-plugin .cursor-plugin .github/plugin SGI-Plugins
 ```
 
-لـ OpenAI فقط يكفي `git sparse-checkout set .agents/plugins SGI-Plugins`. حزم ZIP متاحة أيضًا في `sgi-build` ضمن [آخر تشغيل ناجح على فرع main في GitHub Actions](https://github.com/ahmadibrahim4geo/SGI/actions/workflows/verify.yml).
+لـ OpenAI فقط يكفي `git sparse-checkout set .agents/plugins SGI-Plugins`. يحفظ أمر التنزيل خيار المسارات الطويلة في هذه النسخة من المستودع لتعمل التحديثات اللاحقة. حزم ZIP متاحة أيضًا في `sgi-build` ضمن [آخر تشغيل ناجح على فرع main في GitHub Actions](https://github.com/ahmadibrahim4geo/SGI/actions/workflows/verify.yml).
+
+إذا ظهر `Filename too long` عند إضافة مصدر GitHub من Codex على Windows، فعّل الخيار للجلسة من PowerShell جديد ثم أعد أمر التثبيت.
+
+```powershell
+$env:GIT_CONFIG_COUNT = '1'
+$env:GIT_CONFIG_KEY_0 = 'core.longpaths'
+$env:GIT_CONFIG_VALUE_0 = 'true'
+```
 
 | المنصة | التثبيت | التحديث والإزالة |
 | --- | --- | --- |
